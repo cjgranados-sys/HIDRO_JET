@@ -8,7 +8,11 @@
   --color-primario: #59CBE8;
   --color-secundario: #000000;
   --color-font: #FFFFFF;
+  --color-font-secundaria: #97999B;
   --color-sombra: #D9D9D6;
+  --color-terciario: #D9D9D6;
+  --color-border: #242424;
+
 
 } 
 * , *::before , *::after {
@@ -97,7 +101,7 @@ body {
 }
 
 /* =========================================
-   2. HOME (Hero, Pilares, Manifiesto, Escenarios, Cierre)
+   2. HOME
    ========================================= */
 
 /* HOME HEADER */
@@ -129,8 +133,8 @@ body {
 }
 
 .HeaderImg {
-  height: 3.125rem;
   width: auto;
+  min-height: 3.125rem;
   display: block;
 }
 
@@ -164,11 +168,10 @@ body {
   border-bottom-color: var(--color-primario);
 }
 
-/* HOME HERO */
+/* HOME - HERO */
 .Hero {
   width: 100%;
-  height: 100vh;
-  min-height: 42.5rem;
+  min-height: 46rem;
 
   display: flex;
   flex-flow: row nowrap;
@@ -181,10 +184,11 @@ body {
 
 .HeroVideo {
   width: 100%;
-  height: 100%;
+  min-height: 100%;
   position: absolute;
-  top: 0;
-  left: 0;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
   object-fit: cover;
   z-index: 0;
 }
@@ -195,11 +199,9 @@ body {
   margin: 0 auto;
   gap: 2rem;
   padding: 7.5rem 3rem 3.5rem;
-
   display: flex;
   justify-content: space-between;
   align-items: flex-end;
-
   position: relative;
   z-index: 2;
 }
@@ -265,7 +267,7 @@ body {
   font-weight: 500;
   line-height: 1.375rem;
   letter-spacing: .025rem;
-  border-radius: .125rem;
+  border-radius: .3125rem;
   transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
 }
 
@@ -293,7 +295,87 @@ body {
   color: var(--color-primario);
 }
 
-/* HOME PILARES */
+/* HERO - TABLET HORIZONTAL (hasta 1024px) */
+@media (max-width: 64rem) {
+  .Hero {
+    min-height: 40rem;
+  }
+
+  .HeroContenedor {
+    padding: 6rem 2.5rem 3rem;
+  }
+
+  .HeroH2 {
+    font-size: 3.5rem;
+  }
+}
+
+/* HERO - TABLET VERTICAL (hasta 768px) */
+@media (max-width: 48rem) {
+  .Hero {
+    min-height: 36rem;
+  }
+
+  .HeroContenedor {
+    padding: 5rem 2rem 2.5rem;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .HeroH2 {
+    font-size: 3rem;
+  }
+}
+
+/* HERO - CELULAR (hasta 390px) */
+@media (max-width: 24.375rem) {
+  .Hero {
+    min-height: 100svh;
+  }
+
+  .HeroContenedor {
+    padding: 4rem 1.25rem 2rem;
+    gap: 1.5rem;
+  }
+
+  .HeroTexto {
+    width: 100%;
+  }
+
+  .HeroEtiqueta {
+    margin-bottom: 0.625rem;
+  }
+
+  .HeroH2 {
+    font-size: 2.375rem;
+    letter-spacing: -0.04rem;
+    margin-bottom: 0.875rem;
+  }
+
+  .HeroP {
+    font-size: 0.9375rem;
+    line-height: 1.45rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .HeroUl {
+    width: 100%;
+    flex-wrap: nowrap;
+    gap: 0.75rem;
+  }
+
+  .HeroLi {
+    flex: 1;
+  }
+
+  .HeroA {
+    width: 100%;
+    padding: 0.875rem 0.75rem;
+    text-align: center;
+  }
+}
+
+/* HOME - PILARES (Falta el JS para esta sección) */
 .PillarContenedor {
   width: 100%;
   min-height: 43.75rem;
@@ -313,17 +395,17 @@ body {
     width: 100%;
     display: flex;
     flex-direction: column;
-    gap: 1rem;
-    margin-bottom: 2rem;
+    gap: 0;
+    margin-bottom: 3rem;
   }
 
   .PillarLi {
     width: 100%;
-    padding: 1.25rem 0;
-    border-bottom: .0625rem solid #e5e5e5;
+    padding: 4.5rem 0;
     display: flex;
     flex-direction: column;
     justify-content: center;
+    transition: opacity 0.35s ease;
   }
 
   .PillarP {
@@ -339,17 +421,17 @@ body {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 1rem 30px;
+    padding: 1rem 1.875rem;
     font-family: "Inter", sans-serif;
     font-size: 0.75rem;
     font-style: normal;
     font-weight: 500;
     line-height: 1.375rem;
-    letter-spacing: .025rem;
-    border-radius: .3125rem;
+    letter-spacing: 0.025rem;
+    border-radius: 0.3125rem;
     background-color: var(--color-primario);
     color: var(--color-secundario);
-    border: .0625rem solid var(--color-primario);
+    border: 0.0625rem solid var(--color-primario);
     transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
   }
 
@@ -359,40 +441,97 @@ body {
     color: var(--color-primario);
   }
 
-  /* HOME PILARES IMÁGENES  */
   .PillarImgDiv {
     width: 100%;
-    min-height: 37.5rem;
-    display: flex;
-    align-items: center;
+    position: sticky;
+    top: 6rem;
   }
 
   .PillarImgUl {
     width: 100%;
-    display: flex;
-    flex-direction: column;
-    gap: 1.25rem;
+    min-height: 32rem;
+    position: relative;
+    overflow: hidden;
+    border-radius: 0.75rem;
     background-color: var(--color-secundario);
-    padding: 1.25rem;
   }
 
   .PillarImgLi {
-    width: 100%;
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity 0.4s ease;
   }
 
   .PillarImg {
     width: 100%;
-    min-height: 7.5rem;
+    min-height: 100%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
     display: block;
     object-fit: cover;
-    background-color: #ffffff;
   }
 }
 
-/* HOME MANIFIESTO */
+/* PILARES - TABLET HORIZONTAL (hasta 1024px) */
+@media (max-width: 64rem) {
+  .PillarContenedor {
+    padding: 4rem 2rem;
+
+    .PillarP {
+      font-size: 1.875rem;
+    }
+
+    .PillarLi {
+      padding: 2.5rem 0;
+    }
+
+    .PillarImgUl {
+      min-height: 20rem;
+    }
+  }
+}
+
+/* PILARES - TABLET VERTICAL (hasta 768px) */
+@media (max-width: 48rem) {
+  .PillarContenedor {
+    grid-template-columns: 1fr;
+
+    .PillarImgDiv {
+      order: -1;
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      background-color: var(--color-font);
+      padding-bottom: 1.25rem;
+    }
+  }
+}
+/* PILARES - CELULAR (hasta 390px) */
+@media (max-width: 24.375rem) {
+  .PillarContenedor {
+    padding: 2rem 1.25rem;
+
+    .PillarP {
+      font-size: 1.5625rem;
+    }
+
+    .PillarImgUl {
+      min-height: 15rem;
+    }
+
+    .PillarA {
+      width: 100%;
+    }
+  }
+}
+
+/* HOME - MANIFIESTO */
 .Manifesto {
   width: 100%;
-  min-height: 100vh;
+  min-height: 46rem;
 
   display: flex;
   flex-direction: column;
@@ -406,10 +545,11 @@ body {
 
 .ManifestoVideo {
   width: 100%;
-  height: 100%;
+  min-height: 100%;
   position: absolute;
-  top: 0;
-  left: 0;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
   object-fit: cover;
   z-index: 0;
 }
@@ -477,11 +617,73 @@ body {
   color: var(--color-primario);
 }
 
-/* HOME ESCENARIOS */
+/* MANIFIESTO - TABLET HORIZONTAL (hasta 1024px) */
+@media (max-width: 64rem) {
+  .Manifesto {
+    min-height: 40rem;
+  }
+
+  .ManifestoArticle {
+     padding: 3rem 2.5rem 4rem;
+  }
+
+  .ManifestoH2 {
+    font-size: 2.375rem;
+  }
+
+  .ManifestoP {
+    font-size: 1rem;
+  }
+}
+/* MANIFIESTO - TABLET VERTICAL (hasta 768px) */
+@media (max-width: 48rem) {
+  .Manifesto {
+    min-height: 36rem;
+  }
+
+ .ManifestoArticle {
+  padding: 2rem;
+ }
+  
+  .ManifestoH2{
+    font-size: 1.875rem;
+  }
+
+  .ManifestoP {
+    font-size: .875rem;
+  }
+}
+
+/* MANIFIESTO - CELULAR (hasta 390px) */
+@media (max-width: 24.375rem) {
+  .Manifesto {
+    min-height: 37.5rem;
+  }
+
+  .ManifestoArticle {
+    padding: 1.25rem;
+  }
+
+  .ManifestoH2 {
+    font-size: 1.5625rem;
+  }
+
+  .ManifestoP {
+    font-size: .9375rem;
+    margin-bottom: .9375rem;
+    line-height: 1.5rem;
+  }  
+
+  .ManifestoA {
+    width: 100%;
+  }
+}
+
+/* HOME - ESCENARIOS */
 .Scenario {
   width: 100%;
   padding: 5rem 3rem;
-  background-color: #ffffff;
+  background-color: var(--color-font);
 
   display: flex;
   flex-direction: column;
@@ -560,7 +762,7 @@ body {
 }
 
 .ScenarioReverse {
-  background-color: #ffffff;
+  background-color: var(--color-font);
 
   .ScenarioArticle {
     flex-direction: row-reverse;
@@ -572,7 +774,94 @@ body {
   }
 }
 
-/* HOME CIERRE */
+/* ESCENARIO - TABLET HORIZONTAL (hasta 1024px) */
+@media (max-width: 64rem) {
+  .Scenario {
+    padding: 5rem 2rem;
+
+    .ScenarioArticle {
+      gap: 2rem;
+    }
+
+    .ScenarioH3 {
+      font-size: 1.875rem;
+    }
+
+    .ScenarioP {
+      font-size: 1rem;
+    }
+  }
+}
+
+/* ESCENARIO - TABLET VERTICAL (hasta 768px) */
+@media (max-width: 48rem) {
+  .Scenario {
+    padding: 3.5rem 2rem;
+
+    .ScenarioArticle {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 2rem;
+    }
+
+    .ScenarioVideo,
+    .ScenarioImg {
+      width: 100%;
+      min-height: 20rem;
+    }
+
+    .ScenarioText {
+      width: 100%;
+    }
+  }
+
+  .ScenarioReverse {
+    .ScenarioArticle {
+      flex-direction: column;
+      text-align: left;
+    }
+
+    .ScenarioText {
+      align-items: flex-start;
+    }
+  }
+}
+
+/* ESCENARIO - CELULAR (hasta 390px) */
+@media (max-width: 24.375rem) {
+  .Scenario {
+    padding: 1.25rem;
+
+    .ScenarioVideo, 
+    .ScenarioImg {
+      min-height: 13.5rem;
+    }
+
+    .ScenarioArticle { 
+      gap: 1.5rem; 
+    }
+
+    .ScenarioText { 
+      gap: 0.875rem; 
+    }
+
+    .ScenarioH3 {
+      font-size: 1.5rem;
+      letter-spacing: .0938rem;
+    }
+
+    .ScenarioP {
+      font-size: .9375rem;
+      line-height: 1.5rem;
+    }
+
+    .ScenarioA {
+      width: 100%;
+    }
+  }
+}
+
+/* HOME - CIERRE */
 .CierreArticle {
   display: flex;
   padding: 6rem 2rem;
@@ -652,11 +941,51 @@ body {
   color: var(--color-primario);
 }
 
-/* HOME FOOTER */
+/* CIERRE - TABLET HORIZONTAL (hasta 1024px) */
+@media (max-width: 64rem) {
+  .CierreH2 {
+    font-size: 4rem;
+  }
+}
+
+/* CIERRE - TABLET VERTICAL (hasta 768px) */
+@media (max-width: 48rem) {
+  .CierreArticle {
+    padding: 4.5rem 2rem;
+  }
+
+  .CierreH2 {
+    font-size: 3rem;
+    line-height: 3.3rem;
+  }
+
+  .CierreP {
+    font-size: .9375rem;
+  }
+}
+
+/* CIERRE - CELULAR (hasta 390px) */
+@media (max-width: 24.375rem) {
+  .CierreArticle {
+    padding: 3.5rem 1.25rem;
+  }
+
+  .CierreH2 {
+    font-size: 1.875rem;
+    line-height: 2.1875rem;
+  }
+
+  .CierreA, .CierreASecundario {
+    width: 100%;
+  }
+}
+
+/* FOOTER */
 .FooterContainer {
   width: 100%;
   background-color: var(--color-secundario);
   padding: 3.5rem 4rem 3rem;
+  border-top: .0625rem solid var(--color-border);
 }
 
 .FooterGrid {
@@ -669,7 +998,7 @@ body {
   align-items: start;
 }
 
-/* Logo */
+/* footer - Logo  */
 .LogoFooterDiv {
   width: 100%;
   display: flex;
@@ -684,7 +1013,7 @@ body {
 
 .LogoFooterDivImg {
   width: 11.25rem;
-  height: auto;
+  min-height: auto;
   display: block;
 }
 
@@ -697,7 +1026,7 @@ body {
   line-height: 1.375rem;
 }
 
-/* Footer redes */
+/* Footer - redes */
 .SocialFooterNav {
   display: flex;
   align-items: center;
@@ -729,7 +1058,7 @@ body {
   border-bottom-color: var(--color-primario);
 }
 
-/* Footer nav */
+/* Footer - nav */
 .FooterNav {
   width: 100%;
   display: flex;
@@ -743,7 +1072,7 @@ body {
   font-family: "Montserrat", sans-serif;
   font-size: 1rem;
   font-weight: 500;
-  line-height: 24px;
+  line-height: 1.5rem;
 }
 
 .FooterNavUl {
@@ -771,7 +1100,7 @@ body {
   border-bottom-color: var(--color-primario);
 }
 
-/* Footer contacto */
+/* Footer - contacto */
 .FooterContact {
   width: 100%;
   display: flex;
@@ -814,7 +1143,7 @@ body {
   border-bottom-color: var(--color-primario);
 }
 
-/* Footer catálogo */
+/* Footer - catálogo */
 .FooterCatalogDiv {
   width: 100%;
   display: flex;
@@ -841,10 +1170,10 @@ body {
 }
 
 .FooterCatalogA {
-  display: inline-flex;
   width: 100%;
   max-width: 14.875rem;
-  height: 3rem;
+  min-height: 3rem;
+  display: inline-flex;
   justify-content: center;
   align-items: center;
   gap: .75rem;
@@ -869,18 +1198,65 @@ body {
 .FooterBottom {
   width: 100%;
   background-color: var(--color-secundario);
-  border-top: .0625rem solid #242424;
+  border-top: .0625rem solid var(--color-border);
   padding: 1.5rem;
   text-align: center;
-  color: #8c8c8c;
+  color: var(--color-font-secundaria);
   font-family: "Montserrat", sans-serif;
   font-size: .75rem;
+}
+
+/* FOOTER - TABLET HORIZONTAL (hasta 1024px) */
+@media (max-width: 64rem) {
+  .FooterContainer {
+    padding: 2.5rem;
+  }
+
+  .FooterGrid {
+    gap: 2rem;
+  }
+}
+
+/* FOOTER - TABLET VERTICAL (hasta 768px) */
+@media (max-width: 48rem) {
+  .FooterGrid {
+    grid-template-columns: repeat(2, 1fr)
+  }
+
+  .FooterContainer {
+    padding: 3rem 2rem;
+  }
+}
+
+/* FOOTER - CELULAR (hasta 390px) */
+@media (max-width: 24.375rem) {
+  .FooterGrid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .FooterContainer {
+    padding: 2.5rem 1.25rem;
+  }
+
+  .FooterCatalogA {
+    max-width: 100%;
+  } 
+
+  .LogoFooterP,
+  .FooterCatalogP {
+    max-width: 100%;
+  }
+
+  .FooterBottom {
+    padding: 1.25rem;
+  }
 }
 
 /* =========================================
    3. PRODUCTOS
    ========================================= */
-/* PRODUCTOS HOME */
+/* PRODUCTOS - HOME */
 .Productos {
   width: 100%;
   background-color: var(--color-primario);
@@ -927,8 +1303,8 @@ body {
   flex-direction: column;
   justify-content: space-between;
   gap: .75rem;
-  border: .0625rem solid #CCC;
-  background: #FFF;
+  border: .0625rem solid var(--color-sombra);
+  background: var(--color-font);
 }
 
 .ProductosDivImgA {
@@ -936,13 +1312,13 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  border: .0625rem solid #D1D1D1;
-  background: #EDEDED;
+  border: .0625rem solid var(--color-font-secundaria);
+  background: var(--color-font);
 }
 
 .ProductosDivImg {
   width: 100%;
-  height: 12.2813rem;
+  min-height: 12.2813rem;
 }
 
 .ProductosDivInfo {
@@ -965,7 +1341,7 @@ body {
 
 .ProductosDivP {
   width: 100%;
-  color: #666;
+  color: var(--color-font-secundaria);
   font-family: "Inter", sans-serif;
   font-size: .9375rem;
   font-weight: 400;
@@ -975,7 +1351,7 @@ body {
 
 .ProductosDivBtn {
   width: 100%;
-  height: 2.75rem;
+  min-height: 2.75rem;
   background: var(--color-primario);
   display: flex;
   justify-content: center;
@@ -985,9 +1361,152 @@ body {
   font-size: .875rem;
   font-weight: 500;
   text-decoration: none;
+  border-radius: .3125rem;
 }
 
 .ProductosDivBtn:hover {
+  background-color: var(--color-secundario);
+  border-color: var(--color-primario);
+  color: var(--color-primario);
+}
+
+/* PRODUCTOS - DISTRIBUIDORES */
+.DistribuidoresSection {
+  width: 100%;
+  background-color: var(--color-secundario);
+  color: var(--color-font);
+  padding: 5.5rem 2rem;
+}
+
+.DistribuidoresContenedor {
+  width: 100%;
+  max-width: 75rem;
+  margin: 0 auto;
+}
+
+/* Distribuidores - Cabecera */
+.DistribuidoresHeader {
+  margin-bottom: 3rem;
+}
+
+.DistribuidoresSpan {
+  display: block;
+  margin-bottom: 1rem;
+  font-family: "Inter", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-font);
+}
+
+.DistribuidoresH2 {
+  margin: 0 0 0.875rem;
+  font-family: "Inter", sans-serif;
+  font-size: 2.25rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--color-font);
+}
+
+.DistribuidoresP {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--color-font);
+}
+
+/* Cuadrícula de 4 columnas x 2 filas */
+.DistribuidoresGrid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.DistribuidoresCard {
+  background-color: #141414; /* color provisional */
+  border: 1px solid var(--color-border);
+  min-height: 8.5rem;
+  padding: 2rem 1.25rem;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 0.625rem;
+  transition: border-color 0.25s ease;
+}
+
+.DistribuidoresCard:hover {
+  border-color: var(--color-font-secundaria);
+}
+
+.DistribuidoresLogo {
+  font-family: "Inter", sans-serif;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-font);
+}
+
+/* Acá va el logo de los distribuidores */
+.DistribuidoresLogoImg {
+  max-width: 8.5rem;
+  max-height: 2.5rem;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.DistribuidoresCiudad {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: var(--color-font-secundaria);
+}
+
+.DistribuidoresCierre {
+  margin-top: 2.5rem;
+  padding-top: 2.25rem;
+  border-top: 1px solid var(--color-border);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.DistribuidoresCierreP {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--color-font);
+}
+
+.DistribuidoresBoton {
+  background-color: var();
+  color: var(--color-font);
+  border: 1px solid var(--color-font);
+  border-radius: .3125rem;
+  padding: 0.875rem 2rem;
+  font-family: "Inter", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.DistribuidoresBoton:hover {
   background-color: var(--color-secundario);
   border-color: var(--color-primario);
   color: var(--color-primario);
@@ -998,8 +1517,8 @@ body {
 /* =========================================
    4. SOPORTE TÉCNICO
    ========================================= */
-/* HOME SOPORTE */
-.SoporteSection{
+/* HOME - SOPORTE */
+.SoporteSection {
   width: 100%;
   min-height: 39.375rem;
   background-color: var(--color-primario);
@@ -1007,17 +1526,17 @@ body {
   padding: 8.125rem 2rem 4.5rem;
 }
 
-.SoporteContenedor{
+.SoporteContenedor {
   width: 100%;
   max-width: 75rem;
   margin: 0 auto;
 }
 
-.SoporteHeader{
+.SoporteHeader {
   max-width: 40.625rem;
   margin-bottom: 3rem;
 }
-.SoporteSpan{
+.SoporteSpan {
   display: inline-block;
   margin-bottom: 1rem;
   font-family: "Inter", sans-serif;
@@ -1027,7 +1546,7 @@ body {
   text-transform: uppercase;
   color: var(--color-secundario);
 }
-.SoporteH2{
+.SoporteH2 {
   font-family: "Inter", sans-serif;
   font-size: 2.625rem;
   font-weight: 600;
@@ -1036,7 +1555,7 @@ body {
   margin: 0 0 1.25rem;
   color: var(--color-secundario);
 }
-.SoporteP{
+.SoporteP {
   font-family: "Inter", sans-serif;
   font-size: .9375rem;
   font-weight: 400;
@@ -1044,13 +1563,13 @@ body {
   margin: 0;
   color: var(--color-secundario);
 }
-.SoporteDiv{
+.SoporteDiv {
   width: 100%;
   display: grid;
   grid-template-columns: repeat( 3, 1fr );
   gap: 1.5rem;
 }
-.SoporteDivArticle{
+.SoporteDivArticle {
   background-color: var(--color-font);
   padding: 2rem 1.75rem;
   border-radius: .125rem;
@@ -1058,13 +1577,13 @@ body {
   flex-direction: column;
   align-items: flex-start;
 }
-.SoporteDivImg{
+.SoporteDivImg {
   width: 1.5rem;
-  height: 1.5rem;
+  min-height: 1.5rem;
   display: block;
   margin-bottom: 2rem;
 }
-.SoporteDivH3{
+.SoporteDivH3 {
   margin: 0 0 .625rem;
   font-family: "Inter", sans-serif;
   font-size: 1.0625rem;
@@ -1072,7 +1591,7 @@ body {
   line-height: 1.3;
   color: var(--color-secundario);
 }
-.SoporteDivP{
+.SoporteDivP {
   margin: 0;
   font-family: "Inter", sans-serif;
   font-size: .875rem;
@@ -1081,8 +1600,8 @@ body {
   color: var(--color-secundario);
 }
 
-/* PLANOS SOPORTE */
-.ManualesSection{
+/* PLANOS - SOPORTE */
+.ManualesSection {
   width: 100%;
   min-height: 36rem;
   background-color: var(--color-secundario);
@@ -1093,7 +1612,7 @@ body {
   gap: 1.75rem;
 }
 
-.ContenedorManualesDiv{
+.ContenedorManualesDiv {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -1101,14 +1620,20 @@ body {
   align-self: stretch;
 }
 
-.ManualesArticle{
+.ManualesArticle {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: .75rem;
   align-self: stretch;
 }
-.ManualesJH2{
+
+.ManualesImg{
+  width: 2rem;
+  height: 2.5rem;
+}
+
+.ManualesJH2 {
   color: var(--color-font);
   font-family: "Inter", sans-serif;
   font-size: 1.875rem;
@@ -1116,7 +1641,7 @@ body {
   font-weight: 500;
   line-height: 2.375rem;
 }
-.ManualesP{
+.ManualesP {
   color: var(--color-font);
   font-family: "Inter", sans-serif;
   font-size: 1rem;
@@ -1124,47 +1649,53 @@ body {
   font-weight: 400;
   line-height: 1.5rem;
 }
-.ManualesDiv{
+.ManualesDiv {
   width: 100%;
   display: grid;
   grid-template-columns: repeat( 4, 1fr );
   gap: 1.5rem;
 }
 
-.ManualesDivArticle{
+.ManualesDivArticle {
   width: 18.375rem;
-  height: 19.75rem;
+  min-height: 19.75rem;
   display: flex;
   padding: 1.5rem 1.25rem;
   flex-direction: column;
   align-items: flex-start;
-  border: .0625rem solid #C4C4C4;
+  border: .0625rem solid var(--color-font-secundaria);
   background: var(--color-font);
   gap: 1.25rem;
 }
-.ManualSgv{
+
+.ManualSgv {
   width: 2rem;
-  height: 2.5rem;
+  min-height: 2.5rem;
 }
-.ManualesDivH3{
+
+.ManualesDivH3 {
   width: 15.875rem;
-  color: #1F1F1F;
+  color: var(--color-secundario);
   font-family: "Inter", sans-serif;
   font-size: 20px;
   font-style: normal;
   font-weight: 500;
   line-height: 1.75rem;
 }
-.ManualesDivP{
+
+.ManualesDivP {
   width: 15.875rem;
-  color: #666;
+  color: var(--color-font-secundaria);
   font-family: "Inter", sans-serif;
   font-size: 0.875rem;
   font-style: normal;
   font-weight: 400;
   line-height: 1.375rem;
 }
-.ManualesDivA{
+
+.ManualesDivA {
+  width: 15.875rem;
+  min-height: 3rem;
   color: var(--color-font);
   font-family: "Inter", sans-serif;
   font-size: 0.875rem;
@@ -1172,10 +1703,9 @@ body {
   font-weight: 500;
   line-height: 1.375rem;
   display: flex;
-  width: 15.875rem;
-  height: 3rem;
   justify-content: center;
   align-items: center;
+  border-radius: 0.3125rem;
   background: var(--color-secundario);
 }
 
@@ -1192,6 +1722,7 @@ body {
 /* =========================================
    5. NOSOTROS
    ========================================= */
+   /* NOSOTROS - QUIÉNES SOMOS */
 .SomosSection {
   width: 100%;
   min-height: 46rem;
@@ -1201,7 +1732,7 @@ body {
   align-items: center;
 }
 
-.SomosContenedorDiv{
+.SomosContenedorDiv {
   width: 100%;
   display: flex;
   flex-flow: row nowrap;
@@ -1210,7 +1741,8 @@ body {
   gap: 1.25rem;
   margin: auto;
 }
-.SomosHeader{
+
+.SomosHeader {
   width: 38.25rem;
   min-height: 500px;
   display: flex;
@@ -1219,9 +1751,9 @@ body {
   align-items: start;
   padding: 5rem 3rem;
   gap: 1.5rem;
-
 }
-.SomosSpan{
+
+.SomosSpan {
   color: var(--color-secundario);
   font-family: "Inter", sans-serif;
   font-size: 0.75rem;
@@ -1230,7 +1762,8 @@ body {
   font-weight: 500;
   line-height: 1.125rem;
 }
-.SomosH2{
+
+.SomosH2 {
   color: var(--color-secundario);
   font-family: "Barlow Condensed", sans-serif;
   font-size: 3.25rem;
@@ -1238,7 +1771,8 @@ body {
   font-weight: 700;
   line-height: 3.625rem;
 }
-.SomosP{
+
+.SomosP {
   color: var(--color-secundario);
   font-family: "Inter", sans-serif;
   font-size: 1.125rem;
@@ -1246,14 +1780,16 @@ body {
   font-weight: 400;
   line-height: 1.75rem;
 }
-.SomosImg{
+
+.SomosImg {
   width: 38.25rem;
   min-height: 28.6875rem;
-  border: 1px solid #C7C7C7;
-  background: #EDEDED;
+  border: 1px solid var(--color-font-secundaria);
+  background: var(--color-font);
 }
 
-.HistoriaSection{
+/* NOSOTROS - HISTORIA */
+.HistoriaSection {
   width: 100%;
   min-height: 17.125rem;
   background-color: var(--color-secundario);
@@ -1264,7 +1800,7 @@ body {
   align-self: stretch;
 }
 
-.HistoriaContenedorDiv{
+.HistoriaContenedorDiv {
   width: 100%;
   display: flex;
   flex-flow: row nowrap;
@@ -1273,19 +1809,21 @@ body {
   gap: 1rem;
 }
 
-.HistoriaDiv{
+.HistoriaDiv {
   width: 25rem;
 }
-.HistoriaSpan{
+
+.HistoriaSpan {
   color: var(--color-font);
   font-family: "Inter", sans-serif;
   font-size: 0.75rem;
+  text-transform: uppercase;
   font-style: normal;
   font-weight: 500;
   line-height: 1.125rem;
 }
 
-.HistoriaH2{
+.HistoriaH2 {
   color: var(--color-font);
   font-family:  "Barlow Condensed", sans-serif;
   font-size: 2rem;
@@ -1294,13 +1832,13 @@ body {
   line-height: 2.5rem;
 }
 
-.HistoriaContenido{
+.HistoriaContenido {
   display: flex;
   flex-direction: column;
   gap: 1rem;
 }
 
-.HistoriaP{
+.HistoriaP {
   color: var(--color-font);
   font-family: "Inter", sans-serif;
   font-size: 1.125rem;
@@ -1311,7 +1849,8 @@ body {
   margin: 0;
 }
 
-.NuestrosPilaresSection{
+/* NOSOTROS - NUESTROS PILARES */
+.NuestrosPilaresSection {
   width: 100%;
   min-height: 31rem;
   background-color: var(--color-primario);
@@ -1321,28 +1860,29 @@ body {
   align-items: flex-start;
 }
 
-.ContenedorNuestrosPilares{
+.ContenedorNuestrosPilares {
   width: 83rem;
   min-height: 21.1rem;
   gap: 2rem;
 }
 
-.CabeceraPilaresDiv{
+.CabeceraPilaresDiv {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 0.75rem;
 
 }
-.NuestrosPilaresSpan{
+.NuestrosPilaresSpan {
   color: var(--color-secundario);
   font-family: "Inter", sans-serif;
   font-size: 0.75rem;
+  text-transform: uppercase;
   font-style: normal;
   font-weight: 500;
   line-height: 1.125rem;
 }
-.NuestrosPilaresH2{
+.NuestrosPilaresH2 {
   color: var(--color-secundario);
   font-family: "Inter", sans-serif;
   font-size: 2rem;
@@ -1352,7 +1892,7 @@ body {
   margin: 0 0 2.5rem 0;
 }
 
-.NuestrosPilaresDiv{
+.NuestrosPilaresDiv {
   width: 83rem;
   min-height: 16.7rem;
   display: grid;
@@ -1360,22 +1900,24 @@ body {
   gap: 3rem;
 }
 
-.NuestrosPilaresArticle{
+.NuestrosPilaresArticle {
   display: flex;
   width: 18.375rem;
   height: 14.75rem;
   padding: 1.75rem 1.5rem;
   flex-direction: column;
   align-items: flex-start;
-  border: 1px solid #CCC;
-  background: #FFF;
+  border: 1px solid var(--color-sombra);
+  background: var(--color-font);
   gap: 1.25rem;  
 }
-.NuestrosPilaresImg{
+
+.NuestrosPilaresImg {
   width: 2rem;
-  height: 2rem;
+  min-height: 2rem;
 }
-.NuestrosPilaresH3{
+
+.NuestrosPilaresH3 {
   color: var(--color-secundario);
   font-family: "Inter", sans-serif;
   font-size: 1.25rem;
@@ -1383,19 +1925,486 @@ body {
   font-weight: 500;
   line-height: 1.75rem;
 }
-.NuestrosPilaresP{
+
+.NuestrosPilaresP {
   color: var(--color-secundario);
   font-family: "Inter", sans-serif;
   font-size: 1rem;
   font-style: normal;
   font-weight: 400;
-  line-height: 1.5rem; /* 150% */
+  line-height: 1.5rem;
 }
 
+/* NOSOTROS - USO */
+.UsoSection {
+  width: 100%;
+  background-color: var(--color-secundario);
+  color: var(--color-font);
+  padding: 6rem 2rem;
+}
+
+.UsoContenedorDiv {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.UsoHeader {
+  margin-bottom: 2.75rem;
+}
+
+.UsoSpan {
+  display: block;
+  margin-bottom: 1rem;
+  font-family: "Inter", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-sombra);
+}
+
+.UsoH2 {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  font-size: 2.25rem;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--color-font);
+}
+
+.GaleriaUsoDiv {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.GaleriaUsoArticle {
+  background-color: var(--color-font);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.GaleriaUsoImg {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+  background-color: var(--color-sombra);
+}
+
+.GaleriaUsoTexto {
+  padding: 1.75rem 1.5rem 2rem;
+}
+
+.GaleriaUsoH3 {
+  font-family: "Inter", sans-serif;
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--color-secundario);
+  margin: 0 0 0.5rem;
+}
+
+.GaleriaUsoP {
+  font-family: "Inter", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--color-secundario);
+  margin: 0;
+}
+
+/* NOSOTROS - CIFRAS */
+.CifrasSection {
+  width: 100%;
+  background-color: var(--color-primario);
+  padding: 5rem 2rem;
+}
+
+.CifrasContenedor {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.CifrasArticle {
+  margin-bottom: 2.5rem;
+}
+
+.CifrasH2 {
+  font-family: "Inter", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--color-secundario);
+  margin: 0;
+}
+
+.CifrasDiv {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.CifrasItem {
+  border-top: 2px solid var(--color-font-secundaria);
+  padding-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.CifrasNumero {
+  font-family: "Inter", sans-serif;
+  font-size: 2.75rem;
+  font-weight: 500;
+  line-height: 1.1;
+  color: var(--color-secundario);
+}
+
+.CifrasP {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--color-secundario);
+}
+
+/* NOSOTROS - CIERRE */
+.CierreNosotrosArticle {
+  width: 100%;
+  min-height: 22rem;
+  background-color: var(--color-sombra);
+  padding: 6rem 2rem;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.CierreNosotrosH2 {
+  margin: 0 0 1rem;
+  font-family: "Inter", sans-serif;
+  font-size: 2.25rem;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--color-secundario);
+}
+
+.CierreNosotrosP {
+  margin: 0 0 2.25rem;
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--color-font-secundaria);
+}
+
+.CierreNosotrosDiv {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.CierreNosotrosA,
+.CierreNosotrosASecundario {
+  min-width: 11.5rem;
+  padding: 0.875rem 1.75rem;
+  font-family: "Inter", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: 0.3125rem;
+  text-align: center;
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+/* Botón primario (oscuro) */
+.CierreNosotrosA {
+  background-color: var(--color-secundario);
+  color: var(--color-font);
+}
+
+.CierreNosotrosA:hover {
+  background-color: var(--color-font);
+  color: var(--color-secundario);
+}
+
+/* Botón secundario (con borde) */
+.CierreNosotrosASecundario {
+  background-color: var(--color-font);
+  color: var(--color-secundario);
+  border: 1px solid var(--color-font);
+}
+
+.CierreNosotrosASecundario:hover {
+  background-color: var(--color-secundario);
+  border-color: var(--color-secundario);
+  color: var(--color-font);
+}
 
 /* =========================================
    6. CONTACTO
    ========================================= */
+/* CONTACTO - BANNER */
+.ContactenosArticle{
+  width: 100%;
+  min-height: 16.875rem;
+  background-color: var(--color-secundario);
+  display: flex;
+  padding: 8rem 4rem 6rem;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.ContactenosH1{
+  color: var(--color-font);
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  font-style: normal;
+  text-transform: uppercase;
+  font-weight: 500;
+  line-height: 1.125rem;
+}
+
+.ContactenosP{
+  color: var(--color-font);
+  text-align: center;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 2.75rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 3.25rem;
+}
+
+/* CONTACTO - FORMULARIO */
+.ContactoFormSection {
+  width: 100%;
+  background-color: var(--color-primario);
+  padding: 5rem 2rem;
+}
+
+.ContactoFormContenedor {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: 3.5rem;
+  align-items: start;
+}
+
+/* Tarjeta Gris */
+.ContactoInfoAside {
+  background-color: var(--color-font);
+  padding: 2.5rem 2.25rem;
+}
+
+.ContactoLogoImg {
+  max-width: 11rem;
+  min-height: auto;
+  display: block;
+  margin-bottom: 1.5rem;
+}
+
+.ContactoInfoH3 {
+  margin: 0 0 1.25rem;
+  font-family: "Inter", sans-serif;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-secundario);
+}
+
+.ContactoDatoItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.125rem 0;
+  border-bottom: 1px solid #d9d9d9;
+}
+
+.ContactoDatoIcono {
+  width: 1.25rem;
+  min-height: 1.25rem;
+  margin-top: 0.15rem;
+  flex-shrink: 0;
+}
+
+.ContactoDatoTexto {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.ContactoDatoTitulo {
+  font-family: "Inter", sans-serif;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-secundario);
+}
+
+.ContactoDatoP {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--color-font-secundaria);
+}
+
+.ContactoNotaP {
+  margin: 1.5rem 0 0;
+  font-family: "Inter", sans-serif;
+  font-size: 0.75rem;
+  color: var(--color-secundario);
+}
+
+/* CONTACTO - MAPA */
+.UbicacionSection {
+  width: 100%;
+  background-color: var(--color-primario);
+  padding: 2rem 2rem 4rem;
+}
+
+.UbicacionContenedor {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Cabecera con título a la izquierda y botón a la derecha */
+.UbicacionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.UbicacionH2 {
+  margin: 0 0 0.35rem;
+  font-family: "Inter", sans-serif;
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--color-secundario);
+}
+
+.UbicacionP {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  font-size: 0.875rem;
+  color: var(--color-secundario);
+}
+
+/* Botón blanco "Cómo llegar" */
+.UbicacionBoton {
+  background-color: var(--color-font);
+  color: var(--color-secundario);
+  border: 1px solid var(--color-font-secundaria);
+  border-radius: .3125rem;
+  padding: 0.75rem 1.5rem;
+  font-family: "Inter", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.UbicacionBoton:hover {
+  background-color: var(--color-secundario);
+  border-color: var(--color-secundario);
+  color: var(--color-font);
+}
+
+/* Caja del mapa */
+.UbicacionMapaDiv {
+  width: 100%;
+  height: 24rem;
+  overflow: hidden;
+}
+
+.UbicacionIframe {
+  width: 100%;
+  min-height: 100%;
+  border: none;
+  display: block;
+}
+
+/* CONTACTO - DERCARGAR PDF */
+.CatalogoSection {
+  width: 100%;
+  background-color: var(--color-sombra);
+  padding: 3.5rem 2rem;
+}
+
+.CatalogoContenedor {
+  width: 100%;
+  max-width: 75rem;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+}
+
+.CatalogoH2 {
+  margin: 0 0 0.5rem;
+  font-family: "Inter", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--color-secundario);
+}
+
+.CatalogoP {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--color-font-secundaria)
+}
+
+/* Botón oscuro con icono */
+.CatalogoBoton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  background-color: var(--color-secundario);
+  color: var(--color-font);
+  border: 1px solid var(--color-secundario);
+  border-radius: .3125rem;
+  padding: 0.875rem 1.75rem;
+  font-family: "Inter", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.CatalogoBoton:hover {
+  background-color: transparent;
+  color: var(--color-secundario);
+}
+
+.CatalogoIcono {
+  width: 1rem;
+  min-height: 1rem;
+  flex-shrink: 0;
+}
+
+
 
 
 

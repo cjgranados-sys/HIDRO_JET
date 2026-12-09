@@ -10,45 +10,132 @@
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
-    <!-- 1. HEADER -->
+    <!-- HEADER -->
     <header class="Header" id="Inicio">
-        <h1 class="HeaderH1">
-            <a href="#Inicio" class="HeaderA">
-                <img src="./assets/HIDROJET-logo-azul-equipo.png" alt="Hidrojet" class="HeaderImg">
-            </a>
-        </h1>
+            <h1 class="HeaderH1">
+                <a href="index.html" class="HeaderA">
+                    <img src="./assets/hidrojet_logo.png" alt="Hidrojet" class="HeaderImg">
+                </a>
+            </h1>
 
-        <nav class="Menu" aria-label="Navegación principal">
-            <ul class="MenuUl">
-                <li class="MenuLi">
-                    <a href="#Productos" class="MenuA">Productos</a>
-                </li>
-                <li class="MenuLi">
-                    <a href="#SoporteTecnico" class="MenuA">Soporte Técnico</a>
-                </li>
-                <li class="MenuLi">
-                    <a href="#Distribuidores" class="MenuA">Distribuidores</a>
-                </li>
-                <li class="MenuLi">
-                    <a href="#Nosotros" class="MenuA">Nosotros</a>
-                </li>
-                <li class="MenuLi">
-                    <a href="#Contacto" class="MenuA">Contacto</a>
-                </li>
-            </ul>
-        </nav>
-    </header>
+            <nav class="Menu" aria-label="Navegación principal">
+                <ul class="MenuUl">
+                    <li class="MenuLi">
+                        <a href="productos.html" class="MenuA">Productos</a>
+                    </li>
+                    <li class="MenuLi">
+                        <a href="soporte.html" class="MenuA">Soporte Técnico</a>
+                    </li>
+                    <li class="MenuLi">
+                        <a href="productos.html" class="MenuA">Distribuidores</a>
+                    </li>
+                    <li class="MenuLi">
+                        <a href="nosotros.html" class="MenuA">Nosotros</a>
+                    </li>
+                    <li class="MenuLi">
+                        <a href="contacto.html" class="MenuA">Contacto</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
 
+    <main>
+        <!-- CONTACTENOS-->
+        <article class="ContactenosArticle">
+            <h1 class="ContactenosH1">Contáctenos</h1>
+            <p class="ContactenosP">Conectamos tu trabajo con nuevas posibilidades.</p>
+        </article>
+
+                <!-- COLUMNA DERECHA: TARJETA DE INFORMACIÓN -->
+                <aside class="ContactoInfoAside">
+                    <img src="./assets/hidrojet_logo.png" alt="Logo HIDROJET" class="ContactoLogoImg">
+                    <h3 class="ContactoInfoH3">Hablemos de tu próximo proyecto.</h3>
+        
+                    <div class="ContactoDatoItem">
+                        <img src="./assets/location_on_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" aria-hidden="true" class="ContactoDatoIcono">
+                        <div class="ContactoDatoTexto">
+                            <span class="ContactoDatoTitulo">Dirección</span>
+                            <p class="ContactoDatoP">Carrera 38 No. 69D - 111<br>Barranquilla, Colombia</p>
+                        </div>
+                    </div>
+        
+                    <div class="ContactoDatoItem">
+                        <img src="./assets/mail_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" aria-hidden="true" class="ContactoDatoIcono">
+                        <div class="ContactoDatoTexto">
+                            <span class="ContactoDatoTitulo">E-Mail</span>
+                            <p class="ContactoDatoP">hidrojet@gmail.com</p>
+                        </div>
+                    </div>
+        
+                    <div class="ContactoDatoItem">
+                        <img src="./assets/phone_in_talk_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" aria-hidden="true" class="ContactoDatoIcono">
+                        <div class="ContactoDatoTexto">
+                            <span class="ContactoDatoTitulo">Teléfono</span>
+                            <p class="ContactoDatoP">+57 300 483 0794</p>
+                        </div>
+                    </div>
+        
+                    <div class="ContactoDatoItem">
+                        <img src="./assets/chat_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" aria-hidden="true" class="ContactoDatoIcono">
+                        <div class="ContactoDatoTexto">
+                            <span class="ContactoDatoTitulo">WhatsApp</span>
+                            <p class="ContactoDatoP">+57 300 483 0794</p>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- MAPA CONTACTENOS -->
+        <section class="UbicacionSection" id="Ubicacion">
+            <div class="UbicacionContenedor">
+        
+                <header class="UbicacionHeader">
+                    <div class="UbicacionTexto">
+                        <h2 class="UbicacionH2">Nuestra ubicación</h2>
+                        <p class="UbicacionP">Horario de atención: Lunes a Viernes 8:00am - 5:00pm / Sábados 8:00am - 2:00pm</p>
+                    </div>
+        
+                    <a href="https://www.google.com/maps/dir/?api=1&destination=10.98453308917728,-74.81129712519189"
+                        target="_blank" rel="noopener noreferrer" class="UbicacionBoton">
+                        Cómo llegar ↗
+                    </a>
+                </header>
+        
+                <div class="UbicacionMapaDiv">
+                    <iframe class="UbicacionIframe"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.7194875400423!2d-74.81129712519189!3d10.98453308917728!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8ef42d6890badcef%3A0x85b5acebb75e702d!2sCALIMAX%20DEL%20CARIBE%20S.A.S.!5e0!3m2!1ses!2ses!4v1796226801343!5m2!1ses!2ses"
+                        allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+                        title="Mapa de ubicación de HIDROJET - Calimax del Caribe S.A.S.">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+        <section class="CatalogoSection" id="Catalogo">
+            <div class="CatalogoContenedor">
+                <div class="CatalogoTexto">
+                    <h2 class="CatalogoH2">Descargar catálogo PDF de exportación</h2>
+                    <p class="CatalogoP">Consulta la gama de equipos para tu próxima compra.</p>
+                </div>
+        
+                <a href="./assets/catalogo-hidrojet.pdf" download class="CatalogoBoton">
+                    <span>Descargar PDF &darr;</span>
+                    
+                </a>
+            </div>
+        </section>
+    </main>
     
-
+    <!-- FOOTER -->
     <footer class="Footer">
             <div class="FooterContainer">
                 <div class="FooterGrid">
 
                     <!-- Logo y redes footer -->
                     <div class="LogoFooterDiv">
-                        <a href="#Inicio" class="LogoFooterA" aria-label="Volver al inicio de HIDROJET">
-                            <img src="./assets/HIDROJET-logo-azul-equipo.png" alt="HIDROJET" class="LogoFooterDivImg">
+                        <a href="index.html" class="LogoFooterA" aria-label="Volver al inicio de HIDROJET">
+                            <img src="./assets/hidrojet_logo.png" alt="HIDROJET" class="LogoFooterDivImg">
                         </a>
                         <p class="LogoFooterP">
                             Equipos de fumigación a presión para el mercado de exportación.
@@ -71,11 +158,11 @@
                     <nav class="FooterNav" aria-label="Navegación en pie de página">
                         <h3 class="FooterNavH4">Navegación</h3>
                         <ul class="FooterNavUl">
-                            <li class="FooterNavLi"><a href="#Productos" class="FooterNavA">Productos</a></li>
-                            <li class="FooterNavLi"><a href="#SoporteTecnico" class="FooterNavA">Soporte técnico</a>
+                            <li class="FooterNavLi"><a href="productos.html" class="FooterNavA">Productos</a></li>
+                            <li class="FooterNavLi"><a href="soporte.html" class="FooterNavA">Soporte técnico</a>
                             </li>
-                            <li class="FooterNavLi"><a href="#Nosotros" class="FooterNavA">Quiénes somos</a></li>
-                            <li class="FooterNavLi"><a href="#Contacto" class="FooterNavA">Contáctenos</a></li>
+                            <li class="FooterNavLi"><a href="nosotros.html" class="FooterNavA">Quiénes somos</a></li>
+                            <li class="FooterNavLi"><a href="contacto.html" class="FooterNavA">Contáctenos</a></li>
                         </ul>
                     </nav>
 
@@ -107,7 +194,7 @@
                             Toda la gama en un solo documento de consulta.
                         </p>
                         <a href="#" class="FooterCatalogA">
-                            <span class="FooterCatalogSpan">Descargar catálogo</span>
+                            <span class="FooterCatalogSpan">Descargar catálogo &darr;</span>
                         </a>
                     </div>
 
