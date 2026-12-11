@@ -55,6 +55,11 @@ h1 , h2 , h3 , h4 , h5 , h6 , p , span , a , strong , blockquote , i , b , u , e
   color : inherit;
   overflow-wrap : break-word;
   text-wrap : pretty;
+  hyphens: none;
+  word-break: normal;
+}
+h1, h2, h3 {
+  text-wrap: balance;
 }
 mark {
   background-color : transparent;
@@ -1312,13 +1317,15 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  border: .0625rem solid var(--color-font-secundaria);
+ 
   background: var(--color-font);
 }
 
 .ProductosDivImg {
   width: 100%;
   min-height: 12.2813rem;
+  display: block;
+  object-fit: contain;
 }
 
 .ProductosDivInfo {
@@ -1366,8 +1373,57 @@ body {
 
 .ProductosDivBtn:hover {
   background-color: var(--color-secundario);
-  border-color: var(--color-primario);
   color: var(--color-primario);
+}
+
+/* PRODUCTOS - TABLET HORIZONTAL (hasta 1024px) */
+@media (max-width: 64rem) {
+  .Productos {
+    padding: 3rem 2.5rem 4rem;
+  }
+}
+
+/* PRODUCTOS - TABLET VERTICAL (hasta 768px) */
+@media (max-width: 48rem) {
+  .ProductosDiv {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+
+  .Productos {
+    padding: 2.5rem 2rem 3.5rem;
+  }
+
+  .ProductosArticle {
+    padding-top: 3rem;
+  }
+
+  .ProductosH2 {
+    font-size: 1.625rem;
+  }
+}
+
+/* PRODUCTOS - CELULAR (hasta 390px) */
+@media (max-width: 24.375rem) {
+  .ProductosDiv {
+    grid-template-columns: 1fr;
+  }
+
+  .Productos {
+    padding: 2rem 1.25rem 3rem;
+  }
+
+  .ProductosArticle {
+    padding-top: 6rem;
+  }
+
+  .ProductosH2 {
+    font-size: 1.5rem;
+  }
+
+  .ProductosP {
+    font-size: 0.9375rem;
+  }
 }
 
 /* PRODUCTOS - DISTRIBUIDORES */
@@ -1418,7 +1474,6 @@ body {
   color: var(--color-font);
 }
 
-/* Cuadrícula de 4 columnas x 2 filas */
 .DistribuidoresGrid {
   width: 100%;
   display: grid;
@@ -1427,8 +1482,8 @@ body {
 }
 
 .DistribuidoresCard {
-  background-color: #141414; /* color provisional */
-  border: 1px solid var(--color-border);
+  background-color: var(--color-border);
+  border: .0625rem solid var(--color-border);
   min-height: 8.5rem;
   padding: 2rem 1.25rem;
 
@@ -1454,12 +1509,11 @@ body {
   color: var(--color-font);
 }
 
-/* Acá va el logo de los distribuidores */
 .DistribuidoresLogoImg {
   max-width: 8.5rem;
   max-height: 2.5rem;
   width: auto;
-  height: auto;
+  min-height: auto;
   object-fit: contain;
   display: block;
 }
@@ -1475,7 +1529,7 @@ body {
 .DistribuidoresCierre {
   margin-top: 2.5rem;
   padding-top: 2.25rem;
-  border-top: 1px solid var(--color-border);
+  border-top: .0625rem solid var(--color-border);
 
   display: flex;
   justify-content: space-between;
@@ -1493,9 +1547,11 @@ body {
 }
 
 .DistribuidoresBoton {
-  background-color: var();
+  text-align: center;
+  display: flex; justify-content: center;
+  background-color: transparent;
   color: var(--color-font);
-  border: 1px solid var(--color-font);
+  border: .0625rem solid var(--color-font);
   border-radius: .3125rem;
   padding: 0.875rem 2rem;
   font-family: "Inter", sans-serif;
@@ -1512,7 +1568,71 @@ body {
   color: var(--color-primario);
 }
 
+/* DISTRIBUIDORES - TABLET HORIZONTAL (hasta 1024px) */
+@media (max-width: 64rem) {
+  .DistribuidoresSection {
+    padding: 3rem 2.5rem 4rem;
+  }
 
+  .DistribuidoresH2 {
+    font-size: 1.625rem;
+  }
+
+  .DistribuidoresP {
+    font-size: .9375rem;
+  }
+}
+
+/* DISTRIBUIDORES - TABLET VERTICAL (hasta 768px) */
+@media (max-width: 48rem) {
+  .DistribuidoresGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .DistribuidoresSection {
+    padding: 3rem 2rem 4rem;
+  }
+
+  .DistribuidoresH2 {
+    font-size: 1.625rem;
+  }
+
+  .DistribuidoresP {
+    font-size: .875rem;
+  }
+
+  .DistribuidoresCierre {
+    flex-direction: column; 
+    align-items: flex-start;  
+  }
+
+  .DistribuidoresCierreP {
+    font-size: 1rem;
+  }
+}
+
+/* DISTRIBUIDORES - CELULAR (hasta 390px) */
+@media (max-width: 24.375rem) {
+  .DistribuidoresGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .DistribuidoresSection {
+    padding: 2rem 1.25rem 3rem;
+  }
+
+  .DistribuidoresH2 {
+    font-size: 1.5rem;
+  }
+
+  .DistribuidoresHeader {
+    margin-bottom: 2rem;
+  }
+
+  .DistribuidoresBoton {
+    width: 100%;
+  }
+}
 
 /* =========================================
    4. SOPORTE TÉCNICO
@@ -1536,6 +1656,7 @@ body {
   max-width: 40.625rem;
   margin-bottom: 3rem;
 }
+
 .SoporteSpan {
   display: inline-block;
   margin-bottom: 1rem;
@@ -1546,6 +1667,7 @@ body {
   text-transform: uppercase;
   color: var(--color-secundario);
 }
+
 .SoporteH2 {
   font-family: "Inter", sans-serif;
   font-size: 2.625rem;
@@ -1555,6 +1677,7 @@ body {
   margin: 0 0 1.25rem;
   color: var(--color-secundario);
 }
+
 .SoporteP {
   font-family: "Inter", sans-serif;
   font-size: .9375rem;
@@ -1563,12 +1686,14 @@ body {
   margin: 0;
   color: var(--color-secundario);
 }
+
 .SoporteDiv {
   width: 100%;
   display: grid;
   grid-template-columns: repeat( 3, 1fr );
   gap: 1.5rem;
 }
+
 .SoporteDivArticle {
   background-color: var(--color-font);
   padding: 2rem 1.75rem;
@@ -1577,12 +1702,14 @@ body {
   flex-direction: column;
   align-items: flex-start;
 }
+
 .SoporteDivImg {
   width: 1.5rem;
   min-height: 1.5rem;
   display: block;
   margin-bottom: 2rem;
 }
+
 .SoporteDivH3 {
   margin: 0 0 .625rem;
   font-family: "Inter", sans-serif;
@@ -1591,6 +1718,7 @@ body {
   line-height: 1.3;
   color: var(--color-secundario);
 }
+
 .SoporteDivP {
   margin: 0;
   font-family: "Inter", sans-serif;
@@ -1600,7 +1728,69 @@ body {
   color: var(--color-secundario);
 }
 
-/* PLANOS - SOPORTE */
+/* SOPORTE - TABLET HORIZONTAL (hasta 1024px) */
+@media (max-width: 64rem) {
+  .SoporteSection {
+    padding: 6.5rem 2rem 3.5rem;
+  }
+
+  .SoporteH2 {
+    font-size: 2.25rem;
+  }
+
+  .SoporteDiv {
+    gap: 1.25rem;
+  }
+
+  .SoporteDivArticle {
+    padding: 1.5rem 1.25rem;
+  }
+}
+
+/* SOPORTE - TABLET VERTICAL (hasta 768px) */
+@media (max-width: 48rem) {
+  .SoporteDiv {
+    grid-template-columns: repeat( 2, 1fr );
+  }
+
+  .SoporteSection {
+    padding: 6rem 2rem 3.5rem;
+  }
+
+  .SoporteHeader {
+    margin-bottom: 2rem;
+  }
+
+  .SoporteH2 {
+    font-size: 1.875rem;
+  }
+}
+
+/* SOPORTE - CELULAR (hasta 390px) */
+@media (max-width: 24.375rem) {
+  .SoporteSection {
+    padding: 5.5rem 1.25rem 3rem;
+  }
+
+  .SoporteDiv {
+    grid-template-columns: 1fr;
+  }
+
+  .SoporteH2 {
+    font-size: 1.5rem;
+    letter-spacing: -0.02rem;
+  }
+
+  .SoporteDivImg {
+    margin-bottom: 1.25rem;
+  }
+
+  .SoporteDivArticle {
+    padding: 1.5rem 1.25rem;;
+  }
+}
+
+/* MANUALES - SOPORTE */
 .ManualesSection {
   width: 100%;
   min-height: 36rem;
@@ -1630,7 +1820,7 @@ body {
 
 .ManualesImg{
   width: 2rem;
-  height: 2.5rem;
+  min-height: 2.5rem;
 }
 
 .ManualesJH2 {
@@ -1639,7 +1829,7 @@ body {
   font-size: 1.875rem;
   font-style: normal;
   font-weight: 500;
-  line-height: 2.375rem;
+  line-height: 1.25;
 }
 .ManualesP {
   color: var(--color-font);
@@ -1657,7 +1847,7 @@ body {
 }
 
 .ManualesDivArticle {
-  width: 18.375rem;
+  width: 100%;
   min-height: 19.75rem;
   display: flex;
   padding: 1.5rem 1.25rem;
@@ -1674,17 +1864,17 @@ body {
 }
 
 .ManualesDivH3 {
-  width: 15.875rem;
+  width: 100%;
   color: var(--color-secundario);
   font-family: "Inter", sans-serif;
-  font-size: 20px;
+  font-size: 1.25rem;
   font-style: normal;
   font-weight: 500;
   line-height: 1.75rem;
 }
 
 .ManualesDivP {
-  width: 15.875rem;
+  width: 100%;
   color: var(--color-font-secundaria);
   font-family: "Inter", sans-serif;
   font-size: 0.875rem;
@@ -1694,7 +1884,7 @@ body {
 }
 
 .ManualesDivA {
-  width: 15.875rem;
+  width: 100%;
   min-height: 3rem;
   color: var(--color-font);
   font-family: "Inter", sans-serif;
@@ -1714,6 +1904,54 @@ body {
   border-bottom-color: var(--color-primario);
 }
 
+/* MANUALES - TABLET HORIZONTAL (hasta 1024px) */
+@media (max-width: 64rem) {
+  .ManualesSection {
+    padding: 3.5rem 2.5rem;
+  }
+
+  .ManualesDivH3 {
+     font-size: 17px;
+  }
+}
+
+/* MANUALES - TABLET VERTICAL (hasta 768px) */
+@media (max-width: 48rem) {
+  .ManualesDiv {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ManualesSection {
+    padding: 3rem 2rem;
+  }
+
+  .ManualesJH2 {
+    font-size: 1.625rem;
+  }
+}
+
+/* MANUALES - CELULAR (hasta 390px) */
+@media (max-width: 24.375rem) {
+  .ManualesDiv {
+    grid-template-columns: 1fr;
+  }
+
+  .ManualesDivArticle {
+    min-height: auto;
+  }
+
+  .ManualesSection {
+    padding: 2.5rem 1.25rem;
+  }
+
+  .ManualesJH2 {
+    font-size: 1.5rem;
+  }
+
+  .ManualesP {
+    font-size: 0.9375rem;
+  }
+}
 
 /* =========================================
    DIAGNÓSTICO RÁPIDO Y ASISTENCIA (CON JS)
@@ -1722,7 +1960,7 @@ body {
 /* =========================================
    5. NOSOTROS
    ========================================= */
-   /* NOSOTROS - QUIÉNES SOMOS */
+/* NOSOTROS - QUIÉNES SOMOS */
 .SomosSection {
   width: 100%;
   min-height: 46rem;
@@ -1734,6 +1972,7 @@ body {
 
 .SomosContenedorDiv {
   width: 100%;
+  max-width: 75rem;
   display: flex;
   flex-flow: row nowrap;
   justify-content: center;
@@ -1743,8 +1982,8 @@ body {
 }
 
 .SomosHeader {
-  width: 38.25rem;
-  min-height: 500px;
+  width: 100%;
+  min-height: 31.25rem;
   display: flex;
   flex-flow: column;
   justify-content: center;
@@ -1769,7 +2008,7 @@ body {
   font-size: 3.25rem;
   font-style: normal;
   font-weight: 700;
-  line-height: 3.625rem;
+  line-height: 1.12;
 }
 
 .SomosP {
@@ -1782,10 +2021,72 @@ body {
 }
 
 .SomosImg {
-  width: 38.25rem;
+  width: 100%;
   min-height: 28.6875rem;
-  border: 1px solid var(--color-font-secundaria);
+  border: .0625rem solid var(--color-font-secundaria);
   background: var(--color-font);
+  display: block;
+  object-fit: cover;
+}
+
+/* QUIENES SOMOS - TABLET HORIZONTAL (hasta 1024px) */
+@media (max-width: 64rem) {
+  .SomosSection {
+    padding: 6.5rem 2rem 4rem;
+  }
+
+  .SomosHeader {
+    padding: 2rem 1rem;
+    min-height: 22rem;
+  }
+
+  .SomosH2 {
+    font-size: 2.625rem;
+  }
+
+  .SomosImg {
+    min-height: 24rem;
+  }
+}
+
+/* QUIENES SOMOS - TABLET VERTICAL (hasta 768px) */
+@media (max-width: 48rem) {
+  .SomosContenedorDiv {
+    flex-direction: column;
+  }
+
+  .SomosHeader {
+    min-height: auto;
+    padding: 0;
+  }
+
+  .SomosSection {
+    padding: 6rem 2rem 3.5rem;
+  }
+
+  .SomosH2 {
+    font-size: 2.25rem;
+  }
+}
+
+/* QUIENES SOMOS - CELULAR (hasta 390px) */
+@media (max-width: 24.375rem) {
+  .SomosSection {
+    padding: 5.5rem 1.25rem 3rem;
+  }
+
+  .SomosH2 {
+    font-size: 1.875rem;
+  }
+
+  .SomosP {
+    font-size: 0.9375rem;
+    line-height: 1.5rem
+  }
+
+  .SomosImg {
+    min-height: 18rem;
+  }
 }
 
 /* NOSOTROS - HISTORIA */
@@ -1802,15 +2103,17 @@ body {
 
 .HistoriaContenedorDiv {
   width: 100%;
+  max-width: 75rem;
   display: flex;
   flex-flow: row nowrap;
   justify-content: center;
   align-items: center;
+  margin: 0 auto;
   gap: 1rem;
 }
 
 .HistoriaDiv {
-  width: 25rem;
+  width: 100%;
 }
 
 .HistoriaSpan {
@@ -1829,10 +2132,11 @@ body {
   font-size: 2rem;
   font-style: normal;
   font-weight: 500;
-  line-height: 2.5rem;
+  line-height: 1.25;
 }
 
 .HistoriaContenido {
+  width: 100%;
   display: flex;
   flex-direction: column;
   gap: 1rem;
@@ -1845,8 +2149,51 @@ body {
   font-style: normal;
   font-weight: 400;
   line-height: 1.75rem;
-  padding-top: 10px;
   margin: 0;
+}
+
+/* HISTORIA - TABLET HORIZONTAL (hasta 1024px) */
+@media (max-width: 64rem) {
+  .HistoriaSection {
+    padding: 3.5rem 2rem;
+  }
+
+  .HistoriaDiv {
+      width: 18rem;
+  }
+
+  .HistoriaH2 {
+    font-size: 1.75rem;
+  }
+}
+
+/* HISTORIA - TABLET VERTICAL (hasta 768px) */
+@media (max-width: 48rem) {
+  .HistoriaContenedorDiv {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+
+  .HistoriaSection {
+    padding: 3rem 2rem;
+  }
+}
+
+/* HISTORIA - CELULAR (hasta 390px) */
+@media (max-width: 24.375rem) {
+  .HistoriaSection {
+    padding: 2.5rem 1.25rem;
+  }
+
+  .HistoriaH2 {
+    font-size: 1.5rem;
+  }
+
+  .HistoriaP {
+    font-size: 0.9375rem;
+    line-height: 1.5rem;
+  }
 }
 
 /* NOSOTROS - NUESTROS PILARES */
@@ -1861,9 +2208,10 @@ body {
 }
 
 .ContenedorNuestrosPilares {
-  width: 83rem;
+  width: 100%;
   min-height: 21.1rem;
-  gap: 2rem;
+  max-width: 83rem;
+  margin: 0 auto;
 }
 
 .CabeceraPilaresDiv {
@@ -1888,12 +2236,12 @@ body {
   font-size: 2rem;
   font-style: normal;
   font-weight: 500;
-  line-height: 2.5rem;
+ line-height: 1.25;
   margin: 0 0 2.5rem 0;
 }
 
 .NuestrosPilaresDiv {
-  width: 83rem;
+  width: 100%;
   min-height: 16.7rem;
   display: grid;
   grid-template-columns: repeat( 4, 1fr );
@@ -1901,14 +2249,14 @@ body {
 }
 
 .NuestrosPilaresArticle {
+  width: 100%;
+  min-height: 14.75rem;
   display: flex;
-  width: 18.375rem;
-  height: 14.75rem;
-  padding: 1.75rem 1.5rem;
   flex-direction: column;
   align-items: flex-start;
-  border: 1px solid var(--color-sombra);
+  border: .0625rem solid var(--color-sombra);
   background: var(--color-font);
+  padding: 1.75rem 1.5rem;
   gap: 1.25rem;  
 }
 
@@ -1935,6 +2283,60 @@ body {
   line-height: 1.5rem;
 }
 
+/* NUESTROS PILARES - TABLET HORIZONTAL (hasta 1024px) */
+@media (max-width: 64rem) {
+  .NuestrosPilaresSection {
+    padding: 3.5rem 2rem;
+  }
+
+  .NuestrosPilaresDiv {
+    gap: 1.5rem;
+  }
+}
+
+/* NUESTROS PILARES - TABLET VERTICAL (hasta 768px) */
+@media (max-width: 48rem) {
+  .NuestrosPilaresDiv {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .NuestrosPilaresSection {
+    padding: 3rem 2rem;
+  }
+
+  .NuestrosPilaresH2 {
+    font-size: 1.75rem;
+    margin-bottom: 2rem;
+  }
+}
+
+/* NUESTROS PILARES - CELULAR (hasta 390px) */
+@media (max-width: 24.375rem) {
+  .NuestrosPilaresDiv {
+    grid-template-columns: 1fr;
+  }
+
+  .NuestrosPilaresSection {
+    padding: 2.5rem 1.25rem;
+  }
+
+  .NuestrosPilaresH2 {
+    font-size: 1.5rem;
+  }
+
+  .NuestrosPilaresH3 {
+    font-size: 1.125rem;
+  }
+
+  .NuestrosPilaresP{
+    font-size: 0.9375rem;
+  }
+
+  .NuestrosPilaresArticle {
+    min-height: 11rem;
+  }
+}  
+
 /* NOSOTROS - USO */
 .UsoSection {
   width: 100%;
@@ -1945,7 +2347,7 @@ body {
 
 .UsoContenedorDiv {
   width: 100%;
-  max-width: 1200px;
+  max-width: 75rem;
   margin: 0 auto;
 }
 
@@ -2017,6 +2419,67 @@ body {
   margin: 0;
 }
 
+/* USO - TABLET HORIZONTAL (hasta 1024px) */
+@media (max-width: 64rem) {
+  .UsoSection {
+    padding: 4.5rem 2rem;
+  }
+
+  .GaleriaUsoDiv {
+    gap: 1.25rem;
+  }
+
+  .GaleriaUsoTexto {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .UsoH2 {
+    font-size: 1.875rem;
+  }
+}
+
+/* USO - TABLET VERTICAL (hasta 768px) */
+@media (max-width: 48rem) {
+  .GaleriaUsoDiv {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .UsoSection {
+    padding: 3.5rem 2rem;
+  }
+
+  .UsoHeader {
+    margin-bottom: 2rem;
+  }
+
+  .UsoH2 {
+    font-size: 1.625rem;
+  }
+}
+
+/* USO - CELULAR (hasta 390px) */
+@media (max-width: 24.375rem) {
+  .GaleriaUsoDiv {
+    grid-template-columns: 1fr;
+  }
+
+  .UsoSection {
+    padding: 2.5rem 1.25rem;
+  }
+
+  .UsoH2 {
+    font-size: 1.5rem;
+  }
+
+  .GaleriaUsoH3 {
+    font-size: 1rem;
+  }
+
+  .GaleriaUsoTexto {
+    padding: 1.25rem;
+  }
+}
+
 /* NOSOTROS - CIFRAS */
 .CifrasSection {
   width: 100%;
@@ -2026,7 +2489,7 @@ body {
 
 .CifrasContenedor {
   width: 100%;
-  max-width: 1200px;
+  max-width: 75rem;
   margin: 0 auto;
 }
 
@@ -2051,7 +2514,7 @@ body {
 }
 
 .CifrasItem {
-  border-top: 2px solid var(--color-font-secundaria);
+  border-top: .125rem solid var(--color-font-secundaria);
   padding-top: 1.5rem;
   display: flex;
   flex-direction: column;
@@ -2073,6 +2536,60 @@ body {
   font-weight: 400;
   line-height: 1.4;
   color: var(--color-secundario);
+}
+
+/* CIFRAS - TABLET HORIZONTAL (hasta 1024px) */
+@media (max-width: 64rem) {
+  .CifrasSection {
+    padding: 4rem 2rem;
+  }
+
+  .CifrasDiv {
+    gap: 1.25rem;
+  }
+
+  .CifrasNumero {
+    font-size: 2.25rem;
+  }
+}
+
+/* CIFRAS - TABLET VERTICAL (hasta 768px) */
+@media (max-width: 48rem) {
+  .CifrasDiv {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem 1.5rem;
+  }
+
+  .CifrasSection {
+    padding: 3.5rem 2rem;
+  }
+
+  .CifrasArticle {
+    margin-bottom: 2rem;
+  }
+
+  .CifrasNumero {
+    font-size: 2rem;
+  }
+}
+
+/* CIFRAS - CELULAR (hasta 390px) */
+@media (max-width: 24.375rem) {
+  .CifrasSection {
+    padding: 2.5rem 1.25rem;
+  }
+
+  .CifrasH2 {
+    font-size: 1.375rem;
+  }
+
+  .CifrasNumero {
+    font-size: 1.75rem;
+  }
+
+  .CifrasItem {
+    padding-top: 1rem;
+  }
 }
 
 /* NOSOTROS - CIERRE */
@@ -2108,6 +2625,7 @@ body {
 }
 
 .CierreNosotrosDiv {
+  width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -2116,6 +2634,7 @@ body {
 
 .CierreNosotrosA,
 .CierreNosotrosASecundario {
+  width: 100%;
   min-width: 11.5rem;
   padding: 0.875rem 1.75rem;
   font-family: "Inter", sans-serif;
@@ -2131,6 +2650,7 @@ body {
 .CierreNosotrosA {
   background-color: var(--color-secundario);
   color: var(--color-font);
+  border: .0625rem solid var(--color-secundario);
 }
 
 .CierreNosotrosA:hover {
@@ -2142,13 +2662,56 @@ body {
 .CierreNosotrosASecundario {
   background-color: var(--color-font);
   color: var(--color-secundario);
-  border: 1px solid var(--color-font);
+  border: .0625rem solid var(--color-font);
 }
 
 .CierreNosotrosASecundario:hover {
   background-color: var(--color-secundario);
   border-color: var(--color-secundario);
   color: var(--color-font);
+}
+
+/* CIERRE - TABLET HORIZONTAL (hasta 1024px) */
+@media (max-width: 64rem) {
+  .CierreNosotrosArticle {
+    padding: 4.5rem 2rem;
+  }
+
+  .CierreNosotrosH2 {
+    font-size: 2rem;
+  }
+}
+
+/* CIERRE - TABLET VERTICAL (hasta 768px) */
+@media (max-width: 48rem) {
+  .CierreNosotrosArticle {
+    min-height: 18rem;
+    padding: 3.5rem 2rem;
+  }
+
+  .CierreNosotrosH2 {
+    font-size: 1.75rem;
+  }
+
+  .CierreNosotrosP {
+    font-size: 0.9375rem;
+    margin-bottom: 1.75rem;
+  }
+}
+
+/* CIERRE - CELULAR (hasta 390px) */
+@media (max-width: 24.375rem) {
+  .CierreNosotrosArticle {
+    padding: 3rem 1.25rem;
+  }
+
+  .CierreNosotrosH2{
+    font-size: 1.5rem;
+  }
+
+  .CierreNosotrosDiv{
+    flex-direction: column;
+  }
 }
 
 /* =========================================
@@ -2160,6 +2723,7 @@ body {
   min-height: 16.875rem;
   background-color: var(--color-secundario);
   display: flex;
+  justify-content: center;
   padding: 8rem 4rem 6rem;
   flex-direction: column;
   align-items: center;
@@ -2171,6 +2735,7 @@ body {
   font-family: "Inter", sans-serif;
   font-size: 1rem;
   font-style: normal;
+  text-align: center;
   text-transform: uppercase;
   font-weight: 500;
   line-height: 1.125rem;
@@ -2183,7 +2748,53 @@ body {
   font-size: 2.75rem;
   font-style: normal;
   font-weight: 700;
-  line-height: 3.25rem;
+  line-height: 1.18;
+}
+
+/* CONTACTENOS - TABLET HORIZONTAL (hasta 1024px) */
+@media (max-width: 64rem) {
+  .ContactenosArticle {
+    padding: 7rem 2.5rem 4.5rem;
+  }
+
+  .ContactenosP {
+    font-size: 2.25rem;
+  }
+}
+
+/* CONTACTENOS - TABLET VERTICAL (hasta 768px) */
+@media (max-width: 48rem) {
+  .ContactenosArticle {
+    padding: 6rem 2rem 3.5rem;
+    min-height: 14rem;
+  }
+
+  .ContactenosP {
+    font-size: 2rem;
+  }
+
+  .ContactenosH1 {
+    font-size: 0.875rem;
+  }
+}
+
+/* CONTACTENOS - CELULAR (hasta 390px) */
+@media (max-width: 24.375rem) {
+  .ContactenosArticle {
+    padding: 7rem 1.25rem 3rem;
+  }
+
+  .ContactenosP {
+    font-size: 1.75rem;
+  }
+
+  .ContactenosH1 {
+    font-size: 0.8125rem;
+  }
+
+  .ContactenosArticle {
+    gap: 0.875rem;
+  }
 }
 
 /* CONTACTO - FORMULARIO */
@@ -2276,11 +2887,10 @@ body {
 
 .UbicacionContenedor {
   width: 100%;
-  max-width: 1200px;
+  max-width: 75rem;
   margin: 0 auto;
 }
 
-/* Cabecera con título a la izquierda y botón a la derecha */
 .UbicacionHeader {
   display: flex;
   justify-content: space-between;
@@ -2304,16 +2914,16 @@ body {
   color: var(--color-secundario);
 }
 
-/* Botón blanco "Cómo llegar" */
 .UbicacionBoton {
   background-color: var(--color-font);
   color: var(--color-secundario);
-  border: 1px solid var(--color-font-secundaria);
+  border: .0625rem solid var(--color-font-secundaria);
   border-radius: .3125rem;
   padding: 0.75rem 1.5rem;
   font-family: "Inter", sans-serif;
   font-size: 0.875rem;
   font-weight: 500;
+  text-align: center;
   text-decoration: none;
   white-space: nowrap;
   transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
@@ -2328,15 +2938,62 @@ body {
 /* Caja del mapa */
 .UbicacionMapaDiv {
   width: 100%;
-  height: 24rem;
+  min-height: 24rem;
   overflow: hidden;
 }
 
 .UbicacionIframe {
   width: 100%;
-  min-height: 100%;
+  min-height: 24rem;
   border: none;
   display: block;
+}
+
+/* UBICACIÓN - TABLET HORIZONTAL (hasta 1024px) */
+@media (max-width: 64rem) {
+  .UbicacionSection {
+    padding: 2rem 2rem 3.5rem;
+  }
+
+  .UbicacionH2 {
+    font-size: 1.5rem;
+  }
+}
+
+/* UBICACIÓN - TABLET VERTICAL (hasta 768px) */
+@media (max-width: 48rem) {
+  .UbicacionMapaDiv {
+    min-height: 20rem;
+  }
+
+  .UbicacionH2 {
+    font-size: 1.375rem;
+  }
+}
+
+/* UBICACIÓN - CELULAR (hasta 390px) */
+@media (max-width: 24.375rem) {
+  .UbicacionSection {
+    padding: 2rem 1.25rem 3rem;
+  }
+
+  .UbicacionHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .UbicacionBoton {
+    width: 100%;
+  }
+
+  .UbicacionMapaDiv {
+    min-height: 16rem;
+  }
+
+  .UbicacionIframe {
+    min-height: 16rem;
+  }
 }
 
 /* CONTACTO - DERCARGAR PDF */
@@ -2371,7 +3028,7 @@ body {
   font-size: 0.875rem;
   font-weight: 400;
   line-height: 1.5;
-  color: var(--color-font-secundaria)
+  color: var(--color-font-secundaria);
 }
 
 /* Botón oscuro con icono */
@@ -2382,7 +3039,7 @@ body {
   gap: 0.625rem;
   background-color: var(--color-secundario);
   color: var(--color-font);
-  border: 1px solid var(--color-secundario);
+  border: .0625rem solid var(--color-secundario);
   border-radius: .3125rem;
   padding: 0.875rem 1.75rem;
   font-family: "Inter", sans-serif;
@@ -2404,7 +3061,47 @@ body {
   flex-shrink: 0;
 }
 
+/* CATÁLOGO - TABLET HORIZONTAL (hasta 1024px) */
+@media (max-width: 64rem) {
+  .CatalogoSection {
+    padding: 3rem 2rem;
+  }
 
+  .CatalogoContenedor {
+    gap: .1.5rem;
+  }
+}
+
+/* CATÁLOGO - TABLET VERTICAL (hasta 768px) */
+@media (max-width: 48rem) {
+  .CatalogoSection {
+    padding: 2.75rem 2rem;
+  }
+
+  .CatalogoH2 {
+    font-size: 1.375rem;
+  }
+}
+
+/* CATÁLOGO - CELULAR (hasta 390px) */
+@media (max-width: 24.375rem) {
+  .CatalogoContenedor {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .CatalogoSection {
+    padding: 2.5rem 1.25rem;
+  }
+
+  .CatalogoBoton {
+    width: 100%;
+  }
+
+  .CatalogoH2 {
+    font-size: 1.25rem;
+  }
+}
 
 
 
