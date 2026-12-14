@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HIDROJET | Fumigadoras a Presión para Exportación</title>
+    <script src="js/index.js" defer></script>
     <link rel="stylesheet" href="css/index.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,59 +18,58 @@
                     <img src="./assets/hidrojet_logo.png" alt="Hidrojet" class="HeaderImg">
                 </a>
             </h1>
-
-            <nav class="Menu" aria-label="Navegación principal">
+        
+            <button type="button" class="HeaderBoton" aria-label="Abrir menú" aria-expanded="false"
+                aria-controls="MenuPrincipal">
+                <span class="HeaderBotonLinea HeaderBotonLineaArriba" aria-hidden="true"></span>
+                <span class="HeaderBotonLinea HeaderBotonLineaCentro" aria-hidden="true"></span>
+                <span class="HeaderBotonLinea HeaderBotonLineaAbajo" aria-hidden="true"></span>
+            </button>
+        
+            <nav class="Menu" id="MenuPrincipal" aria-label="Navegación principal">
                 <ul class="MenuUl">
-                    <li class="MenuLi">
-                        <a href="productos.html" class="MenuA">Productos</a>
-                    </li>
-                    <li class="MenuLi">
-                        <a href="soporte.html" class="MenuA">Soporte Técnico</a>
-                    </li>
-                    <li class="MenuLi">
-                        <a href="productos.html" class="MenuA">Distribuidores</a>
-                    </li>
-                    <li class="MenuLi">
-                        <a href="nosotros.html" class="MenuA">Nosotros</a>
-                    </li>
-                    <li class="MenuLi">
-                        <a href="contacto.html" class="MenuA">Contacto</a>
-                    </li>
+                    <li class="MenuLi"><a href="productos.html" class="MenuA">Productos</a></li>
+                    <li class="MenuLi"><a href="soporte.html" class="MenuA">Soporte Técnico</a></li>
+                    <li class="MenuLi"><a href="productos.html" class="MenuA">Distribuidores</a></li>
+                    <li class="MenuLi"><a href="nosotros.html" class="MenuA">Nosotros</a></li>
+                    <li class="MenuLi"><a href="contacto.html" class="MenuA">Contacto</a></li>
                 </ul>
             </nav>
         </header>
 
         <main>
             <!-- HERO -->
-            <section class="Hero" aria-label="Portada Familia Hidrojet">
-                <!-- Descomentar cuando tengas el archivo .mp4 en ./assets/
-            <video src="./assets/video-hero.mp4" class="HeroVideo" autoplay muted loop playsinline>
-                Tu navegador no soporta la reproducción de video.
-            </video>
-            -->
-
-                <div class="HeroContenedor">
-                    <div class="HeroTexto">
-                        <span class="HeroEtiqueta">Familia Hidrojet</span>
-                        <h2 class="HeroH2">
-                            Una nueva era en<br>fumigación a presión<br>comienza aquí.
-                        </h2>
-                        <p class="HeroP">Equipos de fumigación a presión para operaciones que miran más lejos.</p>
-
-                        <ul class="HeroUl">
-                            <li class="HeroLi">
-                                <a href="productos.html" class="HeroA HeroAPrimario">Explorar equipos</a>
-                            </li>
-                            <li class="HeroLi">
-                                <a href="contacto.html" class="HeroA HeroASecundario">Cotizar exportación</a>
-                            </li>
-                        </ul>
+            <div class="HeroPista">
+                <section class="Hero" aria-label="Portada Familia Hidrojet">
+            
+                    <video src="./assets/home_video_hidrojet.mp4" class="HeroVideo Desktop" muted playsinline preload="auto">
+                        Tu navegador no soporta la reproducción de video.
+                    </video>
+            
+                    <video src="./assets/home_video_hidrojet_390px.mp4" class="HeroVideo Mobile" muted playsinline preload="auto">
+                        Tu navegador no soporta la reproducción de video.
+                    </video>
+            
+                    <div class="HeroContenedor">
+                        <div class="HeroTexto">
+                            <span class="HeroEtiqueta">Familia Hidrojet</span>
+                            <h2 class="HeroH2">
+                                Una nueva era en fumigación a presión comienza aquí.
+                            </h2>
+                            <p class="HeroP">Equipos de fumigación a presión para operaciones que miran más lejos.</p>
+            
+                            <ul class="HeroUl">
+                                <li class="HeroLi">
+                                    <a href="productos.html" class="HeroA HeroAPrimario">Explorar equipos</a>
+                                </li>
+                                <li class="HeroLi">
+                                    <a href="contacto.html" class="HeroA HeroASecundario">Cotizar exportación</a>
+                                </li>
+                            </ul>
+                        </div>
                     </div>
-                </div>
-            </section>
-
-            <!-- ESPACIO RESERVADO PARA VIDEO DEMO -->
-            <div class="EspacioVideoDiv" aria-label="Espacio reservado para video demostrativo"></div>
+                </section>
+            </div>
 
             <!-- SIETE PILARES -->
             <section class="PillarContenedor" id="Pilares" aria-label="Ventajas técnicas Hidrojet">
@@ -102,19 +102,19 @@
 
                 <div class="PillarImgDiv">
                     <ul class="PillarImgUl">
-                        <li class="PillarImgLi"><img src="./assets/pilar-1.jpg" alt="Cambio rápido en 30 segundos"
+                        <li class="PillarImgLi"><img src="./assets/hj_pillar_1.webp" alt="Cambio rápido en 30 segundos"
                                 class="PillarImg"></li>
-                        <li class="PillarImgLi"><img src="./assets/pilar-2.jpg" alt="Presión constante al instante"
+                        <li class="PillarImgLi"><img src="./assets/hj_pillar_2.webp" alt="Presión constante al instante"
                                 class="PillarImg"></li>
-                        <li class="PillarImgLi"><img src="./assets/pilar-3.jpg"
+                        <li class="PillarImgLi"><img src="./assets/hj_pillar_3.webp"
                                 alt="Almacenamiento inteligente de accesorios" class="PillarImg"></li>
-                        <li class="PillarImgLi"><img src="./assets/pilar-4.jpg"
+                        <li class="PillarImgLi"><img src="./assets/hj_pillar_4.webp"
                                 alt="Operación silenciosa en campo y jardín" class="PillarImg"></li>
-                        <li class="PillarImgLi"><img src="./assets/pilar-5.jpg"
+                        <li class="PillarImgLi"><img src="./assets/hj_pillar_5.webp"
                                 alt="Menor mantenimiento y sellos resistentes" class="PillarImg"></li>
-                        <li class="PillarImgLi"><img src="./assets/pilar-6.jpg"
+                        <li class="PillarImgLi"><img src="./assets/hj_pillar_6.webp"
                                 alt="Regulación de boquilla según aplicación" class="PillarImg"></li>
-                        <li class="PillarImgLi"><img src="./assets/pilar-7.jpg"
+                        <li class="PillarImgLi"><img src="./assets/hj_pillar_7.webp"
                                 alt="Diseño industrial resistente a químicos" class="PillarImg"></li>
                     </ul>
                 </div>
@@ -122,7 +122,7 @@
 
             <!-- MANIFIESTO -->
             <section class="Manifesto" aria-label="Manifiesto Hidrojet">
-                <!-- <video src="./assets/video-manifiesto.mp4" class="ManifestoVideo" autoplay muted loop playsinline></video> -->
+                <video src="./assets/hidrojet_manifesto.mp4" class="ManifestoVideo" autoplay muted loop playsinline></video>
 
                 <div class="ManifestoTexto">
                     <article class="ManifestoArticle">

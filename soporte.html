@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Soporte Técnico y Repuestos | HIDROJET</title>
     <link rel="stylesheet" href="./css/index.css">
+    <script src="js/index.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
@@ -18,24 +19,21 @@
                     <img src="./assets/hidrojet_logo.png" alt="Hidrojet" class="HeaderImg">
                 </a>
             </h1>
-
-            <nav class="Menu" aria-label="Navegación principal">
+        
+            <button type="button" class="HeaderBoton" aria-label="Abrir menú" aria-expanded="false"
+                aria-controls="MenuPrincipal">
+                <span class="HeaderBotonLinea HeaderBotonLineaArriba" aria-hidden="true"></span>
+                <span class="HeaderBotonLinea HeaderBotonLineaCentro" aria-hidden="true"></span>
+                <span class="HeaderBotonLinea HeaderBotonLineaAbajo" aria-hidden="true"></span>
+            </button>
+        
+            <nav class="Menu" id="MenuPrincipal" aria-label="Navegación principal">
                 <ul class="MenuUl">
-                    <li class="MenuLi">
-                        <a href="productos.html" class="MenuA">Productos</a>
-                    </li>
-                    <li class="MenuLi">
-                        <a href="soporte.html" class="MenuA">Soporte Técnico</a>
-                    </li>
-                    <li class="MenuLi">
-                        <a href="productos.html" class="MenuA">Distribuidores</a>
-                    </li>
-                    <li class="MenuLi">
-                        <a href="nosotros.html" class="MenuA">Nosotros</a>
-                    </li>
-                    <li class="MenuLi">
-                        <a href="contacto.html" class="MenuA">Contacto</a>
-                    </li>
+                    <li class="MenuLi"><a href="productos.html" class="MenuA">Productos</a></li>
+                    <li class="MenuLi"><a href="soporte.html" class="MenuA">Soporte Técnico</a></li>
+                    <li class="MenuLi"><a href="productos.html" class="MenuA">Distribuidores</a></li>
+                    <li class="MenuLi"><a href="nosotros.html" class="MenuA">Nosotros</a></li>
+                    <li class="MenuLi"><a href="contacto.html" class="MenuA">Contacto</a></li>
                 </ul>
             </nav>
         </header>
@@ -115,6 +113,100 @@
             </div>
         </section>
     </main>
+
+     <!-- DIAGNOSTICO Y MANTENIMIENTO-->
+        <section class="Diagnostico">
+            <div class="DiagnosticoContenedor">
+                <div class="DiagnosticoColIzq">
+                    <h2 class="DiagnosticoH2">Diagnóstico rápido y mantenimiento</h2>
+        
+                    <div class="Acordeon">
+                        <div class="AcordeonItem">
+                            <button type="button" class="AcordeonBtn">
+                                <span>¿Qué hago si el equipo pierde presión?</span>
+                                <span class="AcordeonIcono" aria-hidden="true">▾</span>
+                            </button>
+                            <div class="AcordeonPanel">
+                                <p class="AcordeonP">
+                                    Detén el equipo y consulta las indicaciones de seguridad del manual. Revisa los puntos de
+                                    comprobación específicos de tu modelo. Si la falla continúa, solicita asistencia técnica.
+                                </p>
+                            </div>
+                        </div>
+        
+                        <div class="AcordeonItem">
+                            <button type="button" class="AcordeonBtn">
+                                <span>¿Cómo identifico el repuesto compatible?</span>
+                                <span class="AcordeonIcono" aria-hidden="true">▾</span>
+                            </button>
+                            <div class="AcordeonPanel">
+                                <p class="AcordeonP">
+                                    Revisa la etiqueta técnica en el tanque para ubicar la referencia exacta de tu modelo y
+                                    consulta nuestro catálogo de repuestos o envíanos una foto de la pieza.
+                                </p>
+                            </div>
+                        </div>
+        
+                        <div class="AcordeonItem">
+                            <button type="button" class="AcordeonBtn">
+                                <span>¿Qué mantenimiento requiere mi equipo?</span>
+                                <span class="AcordeonIcono" aria-hidden="true">▾</span>
+                            </button>
+                            <div class="AcordeonPanel">
+                                <p class="AcordeonP">
+                                    Enjuaga el tanque, la manguera y la boquilla con agua limpia después de cada uso, libera la
+                                    presión residual y guarda el equipo en un lugar seco bajo sombra.
+                                </p>
+                            </div>
+                        </div>
+        
+                        <div class="AcordeonItem">
+                            <button type="button" class="AcordeonBtn">
+                                <span>¿Cómo solicito una revisión de garantía?</span>
+                                <span class="AcordeonIcono" aria-hidden="true">▾</span>
+                            </button>
+                            <div class="AcordeonPanel">
+                                <p class="AcordeonP">
+                                    Ten a mano el comprobante de compra, el modelo exacto y el número de lote o serie, y
+                                    comunícate con nuestro equipo de soporte técnico por WhatsApp o correo.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- ASISTENCIA DIRECTA -->
+                <aside class="Asistencia">
+                    <h3 class="AsistenciaH3">¿Necesitas asistencia directa?</h3>
+                    <p class="AsistenciaP">Ten estos datos a mano para orientar tu consulta técnica.</p>
+        
+                    <ol class="AsistenciaOl">
+                        <li class="AsistenciaLi">
+                            <span class="AsistenciaNum" aria-hidden="true">01</span>
+                            <span>Modelo exacto del equipo</span>
+                        </li>
+                        <li class="AsistenciaLi">
+                            <span class="AsistenciaNum" aria-hidden="true">02</span>
+                            <span>Foto o video del problema</span>
+                        </li>
+                        <li class="AsistenciaLi">
+                            <span class="AsistenciaNum" aria-hidden="true">03</span>
+                            <span>Número de lote o serie</span>
+                        </li>
+                    </ol>
+        
+                    <div class="AsistenciaAcciones">
+                        <a href="https://wa.me/573000000000" target="_blank" rel="noopener noreferrer"
+                            class="AsistenciaA AsistenciaAPrimario">
+                            WhatsApp Técnico
+                        </a>
+                        <a href="mailto:soporte@hidrojet.com" class="AsistenciaA AsistenciaASecundario">
+                            Correo de soporte
+                        </a>
+                    </div>
+                </aside>
+            </div>
+        </section>
 
     <!-- FOOTER -->
     <footer class="Footer">

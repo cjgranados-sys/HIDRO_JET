@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contáctenos y Cotizaciones | HIDROJET</title>
     <link rel="stylesheet" href="./css/index.css">
+    <script src="js/index.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
@@ -17,24 +18,21 @@
                     <img src="./assets/hidrojet_logo.png" alt="Hidrojet" class="HeaderImg">
                 </a>
             </h1>
-
-            <nav class="Menu" aria-label="Navegación principal">
+        
+            <button type="button" class="HeaderBoton" aria-label="Abrir menú" aria-expanded="false"
+                aria-controls="MenuPrincipal">
+                <span class="HeaderBotonLinea HeaderBotonLineaArriba" aria-hidden="true"></span>
+                <span class="HeaderBotonLinea HeaderBotonLineaCentro" aria-hidden="true"></span>
+                <span class="HeaderBotonLinea HeaderBotonLineaAbajo" aria-hidden="true"></span>
+            </button>
+        
+            <nav class="Menu" id="MenuPrincipal" aria-label="Navegación principal">
                 <ul class="MenuUl">
-                    <li class="MenuLi">
-                        <a href="productos.html" class="MenuA">Productos</a>
-                    </li>
-                    <li class="MenuLi">
-                        <a href="soporte.html" class="MenuA">Soporte Técnico</a>
-                    </li>
-                    <li class="MenuLi">
-                        <a href="productos.html" class="MenuA">Distribuidores</a>
-                    </li>
-                    <li class="MenuLi">
-                        <a href="nosotros.html" class="MenuA">Nosotros</a>
-                    </li>
-                    <li class="MenuLi">
-                        <a href="contacto.html" class="MenuA">Contacto</a>
-                    </li>
+                    <li class="MenuLi"><a href="productos.html" class="MenuA">Productos</a></li>
+                    <li class="MenuLi"><a href="soporte.html" class="MenuA">Soporte Técnico</a></li>
+                    <li class="MenuLi"><a href="productos.html" class="MenuA">Distribuidores</a></li>
+                    <li class="MenuLi"><a href="nosotros.html" class="MenuA">Nosotros</a></li>
+                    <li class="MenuLi"><a href="contacto.html" class="MenuA">Contacto</a></li>
                 </ul>
             </nav>
         </header>
@@ -42,7 +40,7 @@
     <main>
         <!-- CONTACTENOS-->
         <article class="ContactenosArticle">
-            <h1 class="ContactenosH1">Contáctenos</h1>
+            <h2 class="ContactenosH2">Contáctenos</h2>
             <p class="ContactenosP">Conectamos tu trabajo con nuevas posibilidades.</p>
         </article>
 

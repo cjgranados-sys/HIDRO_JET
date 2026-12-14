@@ -108,7 +108,6 @@ body {
 /* =========================================
    2. HOME
    ========================================= */
-
 /* HOME HEADER */
 .Header {
   width: 100%;
@@ -173,16 +172,126 @@ body {
   border-bottom-color: var(--color-primario);
 }
 
+/* Botón hamburguesa (oculto en escritorio) */
+.HeaderBoton {
+  width: 2.5rem;
+  min-height: 2.5rem;
+  background-color: transparent;
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.25rem;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  z-index: 20;
+}
+
+.HeaderBotonLinea {
+  width: 1.5rem;
+  min-height: 0.125rem;
+  background-color: var(--color-secundario);
+  display: block;
+  border-radius: 0.125rem;
+  transition: transform 0.3s ease, opacity 0.3s ease, background-color 0.3s ease;
+}
+
+.HeaderBoton.isActive .HeaderBotonLineaArriba {
+  transform: translateY(0.5rem) rotate(45deg);
+  background-color: var(--color-secundario);
+}
+
+.HeaderBoton.isActive .HeaderBotonLineaCentro {
+  opacity: 0;
+}
+
+.HeaderBoton.isActive .HeaderBotonLineaAbajo {
+  transform: translateY(-0.5rem) rotate(-45deg);
+  background-color: var(--color-secundario);
+}
+
+/* HEADER - TABLET HORIZONTAL (hasta 1024px) */
+@media (max-width: 64rem) {
+  .MenuUl {
+    gap: 1.25rem;
+  }
+
+  .MenuA {
+    font-size: 0.875rem;
+  }
+}
+
+/* HEADER - TABLET VERTICAL (hasta 768px) */
+@media (max-width: 48rem) {
+  .HeaderBoton {
+    display: flex;
+  }
+
+  .Menu {
+    width: 100%;
+    min-height: 100vh;
+    background-color: var(--color-font);
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 6rem 2rem 2rem;
+    z-index: 10;
+    transform: translateX(100%);
+    visibility: hidden;
+    transition: transform 0.3s ease, visibility 0.3s ease;
+  }
+
+  .Menu.isActive {
+    transform: translateX(0);
+    visibility: visible;
+  }
+
+  .MenuUl {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+
+  .MenuA {
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--color-secundario);
+  }
+}
+
+/* HEADER - CELULAR (hasta 390px) */
+@media (max-width: 24.375rem) {
+  .Menu {
+    padding: 5.5rem 1.25rem 2rem;
+  }
+
+  .MenuUl {
+    gap: 1.25rem;
+  }
+
+  .MenuA {
+    font-size: 1.25rem;
+  }
+}
+
 /* HOME - HERO */
+.HeroPista {
+  min-height: 300vh;
+}
+
 .Hero {
   width: 100%;
   min-height: 46rem;
-
   display: flex;
   flex-flow: row nowrap;
   align-items: flex-end;
   overflow: hidden;
-  position: relative;
+  position: sticky;
+  top: 0;
   background-color: var(--color-secundario);
   color: var(--color-font);
 }
@@ -190,18 +299,27 @@ body {
 .HeroVideo {
   width: 100%;
   min-height: 100%;
+  max-height: 100%;
   position: absolute;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
+  object-position: 50% 20%;
   object-fit: cover;
   z-index: 0;
+}
+
+.Desktop {
+  display: block;
+}
+
+.Mobile { 
+  display: none; 
 }
 
 .HeroContenedor {
   width: 100%;
   max-width: 85rem;
-  margin: 0 auto;
   gap: 2rem;
   padding: 7.5rem 3rem 3.5rem;
   display: flex;
@@ -336,15 +454,29 @@ body {
 @media (max-width: 24.375rem) {
   .Hero {
     min-height: 100svh;
+    align-items: flex-start;
+    margin-top: 30px;
+  }
+
+  .HeroVideo.Mobile { 
+    display: block; 
+  }
+
+  .HeroVideo.Desktop { 
+    display: none; 
   }
 
   .HeroContenedor {
+    min-height: 100svh;
     padding: 4rem 1.25rem 2rem;
     gap: 1.5rem;
   }
 
   .HeroTexto {
     width: 100%;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
   }
 
   .HeroEtiqueta {
@@ -355,18 +487,21 @@ body {
     font-size: 2.375rem;
     letter-spacing: -0.04rem;
     margin-bottom: 0.875rem;
+    text-shadow: 0 0.125rem 0.625rem rgba(0, 0, 0, 0.45);
   }
 
   .HeroP {
     font-size: 0.9375rem;
     line-height: 1.45rem;
     margin-bottom: 1.5rem;
+    text-shadow: 0 0.125rem 0.625rem rgba(0, 0, 0, 0.45);
   }
 
   .HeroUl {
     width: 100%;
     flex-wrap: nowrap;
     gap: 0.75rem;
+    margin-top: auto;
   }
 
   .HeroLi {
@@ -471,6 +606,7 @@ body {
   .PillarImg {
     width: 100%;
     min-height: 100%;
+    aspect-ratio: 4 / 3;
     position: absolute;
     top: 50%;
     left: 50%;
@@ -534,29 +670,37 @@ body {
 }
 
 /* HOME - MANIFIESTO */
+/* =========================================
+   SECCIÓN MANIFESTO
+   ========================================= */
 .Manifesto {
   width: 100%;
   min-height: 46rem;
-
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
   align-items: flex-end;
   overflow: hidden;
   position: relative;
-  background-color: var(--color-secundario);
-  color: var(--color-font);
+  background-color: var(--color-font);
+  isolation: isolate; /* Hace que multiply se mezcle solo con el fondo de .Manifesto */
 }
 
 .ManifestoVideo {
-  width: 100%;
-  min-height: 100%;
   position: absolute;
   top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  object-fit: cover;
+  left: 12%;
+  transform: translateY(-50%);
+  width: 85%;
+  max-height: 36rem;
+  object-fit: contain;
+  object-position: center;
   z-index: 0;
+  pointer-events: none;
+
+  /* Empuja el fondo gris claro del video a blanco puro y lo funde con el fondo */
+  filter: brightness(1.08) contrast(1.06);
+  mix-blend-mode: multiply;
 }
 
 .ManifestoTexto {
@@ -572,7 +716,7 @@ body {
   display: flex;
   flex-direction: column;
   align-items: flex-end;
-  gap: 0.75rem;
+  gap: 1rem;
 }
 
 .ManifestoH2 {
@@ -580,21 +724,20 @@ body {
   font-size: 2.8125rem;
   font-weight: 600;
   line-height: 1.05;
-  margin: 0 0 .75rem;
+  margin: 0;
   letter-spacing: -0.0625rem;
-  color: var(--color-font);
+  color: var(--color-secundario);
   text-align: right;
 }
 
 .ManifestoP {
   font-family: "Inter", sans-serif;
-  margin: 0 0 1.5rem;
+  margin: 0 0 0.75rem;
   max-width: 30rem;
   font-size: 1.125rem;
-  line-height: 1.75rem;
-  font-style: normal;
+  line-height: 1.5;
   font-weight: 400;
-  color: var(--color-font);
+  color: var(--color-secundario);
   text-align: right;
 }
 
@@ -605,14 +748,14 @@ body {
   padding: 1rem 1.875rem;
   font-family: "Inter", sans-serif;
   font-size: 0.75rem;
-  font-style: normal;
   font-weight: 500;
   line-height: 1.375rem;
-  letter-spacing: .025rem;
-  border-radius: .3125rem;
+  letter-spacing: 0.025rem;
+  text-decoration: none;
+  border-radius: 0.3125rem;
   background-color: var(--color-primario);
   color: var(--color-secundario);
-  border: .0625rem solid var(--color-primario);
+  border: 0.0625rem solid var(--color-primario);
   transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
 }
 
@@ -622,14 +765,25 @@ body {
   color: var(--color-primario);
 }
 
-/* MANIFIESTO - TABLET HORIZONTAL (hasta 1024px) */
+/* =========================================
+   MANIFIESTO - TABLET HORIZONTAL (hasta 1024px)
+   ========================================= */
 @media (max-width: 64rem) {
   .Manifesto {
     min-height: 40rem;
   }
 
+  .ManifestoVideo {
+    left: 1rem;
+    max-height: 30rem;
+  }
+
+  .ManifestoTexto {
+    max-width: 34rem;
+  }
+
   .ManifestoArticle {
-     padding: 3rem 2.5rem 4rem;
+    padding: 3rem 2.5rem 4rem;
   }
 
   .ManifestoH2 {
@@ -640,33 +794,59 @@ body {
     font-size: 1rem;
   }
 }
-/* MANIFIESTO - TABLET VERTICAL (hasta 768px) */
+
+/* =========================================
+   MANIFIESTO - TABLET VERTICAL (hasta 768px)
+   ========================================= */
 @media (max-width: 48rem) {
   .Manifesto {
-    min-height: 36rem;
+    min-height: auto;
+    justify-content: flex-start;
+    align-items: stretch;
+    padding-top: 2rem;
   }
 
- .ManifestoArticle {
-  padding: 2rem;
- }
-  
-  .ManifestoH2{
-    font-size: 1.875rem;
+  .ManifestoVideo {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    max-height: 22rem;
+    object-position: center;
+    transform: translateX(18%); /* Compensa el espacio blanco de la derecha */
   }
 
-  .ManifestoP {
-    font-size: .875rem;
-  }
-}
-
-/* MANIFIESTO - CELULAR (hasta 390px) */
-@media (max-width: 24.375rem) {
-  .Manifesto {
-    min-height: 37.5rem;
+  .ManifestoTexto {
+    max-width: 100%;
   }
 
   .ManifestoArticle {
-    padding: 1.25rem;
+    padding: 2rem;
+    align-items: flex-start;
+  }
+
+  .ManifestoH2 {
+    font-size: 1.875rem;
+    text-align: left;
+  }
+
+  .ManifestoP {
+    max-width: 100%;
+    font-size: 0.9375rem;
+    text-align: left;
+  }
+}
+
+/* =========================================
+   MANIFIESTO - CELULAR (hasta 390px)
+   ========================================= */
+@media (max-width: 24.375rem) {
+  .ManifestoVideo {
+    max-height: 17rem;
+  }
+
+  .ManifestoArticle {
+    padding: 1.25rem 1.25rem 2.5rem;
   }
 
   .ManifestoH2 {
@@ -674,10 +854,9 @@ body {
   }
 
   .ManifestoP {
-    font-size: .9375rem;
-    margin-bottom: .9375rem;
-    line-height: 1.5rem;
-  }  
+    font-size: 0.875rem;
+    margin-bottom: 0.5rem;
+  }
 
   .ManifestoA {
     width: 100%;
@@ -1953,9 +2132,174 @@ body {
   }
 }
 
-/* =========================================
-   DIAGNÓSTICO RÁPIDO Y ASISTENCIA (CON JS)
-   ========================================= */
+/* DIAGNÓSTICO RÁPIDO Y ASISTENCIA (CON JS) */
+.Diagnostico {
+  background-color: var(--color-primario);
+  padding: 5rem 1.5rem;
+}
+
+.DiagnosticoContenedor {
+  max-width: 75rem;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.DiagnosticoH2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--color-secundario);
+  line-height: 1.2;
+  margin: 0 0 1.5rem;
+}
+
+.Acordeon {
+  background-color: var(--color-font);
+  border-radius: 0.25rem;
+  overflow: hidden;
+}
+
+.AcordeonItem {
+  border-bottom: 0.0625rem solid var(--color-sombra);
+}
+
+.AcordeonItem:last-child {
+  border-bottom: none;
+}
+
+.AcordeonBtn {
+  width: 100%;
+  padding: 1.25rem 1.5rem;
+  background-color: transparent;
+  border: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  text-align: left;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-secundario);
+  cursor: pointer;
+}
+
+.AcordeonBtn:hover {
+  background-color: var(--color-font);
+}
+
+.AcordeonIcono {
+  display: inline-block;
+  font-size: 0.875rem;
+  transition: transform 0.3s ease;
+}
+
+.AcordeonItem.isActive .AcordeonIcono {
+  transform: rotate(180deg);
+}
+
+.AcordeonPanel {
+  display: none;
+  padding: 0 1.5rem 1.25rem;
+}
+
+.AcordeonItem.isActive .AcordeonPanel {
+  display: block;
+}
+
+.AcordeonP {
+  margin: 0;
+  font-size: 0.9375rem;
+  color: var(--color-font-secundaria);
+  line-height: 1.5;
+}
+
+.Asistencia {
+  background-color: var(--color-font);
+  border-radius: 0.25rem;
+  padding: 2rem;
+}
+
+.AsistenciaH3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-secundario);
+  line-height: 1.2;
+   margin: 0 0 0.75rem;
+}
+
+.AsistenciaP {
+  margin: 0 0 1.5rem;
+  font-size: 0.9375rem;
+  color: var(--color-font-secundaria);
+  line-height: 1.5;
+}
+
+.AsistenciaOl {
+  list-style: none;
+  margin: 0 0 1.75rem;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+.AsistenciaLi {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.9375rem;
+  color: var(--color-secundario);
+}
+
+.AsistenciaNum {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-font-secundaria);
+}
+
+.AsistenciaAcciones {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.AsistenciaA {
+  display: block;
+  width: 100%;
+  padding: 0.875rem 1rem;
+  border-radius: 0.25rem;
+  text-align: center;
+  text-decoration: none;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  transition: opacity 0.2s ease, background-color 0.2s ease;
+}
+
+.AsistenciaAPrimario {
+  background-color: var(--color-secundario);
+  color: var(--color-font);
+  border: 0.0625rem solid var(--color-secundario);
+}
+
+.AsistenciaASecundario {
+  background-color: var(--color-font);
+  color: var(--color-secundario);
+  border: 0.0625rem solid var(--color-sombra);
+}
+
+.AsistenciaA:hover {
+  opacity: 0.9;
+}
+
+/* DIAGNOSTICO Y ASISTENCIA - CELULAR (hasta 390px) */
+@media (max-width: 48rem) {
+  .DiagnosticoContenedor {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
 
 /* =========================================
    5. NOSOTROS
@@ -2391,7 +2735,7 @@ body {
 
 .GaleriaUsoImg {
   width: 100%;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
   display: block;
   background-color: var(--color-sombra);
@@ -2634,7 +2978,6 @@ body {
 
 .CierreNosotrosA,
 .CierreNosotrosASecundario {
-  width: 100%;
   min-width: 11.5rem;
   padding: 0.875rem 1.75rem;
   font-family: "Inter", sans-serif;
@@ -2712,6 +3055,11 @@ body {
   .CierreNosotrosDiv{
     flex-direction: column;
   }
+
+  .CierreNosotrosA,
+  .CierreNosotrosASecundario {
+    width: 100%;
+  } 
 }
 
 /* =========================================
@@ -2730,7 +3078,7 @@ body {
   gap: 1.25rem;
 }
 
-.ContactenosH1{
+.ContactenosH2{
   color: var(--color-font);
   font-family: "Inter", sans-serif;
   font-size: 1rem;
