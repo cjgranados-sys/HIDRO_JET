@@ -6,16 +6,14 @@
     <title>HIDROJET | Fumigadoras a Presión para Exportación</title>
     <script src="js/index.js" defer></script>
     <link rel="stylesheet" href="css/index.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
     <body>
         <!-- HEADER -->
         <header class="Header" id="Inicio">
             <h1 class="HeaderH1">
                 <a href="index.html" class="HeaderA">
-                    <img src="./assets/hidrojet_logo.png" alt="Hidrojet" class="HeaderImg">
+                    <img src="./assets/hidrojet_logo.webp" alt="Hidrojet" class="HeaderImg">
                 </a>
             </h1>
         
@@ -30,7 +28,7 @@
                 <ul class="MenuUl">
                     <li class="MenuLi"><a href="productos.html" class="MenuA">Productos</a></li>
                     <li class="MenuLi"><a href="soporte.html" class="MenuA">Soporte Técnico</a></li>
-                    <li class="MenuLi"><a href="productos.html" class="MenuA">Distribuidores</a></li>
+                    <li class="MenuLi"><a href="productos.html#distribuidores" class="MenuA">Distribuidores</a></li>
                     <li class="MenuLi"><a href="nosotros.html" class="MenuA">Nosotros</a></li>
                     <li class="MenuLi"><a href="contacto.html" class="MenuA">Contacto</a></li>
                 </ul>
@@ -42,11 +40,13 @@
             <div class="HeroPista">
                 <section class="Hero" aria-label="Portada Familia Hidrojet">
             
-                    <video src="./assets/home_video_hidrojet.mp4" class="HeroVideo Desktop" muted playsinline preload="auto">
+                    <video src="./assets/home_video_hidrojet_scroll.mp4" poster="./assets/home_video_hidrojet_poster.webp"
+                        class="HeroVideo Desktop" muted playsinline preload="none">
                         Tu navegador no soporta la reproducción de video.
                     </video>
             
-                    <video src="./assets/home_video_hidrojet_390px.mp4" class="HeroVideo Mobile" muted playsinline preload="auto">
+                    <video src="./assets/home_video_hidrojet_scroll_390px.mp4" poster="./assets/home_video_hidrojet_390px_poster.webp"
+                        class="HeroVideo Mobile" muted playsinline preload="none">
                         Tu navegador no soporta la reproducción de video.
                     </video>
             
@@ -103,26 +103,26 @@
                 <div class="PillarImgDiv">
                     <ul class="PillarImgUl">
                         <li class="PillarImgLi"><img src="./assets/hj_pillar_1.webp" alt="Cambio rápido en 30 segundos"
-                                class="PillarImg"></li>
+                                class="PillarImg" loading="lazy"></li>
                         <li class="PillarImgLi"><img src="./assets/hj_pillar_2.webp" alt="Presión constante al instante"
-                                class="PillarImg"></li>
+                                class="PillarImg" loading="lazy"></li>
                         <li class="PillarImgLi"><img src="./assets/hj_pillar_3.webp"
-                                alt="Almacenamiento inteligente de accesorios" class="PillarImg"></li>
+                                alt="Almacenamiento inteligente de accesorios" class="PillarImg" loading="lazy"></li>
                         <li class="PillarImgLi"><img src="./assets/hj_pillar_4.webp"
-                                alt="Operación silenciosa en campo y jardín" class="PillarImg"></li>
+                                alt="Operación silenciosa en campo y jardín" class="PillarImg" loading="lazy"></li>
                         <li class="PillarImgLi"><img src="./assets/hj_pillar_5.webp"
-                                alt="Menor mantenimiento y sellos resistentes" class="PillarImg"></li>
+                                alt="Menor mantenimiento y sellos resistentes" class="PillarImg" loading="lazy"></li>
                         <li class="PillarImgLi"><img src="./assets/hj_pillar_6.webp"
-                                alt="Regulación de boquilla según aplicación" class="PillarImg"></li>
+                                alt="Regulación de boquilla según aplicación" class="PillarImg" loading="lazy"></li>
                         <li class="PillarImgLi"><img src="./assets/hj_pillar_7.webp"
-                                alt="Diseño industrial resistente a químicos" class="PillarImg"></li>
+                                alt="Diseño industrial resistente a químicos" class="PillarImg" loading="lazy"></li>
                     </ul>
                 </div>
             </section>
 
             <!-- MANIFIESTO -->
             <section class="Manifesto" aria-label="Manifiesto Hidrojet">
-                <video src="./assets/hidrojet_manifesto.mp4" class="ManifestoVideo" autoplay muted loop playsinline></video>
+                <video src="./assets/hidrojet_manifesto.mp4" poster="./assets/hidrojet_manifesto_poster.webp" class="ManifestoVideo" autoplay muted loop playsinline preload="metadata"></video>
 
                 <div class="ManifestoTexto">
                     <article class="ManifestoArticle">
@@ -141,7 +141,7 @@
             <!-- ESCENARIOS -->
             <section class="Scenario" aria-label="Aplicaciones en terreno">
                 <article class="ScenarioArticle">
-                    <video src="./assets/hidrojet_usos.mp4" class="ScenarioVideo" autoplay muted loop playsinline></video>
+                    <video src="./assets/hidrojet_usos.mp4" poster="./assets/hidrojet_usos_poster.webp" class="ScenarioVideo" autoplay muted loop playsinline preload="metadata"></video>
 
                     <div class="ScenarioText">
                         <h2 class="ScenarioH3">Hechos para cada terreno.</h2>
@@ -156,8 +156,7 @@
 
             <section class="Scenario ScenarioReverse" aria-label="Exportación y distribución">
                 <article class="ScenarioArticle">
-                    <img src="./assets/bodega_hidrojet_2.webp" alt="Aplicación precisa en jardinería con HIDROJET"
-                        class="ScenarioImg">
+                    <img src="./assets/bodega_hidrojet_2.webp" alt="Bodega y logística de equipos HIDROJET" class="ScenarioImg" loading="lazy" decoding="async">
 
                     <div class="ScenarioText">
                         <h2 class="ScenarioH3">Listos para exportación intensiva.</h2>
@@ -191,7 +190,7 @@
                     <!-- Logo y redes footer -->
                     <div class="LogoFooterDiv">
                         <a href="index.html" class="LogoFooterA" aria-label="Volver al inicio de HIDROJET">
-                            <img src="./assets/hidrojet_logo.png" alt="HIDROJET" class="LogoFooterDivImg">
+                            <img src="./assets/hidrojet_logo.webp" alt="HIDROJET" class="LogoFooterDivImg" loading="lazy" decoding="async">
                         </a>
                         <p class="LogoFooterP">
                             Equipos de fumigación a presión para el mercado de exportación.
@@ -249,7 +248,7 @@
                         <p class="FooterCatalogP">
                             Toda la gama en un solo documento de consulta.
                         </p>
-                        <a href="#" class="FooterCatalogA">
+                        <a href="./assets/catalogo_hidrojet.pdf" download class="FooterCatalogA">
                             <span class="FooterCatalogSpan">Descargar catálogo &darr;</span>
                         </a>
                     </div>

@@ -6,16 +6,14 @@
     <title>Contáctenos y Cotizaciones | HIDROJET</title>
     <link rel="stylesheet" href="./css/index.css">
     <script src="js/index.js" defer></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
     <!-- HEADER -->
     <header class="Header" id="Inicio">
             <h1 class="HeaderH1">
                 <a href="index.html" class="HeaderA">
-                    <img src="./assets/hidrojet_logo.png" alt="Hidrojet" class="HeaderImg">
+                    <img src="./assets/hidrojet_logo.webp" alt="Hidrojet" class="HeaderImg">
                 </a>
             </h1>
         
@@ -30,7 +28,7 @@
                 <ul class="MenuUl">
                     <li class="MenuLi"><a href="productos.html" class="MenuA">Productos</a></li>
                     <li class="MenuLi"><a href="soporte.html" class="MenuA">Soporte Técnico</a></li>
-                    <li class="MenuLi"><a href="productos.html" class="MenuA">Distribuidores</a></li>
+                    <li class="MenuLi"><a href="productos.html#distribuidores" class="MenuA">Distribuidores</a></li>
                     <li class="MenuLi"><a href="nosotros.html" class="MenuA">Nosotros</a></li>
                     <li class="MenuLi"><a href="contacto.html" class="MenuA">Contacto</a></li>
                 </ul>
@@ -44,11 +42,79 @@
             <p class="ContactenosP">Conectamos tu trabajo con nuevas posibilidades.</p>
         </article>
 
+                <!-- FORMULARIO Y DATOS DE CONTACTO -->
+        <section class="ContactoFormSection" id="FormularioContacto">
+            <div class="ContactoFormContenedor">
+
+                <!-- COLUMNA IZQUIERDA: FORMULARIO -->
+                <div class="ContactoFormCaja">
+                    <h2 class="ContactoFormH2">Solicitar cotización</h2>
+                    <p class="ContactoFormIntro">
+                        Déjanos tus datos y te responderemos a la mayor brevedad.
+                    </p>
+
+                    <!-- Cambia el action por https://formsubmit.co/hidrojet@gmail.com cuando la subas a internet -->
+                    <form class="ContactoForm" action="https://formsubmit.co/hidrojet@gmail.com" method="POST">
+                        <input type="hidden" name="_subject" value="Nueva cotización desde la web HIDROJET">
+                        <input type="hidden" name="_captcha" value="false">
+
+                        <div class="ContactoFormFila">
+                            <div class="ContactoFormGrupo">
+                                <label for="nombre" class="ContactoFormLabel">Nombre completo *</label>
+                                <input type="text" id="nombre" name="nombre" class="ContactoFormInput"
+                                    placeholder="Ej. Carlos Pérez" autocomplete="name" required>
+                            </div>
+
+                            <div class="ContactoFormGrupo">
+                                <label for="empresa" class="ContactoFormLabel">Empresa o finca (opcional)</label>
+                                <input type="text" id="empresa" name="empresa" class="ContactoFormInput"
+                                    placeholder="Ej. Agrotienda El Campo" autocomplete="organization">
+                            </div>
+                        </div>
+
+                        <div class="ContactoFormFila">
+                            <div class="ContactoFormGrupo">
+                                <label for="telefono" class="ContactoFormLabel">Teléfono / WhatsApp *</label>
+                                <input type="tel" id="telefono" name="telefono" class="ContactoFormInput"
+                                    placeholder="+57 300 000 0000" autocomplete="tel" required>
+                            </div>
+
+                            <div class="ContactoFormGrupo">
+                                <label for="correo" class="ContactoFormLabel">Correo electrónico *</label>
+                                <input type="email" id="correo" name="correo" class="ContactoFormInput"
+                                    placeholder="correo@ejemplo.com" autocomplete="email" required>
+                            </div>
+                        </div>
+
+                        <div class="ContactoFormGrupo">
+                            <label for="asunto" class="ContactoFormLabel">Tipo de consulta *</label>
+                            <select id="asunto" name="asunto" class="ContactoFormInput ContactoFormSelect" required>
+                                <option value="" disabled selected>Selecciona una opción</option>
+                                <option value="Cotización mayorista / Distribución">Cotización mayorista / Distribución</option>
+                                <option value="Compra de equipos">Compra de equipos</option>
+                                <option value="Repuestos y soporte técnico">Repuestos y soporte técnico</option>
+                                <option value="Otra consulta">Otra consulta</option>
+                            </select>
+                        </div>
+
+                        <div class="ContactoFormGrupo">
+                            <label for="mensaje" class="ContactoFormLabel">Mensaje *</label>
+                            <textarea id="mensaje" name="mensaje" rows="4" class="ContactoFormInput ContactoFormTextarea"
+                                placeholder="Cuéntanos qué equipos te interesan, cantidad aproximada y ciudad de envío..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="ContactoFormBtn">Enviar solicitud</button>
+                        <p class="ContactoFormLegal">
+                            Al enviar este formulario autorizas el uso de tus datos únicamente para responder tu solicitud.
+                        </p>
+                    </form>
+                </div>
+
                 <!-- COLUMNA DERECHA: TARJETA DE INFORMACIÓN -->
                 <aside class="ContactoInfoAside">
-                    <img src="./assets/hidrojet_logo.png" alt="Logo HIDROJET" class="ContactoLogoImg">
+                    <img src="./assets/hidrojet_logo.webp" alt="Logo HIDROJET" class="ContactoLogoImg" loading="lazy" decoding="async">
                     <h3 class="ContactoInfoH3">Hablemos de tu próximo proyecto.</h3>
-        
+
                     <div class="ContactoDatoItem">
                         <img src="./assets/location_on_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" aria-hidden="true" class="ContactoDatoIcono">
                         <div class="ContactoDatoTexto">
@@ -56,31 +122,39 @@
                             <p class="ContactoDatoP">Carrera 38 No. 69D - 111<br>Barranquilla, Colombia</p>
                         </div>
                     </div>
-        
+
                     <div class="ContactoDatoItem">
                         <img src="./assets/mail_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" aria-hidden="true" class="ContactoDatoIcono">
                         <div class="ContactoDatoTexto">
                             <span class="ContactoDatoTitulo">E-Mail</span>
-                            <p class="ContactoDatoP">hidrojet@gmail.com</p>
+                            <p class="ContactoDatoP">
+                                <a href="mailto:hidrojet@gmail.com">hidrojet@gmail.com</a>
+                            </p>
                         </div>
                     </div>
-        
+
                     <div class="ContactoDatoItem">
                         <img src="./assets/phone_in_talk_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" aria-hidden="true" class="ContactoDatoIcono">
                         <div class="ContactoDatoTexto">
                             <span class="ContactoDatoTitulo">Teléfono</span>
-                            <p class="ContactoDatoP">+57 300 483 0794</p>
+                            <p class="ContactoDatoP">
+                                <a href="tel:+573004830794">+57 300 483 0794</a>
+                            </p>
                         </div>
                     </div>
-        
+
                     <div class="ContactoDatoItem">
                         <img src="./assets/chat_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" aria-hidden="true" class="ContactoDatoIcono">
                         <div class="ContactoDatoTexto">
                             <span class="ContactoDatoTitulo">WhatsApp</span>
-                            <p class="ContactoDatoP">+57 300 483 0794</p>
+                            <p class="ContactoDatoP">
+                                <a href="https://wa.me/573004830794?text=Hola%2C%20quisiera%20solicitar%20una%20cotizaci%C3%B3n%20de%20equipos%20HIDROJET."
+                                    target="_blank" rel="noopener noreferrer">+57 300 483 0794</a>
+                            </p>
                         </div>
                     </div>
                 </aside>
+
             </div>
         </section>
 
@@ -133,7 +207,7 @@
                     <!-- Logo y redes footer -->
                     <div class="LogoFooterDiv">
                         <a href="index.html" class="LogoFooterA" aria-label="Volver al inicio de HIDROJET">
-                            <img src="./assets/hidrojet_logo.png" alt="HIDROJET" class="LogoFooterDivImg">
+                            <img src="./assets/hidrojet_logo.webp" alt="HIDROJET" class="LogoFooterDivImg" loading="lazy" decoding="async">
                         </a>
                         <p class="LogoFooterP">
                             Equipos de fumigación a presión para el mercado de exportación.
@@ -191,7 +265,7 @@
                         <p class="FooterCatalogP">
                             Toda la gama en un solo documento de consulta.
                         </p>
-                        <a href="#" class="FooterCatalogA">
+                        <a href="./assets/catalogo_hidrojet.pdf" download class="FooterCatalogA">
                             <span class="FooterCatalogSpan">Descargar catálogo &darr;</span>
                         </a>
                     </div>
