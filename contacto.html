@@ -4,48 +4,78 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contáctenos y Cotizaciones | HIDROJET</title>
+
+    <!-- Meta tags SEO y redes sociales (Open Graph + Twitter Card) -->
+    <meta name="description" content="Solicita tu cotización de fumigadoras a presión HIDROJET para exportación y distribución. Atención directa por formulario, correo y WhatsApp desde Barranquilla.">
+    <link rel="icon" type="image/webp" href="./assets/hidrojet_logo.webp">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tu-usuario.github.io/hidrojet/contacto.html">
+    <meta property="og:title" content="Contáctenos y Cotizaciones | HIDROJET">
+    <meta property="og:description" content="Solicita cotizaciones mayoristas, soporte técnico o información de distribución de equipos HIDROJET.">
+    <meta property="og:image" content="https://tu-usuario.github.io/hidrojet/assets/home_video_hidrojet_poster.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://tu-usuario.github.io/hidrojet/contacto.html">
+    <meta name="twitter:title" content="Contáctenos y Cotizaciones | HIDROJET">
+    <meta name="twitter:description" content="Solicita cotizaciones mayoristas, soporte técnico o información de distribución de equipos HIDROJET.">
+    <meta name="twitter:image" content="https://tu-usuario.github.io/hidrojet/assets/home_video_hidrojet_poster.webp">
+
+    <!-- Preconexión a Google Fonts (colocada ANTES de la carga de fuentes) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Fuentes externas optimizadas y hoja de estilos principal -->
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./css/index.css">
+
+    <!-- Script principal con defer -->
     <script src="js/index.js" defer></script>
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <!-- HEADER -->
+
+    <!-- =================================================================
+         HEADER GLOBAL: Logotipo, botón móvil y menú de navegación
+         ================================================================= -->
     <header class="Header" id="Inicio">
-            <h1 class="HeaderH1">
-                <a href="index.html" class="HeaderA">
-                    <img src="./assets/hidrojet_logo.webp" alt="Hidrojet" class="HeaderImg">
-                </a>
-            </h1>
-        
-            <button type="button" class="HeaderBoton" aria-label="Abrir menú" aria-expanded="false"
-                aria-controls="MenuPrincipal">
-                <span class="HeaderBotonLinea HeaderBotonLineaArriba" aria-hidden="true"></span>
-                <span class="HeaderBotonLinea HeaderBotonLineaCentro" aria-hidden="true"></span>
-                <span class="HeaderBotonLinea HeaderBotonLineaAbajo" aria-hidden="true"></span>
-            </button>
-        
-            <nav class="Menu" id="MenuPrincipal" aria-label="Navegación principal">
-                <ul class="MenuUl">
-                    <li class="MenuLi"><a href="productos.html" class="MenuA">Productos</a></li>
-                    <li class="MenuLi"><a href="soporte.html" class="MenuA">Soporte Técnico</a></li>
-                    <li class="MenuLi"><a href="productos.html#distribuidores" class="MenuA">Distribuidores</a></li>
-                    <li class="MenuLi"><a href="nosotros.html" class="MenuA">Nosotros</a></li>
-                    <li class="MenuLi"><a href="contacto.html" class="MenuA">Contacto</a></li>
-                </ul>
-            </nav>
-        </header>
+        <h1 class="HeaderH1">
+            <a href="index.html" class="HeaderA" title="Volver al inicio de HIDROJET">
+                <img src="./assets/hidrojet_logo.webp" alt="HIDROJET - Fumigadoras a presión" class="HeaderImg" decoding="async">
+            </a>
+        </h1>
+
+        <button type="button" class="HeaderBoton" aria-label="Abrir menú" aria-expanded="false"
+            aria-controls="MenuPrincipal" title="Abrir o cerrar el menú de navegación">
+            <span class="HeaderBotonLinea HeaderBotonLineaArriba" aria-hidden="true"></span>
+            <span class="HeaderBotonLinea HeaderBotonLineaCentro" aria-hidden="true"></span>
+            <span class="HeaderBotonLinea HeaderBotonLineaAbajo" aria-hidden="true"></span>
+        </button>
+
+        <nav class="Menu" id="MenuPrincipal" aria-label="Navegación principal">
+            <ul class="MenuUl">
+                <li class="MenuLi"><a href="productos.html" class="MenuA" title="Explorar catálogo de productos HIDROJET">Productos</a></li>
+                <li class="MenuLi"><a href="soporte.html" class="MenuA" title="Consultar manuales y soporte técnico">Soporte Técnico</a></li>
+                <li class="MenuLi"><a href="productos.html#distribuidores" class="MenuA" title="Ver puntos de venta y distribuidores autorizados">Distribuidores</a></li>
+                <li class="MenuLi"><a href="nosotros.html" class="MenuA" title="Conocer quiénes somos y nuestra historia">Nosotros</a></li>
+                <li class="MenuLi"><a href="contacto.html" class="MenuA" title="Ir al formulario de contacto y cotización">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
 
     <main>
-        <!-- CONTACTENOS-->
+        <!-- =================================================================
+             SECCIÓN 1: BANNER DE CONTÁCTENOS
+             ================================================================= -->
         <article class="ContactenosArticle">
             <h2 class="ContactenosH2">Contáctenos</h2>
             <p class="ContactenosP">Conectamos tu trabajo con nuevas posibilidades.</p>
         </article>
 
-                <!-- FORMULARIO Y DATOS DE CONTACTO -->
-        <section class="ContactoFormSection" id="FormularioContacto">
+        <!-- =================================================================
+             SECCIÓN 2: FORMULARIO REAL (FormSubmit) Y DATOS DE CONTACTO
+             ================================================================= -->
+        <section class="ContactoFormSection" id="FormularioContacto" aria-label="Formulario de cotización y datos de contacto">
             <div class="ContactoFormContenedor">
 
+                <!-- Caja del formulario de cotización -->
                 <div class="ContactoFormCaja">
                     <h2 class="ContactoFormH2">Solicitar cotización</h2>
                     <p class="ContactoFormIntro">
@@ -53,8 +83,8 @@
                     </p>
 
                     <form class="ContactoForm" action="https://formsubmit.co/hidrojet@gmail.com" method="POST">
-                        <input type="hidden" name="_subject" value="Nueva cotización desde la web HIDROJET">
-                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_subject" value="Nueva cotización desde la web HIDROJET" autocomplete="off">
+                        <input type="hidden" name="_captcha" value="false" autocomplete="off">
 
                         <div class="ContactoFormFila">
                             <div class="ContactoFormGrupo">
@@ -86,7 +116,7 @@
 
                         <div class="ContactoFormGrupo">
                             <label for="asunto" class="ContactoFormLabel">Tipo de consulta *</label>
-                            <select id="asunto" name="asunto" class="ContactoFormInput ContactoFormSelect" required>
+                            <select id="asunto" name="asunto" class="ContactoFormInput ContactoFormSelect" autocomplete="off" required>
                                 <option value="" disabled selected>Selecciona una opción</option>
                                 <option value="Cotización mayorista / Distribución">Cotización mayorista / Distribución</option>
                                 <option value="Compra de equipos">Compra de equipos</option>
@@ -98,22 +128,26 @@
                         <div class="ContactoFormGrupo">
                             <label for="mensaje" class="ContactoFormLabel">Mensaje *</label>
                             <textarea id="mensaje" name="mensaje" rows="4" class="ContactoFormInput ContactoFormTextarea"
-                                placeholder="Cuéntanos qué equipos te interesan, cantidad aproximada y ciudad de envío..." required></textarea>
+                                placeholder="Cuéntanos qué equipos te interesan, cantidad aproximada y ciudad de envío..." autocomplete="off" required></textarea>
                         </div>
 
-                        <button type="submit" class="ContactoFormBtn">Enviar solicitud</button>
+                        <button type="submit" class="ContactoFormBtn" title="Enviar solicitud de cotización a HIDROJET">Enviar solicitud</button>
                         <p class="ContactoFormLegal">
                             Al enviar este formulario autorizas el uso de tus datos únicamente para responder tu solicitud.
                         </p>
                     </form>
                 </div>
 
-                <aside class="ContactoInfoAside">
-                    <img src="./assets/hidrojet_logo.webp" alt="Logo HIDROJET" class="ContactoLogoImg" loading="lazy" decoding="async">
+                <!-- Tarjeta lateral con canales de contacto directo -->
+                <aside class="ContactoInfoAside" aria-label="Canales de contacto directo">
+                    <picture>
+                        <source srcset="./assets/hidrojet_logo.webp" type="image/webp">
+                        <img src="./assets/hidrojet_logo.webp" alt="Logo HIDROJET" class="ContactoLogoImg" loading="lazy" decoding="async">
+                    </picture>
                     <h3 class="ContactoInfoH3">Hablemos de tu próximo proyecto.</h3>
 
                     <div class="ContactoDatoItem">
-                        <img src="./assets/location_on_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" aria-hidden="true" class="ContactoDatoIcono">
+                        <img src="./assets/location_on_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" aria-hidden="true" class="ContactoDatoIcono" loading="lazy" decoding="async">
                         <div class="ContactoDatoTexto">
                             <span class="ContactoDatoTitulo">Dirección</span>
                             <p class="ContactoDatoP">Carrera 38 No. 69D - 111<br>Barranquilla, Colombia</p>
@@ -121,32 +155,32 @@
                     </div>
 
                     <div class="ContactoDatoItem">
-                        <img src="./assets/mail_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" aria-hidden="true" class="ContactoDatoIcono">
+                        <img src="./assets/mail_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" aria-hidden="true" class="ContactoDatoIcono" loading="lazy" decoding="async">
                         <div class="ContactoDatoTexto">
                             <span class="ContactoDatoTitulo">E-Mail</span>
                             <p class="ContactoDatoP">
-                                <a href="mailto:hidrojet@gmail.com">hidrojet@gmail.com</a>
+                                <a href="mailto:hidrojet@gmail.com" title="Enviar correo electrónico a HIDROJET">hidrojet@gmail.com</a>
                             </p>
                         </div>
                     </div>
 
                     <div class="ContactoDatoItem">
-                        <img src="./assets/phone_in_talk_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" aria-hidden="true" class="ContactoDatoIcono">
+                        <img src="./assets/phone_in_talk_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" aria-hidden="true" class="ContactoDatoIcono" loading="lazy" decoding="async">
                         <div class="ContactoDatoTexto">
                             <span class="ContactoDatoTitulo">Teléfono</span>
                             <p class="ContactoDatoP">
-                                <a href="tel:+573004830794">+57 300 483 0794</a>
+                                <a href="tel:+573004830794" title="Llamar por teléfono a HIDROJET">+57 300 483 0794</a>
                             </p>
                         </div>
                     </div>
 
                     <div class="ContactoDatoItem">
-                        <img src="./assets/chat_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" aria-hidden="true" class="ContactoDatoIcono">
+                        <img src="./assets/chat_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" aria-hidden="true" class="ContactoDatoIcono" loading="lazy" decoding="async">
                         <div class="ContactoDatoTexto">
                             <span class="ContactoDatoTitulo">WhatsApp</span>
                             <p class="ContactoDatoP">
                                 <a href="https://wa.me/573004830794?text=Hola%2C%20quisiera%20solicitar%20una%20cotizaci%C3%B3n%20de%20equipos%20HIDROJET."
-                                    target="_blank" rel="noopener noreferrer">+57 300 483 0794</a>
+                                    target="_blank" rel="noopener noreferrer" title="Solicitar cotización por WhatsApp">+57 300 483 0794</a>
                             </p>
                         </div>
                     </div>
@@ -155,22 +189,25 @@
             </div>
         </section>
 
-        <!-- MAPA CONTACTENOS -->
-        <section class="UbicacionSection" id="Ubicacion">
+        <!-- =================================================================
+             SECCIÓN 3: MAPA INTERACTIVO Y HORARIOS DE ATENCIÓN
+             ================================================================= -->
+        <section class="UbicacionSection" id="Ubicacion" aria-label="Ubicación y horarios de atención">
             <div class="UbicacionContenedor">
-        
+
                 <header class="UbicacionHeader">
                     <div class="UbicacionTexto">
                         <h2 class="UbicacionH2">Nuestra ubicación</h2>
                         <p class="UbicacionP">Horario de atención: Lunes a Viernes 8:00am - 5:00pm / Sábados 8:00am - 2:00pm</p>
                     </div>
-        
+
                     <a href="https://www.google.com/maps/dir/?api=1&destination=10.98453308917728,-74.81129712519189"
-                        target="_blank" rel="noopener noreferrer" class="UbicacionBoton">
+                        target="_blank" rel="noopener noreferrer" class="UbicacionBoton"
+                        title="Abrir ruta hacia HIDROJET en Google Maps">
                         Cómo llegar ↗
                     </a>
                 </header>
-        
+
                 <div class="UbicacionMapaDiv">
                     <iframe class="UbicacionIframe"
                         src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.7194875400423!2d-74.81129712519189!3d10.98453308917728!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8ef42d6890badcef%3A0x85b5acebb75e702d!2sCALIMAX%20DEL%20CARIBE%20S.A.S.!5e0!3m2!1ses!2ses!4v1796226801343!5m2!1ses!2ses"
@@ -181,98 +218,102 @@
             </div>
         </section>
 
-        <section class="CatalogoSection" id="Catalogo">
+        <!-- =================================================================
+             SECCIÓN 4: DESCARGA DIRECTA DEL CATÁLOGO PDF
+             ================================================================= -->
+        <section class="CatalogoSection" id="Catalogo" aria-label="Descarga de catálogo en PDF">
             <div class="CatalogoContenedor">
                 <div class="CatalogoTexto">
                     <h2 class="CatalogoH2">Descargar catálogo PDF de exportación</h2>
                     <p class="CatalogoP">Consulta la gama de equipos para tu próxima compra.</p>
                 </div>
-        
-                <a href="./assets/catalogo-hidrojet.pdf" download class="CatalogoBoton">
+
+                <a href="./assets/catalogo_hidrojet.pdf" download class="CatalogoBoton" title="Descargar el catálogo completo de exportación en formato PDF">
                     <span>Descargar PDF &darr;</span>
-                    
                 </a>
             </div>
         </section>
     </main>
-    
-    <!-- FOOTER -->
+
+    <!-- =================================================================
+         FOOTER GLOBAL: Marca, navegación, contacto y descarga de catálogo
+         ================================================================= -->
     <footer class="Footer">
-            <div class="FooterContainer">
-                <div class="FooterGrid">
+        <div class="FooterContainer">
+            <div class="FooterGrid">
 
-                    <!-- Logo y redes footer -->
-                    <div class="LogoFooterDiv">
-                        <a href="index.html" class="LogoFooterA" aria-label="Volver al inicio de HIDROJET">
+                <!-- Columna 1: Logo y redes sociales -->
+                <div class="LogoFooterDiv">
+                    <a href="index.html" class="LogoFooterA" aria-label="Volver al inicio de HIDROJET" title="Ir al inicio de HIDROJET">
+                        <picture>
+                            <source srcset="./assets/hidrojet_logo.webp" type="image/webp">
                             <img src="./assets/hidrojet_logo.webp" alt="HIDROJET" class="LogoFooterDivImg" loading="lazy" decoding="async">
-                        </a>
-                        <p class="LogoFooterP">
-                            Equipos de fumigación a presión para el mercado de exportación.
-                        </p>
-                        <ul class="SocialFooterUl" aria-label="Redes sociales">
-                            <li class="SocialFooterLi">
-                                <a href="#" target="_blank" rel="noopener noreferrer" class="SocialFooterA">LinkedIn</a>
-                            </li>
-                            <li class="SocialFooterLi">
-                                <a href="#" target="_blank" rel="noopener noreferrer"
-                                    class="SocialFooterA">Instagram</a>
-                            </li>
-                            <li class="SocialFooterLi">
-                                <a href="#" target="_blank" rel="noopener noreferrer" class="SocialFooterA">Facebook</a>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <!-- Navegación footer -->
-                    <nav class="FooterNav" aria-label="Navegación en pie de página">
-                        <h3 class="FooterNavH4">Navegación</h3>
-                        <ul class="FooterNavUl">
-                            <li class="FooterNavLi"><a href="productos.html" class="FooterNavA">Productos</a></li>
-                            <li class="FooterNavLi"><a href="soporte.html" class="FooterNavA">Soporte técnico</a>
-                            </li>
-                            <li class="FooterNavLi"><a href="nosotros.html" class="FooterNavA">Quiénes somos</a></li>
-                            <li class="FooterNavLi"><a href="contacto.html" class="FooterNavA">Contáctenos</a></li>
-                        </ul>
-                    </nav>
-
-                    <!-- Contacto footer -->
-                    <div class="FooterContact">
-                        <h3 class="FooterContactH4">Datos de contacto</h3>
-                        <address class="FooterContactAddress">
-                            <p class="FooterContactP">
-                                Carrera 38 No. 69D - 111<br>
-                                Barranquilla, Colombia
-                            </p>
-                            <p class="FooterContactP">
-                                <a href="mailto:hidrojet@gmail.com" class="FooterContactA">hidrojet@gmail.com</a>
-                            </p>
-                            <p class="FooterContactP">
-                                <a href="tel:+573004830794" class="FooterContactA">+57 300 483 0794</a>
-                            </p>
-                            <p class="FooterContactP">
-                                <a href="https://wa.me/573004830794" target="_blank" rel="noopener noreferrer"
-                                    class="FooterContactA">WhatsApp: +57 300 483 0794</a>
-                            </p>
-                        </address>
-                    </div>
-
-                    <!-- Catálogo footer -->
-                    <div class="FooterCatalogDiv">
-                        <h3 class="FooterCatalogH4">Catálogo de exportación</h3>
-                        <p class="FooterCatalogP">
-                            Toda la gama en un solo documento de consulta.
-                        </p>
-                        <a href="./assets/catalogo_hidrojet.pdf" download class="FooterCatalogA">
-                            <span class="FooterCatalogSpan">Descargar catálogo &darr;</span>
-                        </a>
-                    </div>
-
+                        </picture>
+                    </a>
+                    <p class="LogoFooterP">
+                        Equipos de fumigación a presión para el mercado de exportación.
+                    </p>
+                    <ul class="SocialFooterUl" aria-label="Redes sociales">
+                        <li class="SocialFooterLi">
+                            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="SocialFooterA" title="Visitar perfil de HIDROJET en LinkedIn">LinkedIn</a>
+                        </li>
+                        <li class="SocialFooterLi">
+                            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="SocialFooterA" title="Visitar perfil de HIDROJET en Instagram">Instagram</a>
+                        </li>
+                        <li class="SocialFooterLi">
+                            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="SocialFooterA" title="Visitar página de HIDROJET en Facebook">Facebook</a>
+                        </li>
+                    </ul>
                 </div>
-            </div>
 
-            <div class="FooterBottom">
-                <p class="FooterBottomP">© 2026 HIDROJET. Todos los derechos reservados.</p>
+                <!-- Columna 2: Navegación secundaria -->
+                <nav class="FooterNav" aria-label="Navegación en pie de página">
+                    <h3 class="FooterNavH4">Navegación</h3>
+                    <ul class="FooterNavUl">
+                        <li class="FooterNavLi"><a href="productos.html" class="FooterNavA" title="Ir a la página de Productos">Productos</a></li>
+                        <li class="FooterNavLi"><a href="soporte.html" class="FooterNavA" title="Ir a la página de Soporte técnico">Soporte técnico</a></li>
+                        <li class="FooterNavLi"><a href="nosotros.html" class="FooterNavA" title="Ir a la página de Quiénes somos">Quiénes somos</a></li>
+                        <li class="FooterNavLi"><a href="contacto.html" class="FooterNavA" title="Ir a la página de Contacto">Contáctenos</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Columna 3: Datos de contacto -->
+                <div class="FooterContact">
+                    <h3 class="FooterContactH4">Datos de contacto</h3>
+                    <address class="FooterContactAddress">
+                        <p class="FooterContactP">
+                            Carrera 38 No. 69D - 111<br>
+                            Barranquilla, Colombia
+                        </p>
+                        <p class="FooterContactP">
+                            <a href="mailto:hidrojet@gmail.com" class="FooterContactA" title="Enviar correo electrónico a HIDROJET">hidrojet@gmail.com</a>
+                        </p>
+                        <p class="FooterContactP">
+                            <a href="tel:+573004830794" class="FooterContactA" title="Llamar por teléfono a HIDROJET">+57 300 483 0794</a>
+                        </p>
+                        <p class="FooterContactP">
+                            <a href="https://wa.me/573004830794" target="_blank" rel="noopener noreferrer" class="FooterContactA" title="Escribir a HIDROJET por WhatsApp">WhatsApp: +57 300 483 0794</a>
+                        </p>
+                    </address>
+                </div>
+
+                <!-- Columna 4: Catálogo PDF -->
+                <div class="FooterCatalogDiv">
+                    <h3 class="FooterCatalogH4">Catálogo de exportación</h3>
+                    <p class="FooterCatalogP">
+                        Toda la gama en un solo documento de consulta.
+                    </p>
+                    <a href="./assets/catalogo_hidrojet.pdf" download class="FooterCatalogA" title="Descargar el catálogo completo de exportación en PDF">
+                        <span class="FooterCatalogSpan">Descargar catálogo &darr;</span>
+                    </a>
+                </div>
+
             </div>
+        </div>
+
+        <div class="FooterBottom">
+            <p class="FooterBottomP">© 2026 HIDROJET. Todos los derechos reservados.</p>
+        </div>
     </footer>
 </body>
 </html>

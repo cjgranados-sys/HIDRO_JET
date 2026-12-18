@@ -4,187 +4,239 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Productos | Catálogo de Fumigadoras HIDROJET</title>
-    <link rel="stylesheet" href="./css/index.css">
-    <script src="js/index.js" defer></script>
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Meta tags SEO y redes sociales (Open Graph + Twitter Card) -->
     <meta name="description" content="Catálogo HIDROJET: Bombas fumigadoras manuales y eléctricas de 1L a 12L y red de distribuidores autorizados en Colombia.">
     <link rel="icon" type="image/webp" href="./assets/hidrojet_logo.webp">
     <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tu-usuario.github.io/hidrojet/productos.html">
     <meta property="og:title" content="Productos | Catálogo de Fumigadoras HIDROJET">
     <meta property="og:description" content="Conoce los 8 equipos de fumigación a presión HIDROJET y nuestra red de distribuidores en Colombia.">
-    <meta property="og:image" content="./assets/fumigadora_12_litros.webp">
+    <meta property="og:image" content="https://tu-usuario.github.io/hidrojet/assets/fumigadora_12_litros.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://tu-usuario.github.io/hidrojet/productos.html">
+    <meta name="twitter:title" content="Productos | Catálogo de Fumigadoras HIDROJET">
+    <meta name="twitter:description" content="Conoce los 8 equipos de fumigación a presión HIDROJET y nuestra red de distribuidores en Colombia.">
+    <meta name="twitter:image" content="https://tu-usuario.github.io/hidrojet/assets/fumigadora_12_litros.webp">
+
+    <!-- Preconexión a Google Fonts (colocada ANTES de la carga de fuentes) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Fuentes externas optimizadas y hoja de estilos principal -->
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/index.css">
+
+    <!-- Script principal con defer -->
+    <script src="js/index.js" defer></script>
 </head>
 <body>
-    
-     <!-- HEADER -->
+
+    <!-- =================================================================
+         HEADER GLOBAL: Logotipo, botón móvil y menú de navegación
+         ================================================================= -->
     <header class="Header" id="Inicio">
-            <h1 class="HeaderH1">
-                <a href="index.html" class="HeaderA">
-                    <img src="./assets/hidrojet_logo.webp" alt="Hidrojet" class="HeaderImg">
-                </a>
-            </h1>
-        
-            <button type="button" class="HeaderBoton" aria-label="Abrir menú" aria-expanded="false"
-                aria-controls="MenuPrincipal">
-                <span class="HeaderBotonLinea HeaderBotonLineaArriba" aria-hidden="true"></span>
-                <span class="HeaderBotonLinea HeaderBotonLineaCentro" aria-hidden="true"></span>
-                <span class="HeaderBotonLinea HeaderBotonLineaAbajo" aria-hidden="true"></span>
-            </button>
-        
-            <nav class="Menu" id="MenuPrincipal" aria-label="Navegación principal">
-                <ul class="MenuUl">
-                    <li class="MenuLi"><a href="productos.html" class="MenuA">Productos</a></li>
-                    <li class="MenuLi"><a href="soporte.html" class="MenuA">Soporte Técnico</a></li>
-                    <li class="MenuLi"><a href="productos.html#distribuidores" class="MenuA">Distribuidores</a></li>
-                    <li class="MenuLi"><a href="nosotros.html" class="MenuA">Nosotros</a></li>
-                    <li class="MenuLi"><a href="contacto.html" class="MenuA">Contacto</a></li>
-                </ul>
-            </nav>
-        </header>
+        <h1 class="HeaderH1">
+            <a href="index.html" class="HeaderA" title="Volver al inicio de HIDROJET">
+                <img src="./assets/hidrojet_logo.webp" alt="HIDROJET - Fumigadoras a presión" class="HeaderImg" decoding="async">
+            </a>
+        </h1>
+
+        <button type="button" class="HeaderBoton" aria-label="Abrir menú" aria-expanded="false"
+            aria-controls="MenuPrincipal" title="Abrir o cerrar el menú de navegación">
+            <span class="HeaderBotonLinea HeaderBotonLineaArriba" aria-hidden="true"></span>
+            <span class="HeaderBotonLinea HeaderBotonLineaCentro" aria-hidden="true"></span>
+            <span class="HeaderBotonLinea HeaderBotonLineaAbajo" aria-hidden="true"></span>
+        </button>
+
+        <nav class="Menu" id="MenuPrincipal" aria-label="Navegación principal">
+            <ul class="MenuUl">
+                <li class="MenuLi"><a href="productos.html" class="MenuA" title="Explorar catálogo de productos HIDROJET">Productos</a></li>
+                <li class="MenuLi"><a href="soporte.html" class="MenuA" title="Consultar manuales y soporte técnico">Soporte Técnico</a></li>
+                <li class="MenuLi"><a href="productos.html#distribuidores" class="MenuA" title="Ver puntos de venta y distribuidores autorizados">Distribuidores</a></li>
+                <li class="MenuLi"><a href="nosotros.html" class="MenuA" title="Conocer quiénes somos y nuestra historia">Nosotros</a></li>
+                <li class="MenuLi"><a href="contacto.html" class="MenuA" title="Ir al formulario de contacto y cotización">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
 
     <main>
-        <!-- PRODUCTOS-->
-        <section class="Productos">
+        <!-- =================================================================
+             SECCIÓN 1: CATÁLOGO DE PRODUCTOS (8 equipos manuales y eléctricos)
+             ================================================================= -->
+        <section class="Productos" aria-label="Catálogo de productos HIDROJET">
             <header class="ProductosArticle">
                 <h2 class="ProductosH2">Productos</h2>
                 <p class="ProductosP">Equipos de fumigación a presión · Catálogo de exportación</p>
             </header>
-        
+
             <div class="ProductosDiv">
+                <!-- Producto 1: Manual 2L -->
                 <article class="DivArticle">
-                    <a href="#" class="ProductosDivImgA">
-                        <img src="./assets/fumigadora_2_litros.webp" alt="Pulverizador manual Hidrojet Compact 2L"
-                            class="ProductosDivImg">
+                    <a href="contacto.html#FormularioContacto" class="ProductosDivImgA" title="Cotizar Hidrojet Manual 2L UM-M2">
+                        <picture>
+                            <source srcset="./assets/fumigadora_2_litros.webp" type="image/webp">
+                            <img src="./assets/fumigadora_2_litros.webp" alt="Pulverizador manual Hidrojet Compact 2L"
+                                class="ProductosDivImg" loading="lazy" decoding="async">
+                        </picture>
                     </a>
-        
+
                     <div class="ProductosDivInfo">
                         <h3 class="ProductosDivH3">Hidrojet Manual 2L UM-M2</h3>
                         <p class="ProductosDivP">
                             Pulverizador manual de presión previa para jardinería doméstica, viveros y desinfección ligera.
                         </p>
-                        <a href="#" class="ProductosDivBtn">Ver detalles</a>
+                        <a href="contacto.html#FormularioContacto" class="ProductosDivBtn" title="Solicitar cotización de Hidrojet Manual 2L UM-M2">Solicitar cotización</a>
                     </div>
                 </article>
-        
+
+                <!-- Producto 2: Manual 8L -->
                 <article class="DivArticle">
-                    <a href="#" class="ProductosDivImgA">
-                        <img src="./assets/fumigadora_8_litros.webp" alt="Fumigadora Manual Hidrojet 8L"
-                            class="ProductosDivImg">
+                    <a href="contacto.html#FormularioContacto" class="ProductosDivImgA" title="Cotizar Hidrojet Manual 8L UM-M8">
+                        <picture>
+                            <source srcset="./assets/fumigadora_8_litros.webp" type="image/webp">
+                            <img src="./assets/fumigadora_8_litros.webp" alt="Fumigadora Manual Hidrojet 8L"
+                                class="ProductosDivImg" loading="lazy" decoding="async">
+                        </picture>
                     </a>
-        
+
                     <div class="ProductosDivInfo">
                         <h3 class="ProductosDivH3">Hidrojet Manual 8L UM-M8</h3>
                         <p class="ProductosDivP">
                             Fumigadora de compresión lateral de 8 litros con correa acolchada para áreas verdes y sanidad
                             urbana.
                         </p>
-                        <a href="#" class="ProductosDivBtn">Ver detalles</a>
+                        <a href="contacto.html#FormularioContacto" class="ProductosDivBtn" title="Solicitar cotización de Hidrojet Manual 8L UM-M8">Solicitar cotización</a>
                     </div>
                 </article>
-        
+
+                <!-- Producto 3: Eléctrica 12L -->
                 <article class="DivArticle">
-                    <a href="#" class="ProductosDivImgA">
-                        <img src="./assets/fumigadora_12_litros.webp" alt="Bomba de espalda HIDROJET 12L Manual"
-                            class="ProductosDivImg">
+                    <a href="contacto.html#FormularioContacto" class="ProductosDivImgA" title="Cotizar Hidrojet Eléctrica 12L UE-P12">
+                        <picture>
+                            <source srcset="./assets/fumigadora_12_litros.webp" type="image/webp">
+                            <img src="./assets/fumigadora_12_litros.webp" alt="Bomba de espalda HIDROJET Eléctrica 12L UE-P12"
+                                class="ProductosDivImg" loading="lazy" decoding="async">
+                        </picture>
                     </a>
-        
+
                     <div class="ProductosDivInfo">
                         <h3 class="ProductosDivH3">Hidrojet Eléctrica 12L UE-P12</h3>
                         <p class="ProductosDivP">
                             Bomba de espalda eléctrica de 12 litros en polietileno con protección UV, palanca reversible y
                             repuestos estandarizados.
                         </p>
-                        <a href="#" class="ProductosDivBtn">Ver detalles</a>
+                        <a href="contacto.html#FormularioContacto" class="ProductosDivBtn" title="Solicitar cotización de Hidrojet Eléctrica 12L UE-P12">Solicitar cotización</a>
                     </div>
                 </article>
-        
+
+                <!-- Producto 4: Eléctrica 10L -->
                 <article class="DivArticle">
-                    <a href="#" class="ProductosDivImgA">
-                        <img src="./assets/fumigadora_10_litros.webp" alt="Fumigadora HIDROJET 10L Eléctrica"
-                            class="ProductosDivImg">
+                    <a href="contacto.html#FormularioContacto" class="ProductosDivImgA" title="Cotizar Hidrojet Eléctrica 10L UE-M10">
+                        <picture>
+                            <source srcset="./assets/fumigadora_10_litros.webp" type="image/webp">
+                            <img src="./assets/fumigadora_10_litros.webp" alt="Fumigadora HIDROJET 10L Eléctrica"
+                                class="ProductosDivImg" loading="lazy" decoding="async">
+                        </picture>
                     </a>
-        
+
                     <div class="ProductosDivInfo">
                         <h3 class="ProductosDivH3">Hidrojet Eléctrica 10L UE-M10</h3>
                         <p class="ProductosDivP">
                             Equipo eléctrico de gran capacidad con lanza telescópica de acero inoxidable, filtro antiobstrucción y
                             arnés lumbar reforzado.
                         </p>
-                        <a href="#" class="ProductosDivBtn">Ver detalles</a>
+                        <a href="contacto.html#FormularioContacto" class="ProductosDivBtn" title="Solicitar cotización de Hidrojet Eléctrica 10L UE-M10">Solicitar cotización</a>
                     </div>
                 </article>
-        
+
+                <!-- Producto 5: Eléctrica 5L -->
                 <article class="DivArticle">
-                    <a href="#" class="ProductosDivImgA">
-                        <img src="./assets/fumigadora_5_litros_m5.webp" alt="Fumigadora eléctrica HIDROJET Volt 5L Batería"
-                            class="ProductosDivImg" loading="lazy" decoding="async">
+                    <a href="contacto.html#FormularioContacto" class="ProductosDivImgA" title="Cotizar Hidrojet Eléctrica 5L UE-M5">
+                        <picture>
+                            <source srcset="./assets/fumigadora_5_litros_m5.webp" type="image/webp">
+                            <img src="./assets/fumigadora_5_litros_m5.webp" alt="Fumigadora eléctrica HIDROJET Volt 5L Batería"
+                                class="ProductosDivImg" loading="lazy" decoding="async">
+                        </picture>
                     </a>
-        
+
                     <div class="ProductosDivInfo">
                         <h3 class="ProductosDivH3">Hidrojet Eléctrica 5L UE-M5</h3>
                         <p class="ProductosDivP">
                             Fumigadora eléctrica de mochila con batería de litio recargable, operación silenciosa y caudal
                             regulable de presión constante.
                         </p>
-                        <a href="#" class="ProductosDivBtn">Ver detalles</a>
+                        <a href="contacto.html#FormularioContacto" class="ProductosDivBtn" title="Solicitar cotización de Hidrojet Eléctrica 5L UE-M5">Solicitar cotización</a>
                     </div>
                 </article>
-        
+
+                <!-- Producto 6: Manual 5L -->
                 <article class="DivArticle">
-                    <a href="#" class="ProductosDivImgA">
-                        <img src="./assets/fumigadora_5_litros.webp" alt="Fumigadora HIDROJET Manual 5L"
-                            class="ProductosDivImg" loading="lazy" decoding="async">
+                    <a href="contacto.html#FormularioContacto" class="ProductosDivImgA" title="Cotizar Hidrojet Manual 5L UM-M5">
+                        <picture>
+                            <source srcset="./assets/fumigadora_5_litros.webp" type="image/webp">
+                            <img src="./assets/fumigadora_5_litros.webp" alt="Fumigadora HIDROJET Manual 5L"
+                                class="ProductosDivImg" loading="lazy" decoding="async">
+                        </picture>
                     </a>
-        
+
                     <div class="ProductosDivInfo">
                         <h3 class="ProductosDivH3">Hidrojet Manual 5L UM-M5</h3>
                         <p class="ProductosDivP">
                             Solución que combina bombeo con respaldo manual inmediato para trabajo
                             continuo en zonas rurales.
                         </p>
-                        <a href="#" class="ProductosDivBtn">Ver detalles</a>
+                        <a href="contacto.html#FormularioContacto" class="ProductosDivBtn" title="Solicitar cotización de Hidrojet Manual 5L UM-M5">Solicitar cotización</a>
                     </div>
                 </article>
-        
+
+                <!-- Producto 7: Eléctrico 2L -->
                 <article class="DivArticle">
-                    <a href="#" class="ProductosDivImgA">
-                        <img src="./assets/fumigadora_2_litros_electrica.webp" alt="Atomizador HIDROJET Eléctrico 2L UE-M2"
-                            class="ProductosDivImg" loading="lazy" decoding="async">
+                    <a href="contacto.html#FormularioContacto" class="ProductosDivImgA" title="Cotizar Hidrojet Eléctrico 2L UE-M2">
+                        <picture>
+                            <source srcset="./assets/fumigadora_2_litros_electrica.webp" type="image/webp">
+                            <img src="./assets/fumigadora_2_litros_electrica.webp" alt="Atomizador HIDROJET Eléctrico 2L UE-M2"
+                                class="ProductosDivImg" loading="lazy" decoding="async">
+                        </picture>
                     </a>
-        
+
                     <div class="ProductosDivInfo">
                         <h3 class="ProductosDivH3">Hidrojet Eléctrico 2L UE-M2</h3>
                         <p class="ProductosDivP">
                             Pulverizador eléctrico de presión previa para jardinería doméstica, viveros y desinfección ligera.
                         </p>
-                        <a href="#" class="ProductosDivBtn">Ver detalles</a>
+                        <a href="contacto.html#FormularioContacto" class="ProductosDivBtn" title="Solicitar cotización de Hidrojet Eléctrico 2L UE-M2">Solicitar cotización</a>
                     </div>
                 </article>
-        
+
+                <!-- Producto 8: Eléctrico 1L -->
                 <article class="DivArticle">
-                    <a href="#" class="ProductosDivImgA">
-                        <img src="./assets/fumigadora_1-litro_electrica.webp" alt="Atomizador Hidrojet Eléctrico 1L UE-S1"
-                            class="ProductosDivImg" loading="lazy" decoding="async">
+                    <a href="contacto.html#FormularioContacto" class="ProductosDivImgA" title="Cotizar Hidrojet Eléctrico 1L UE-S1">
+                        <picture>
+                            <source srcset="./assets/fumigadora_1-litro_electrica.webp" type="image/webp">
+                            <img src="./assets/fumigadora_1-litro_electrica.webp" alt="Atomizador Hidrojet Eléctrico 1L UE-S1"
+                                class="ProductosDivImg" loading="lazy" decoding="async">
+                        </picture>
                     </a>
-        
+
                     <div class="ProductosDivInfo">
                         <h3 class="ProductosDivH3">Hidrojet Eléctrico 1L UE-S1</h3>
                         <p class="ProductosDivP">
-                           Atomizador eléctrico compacto de 1 litro para aplicación puntual con una sola mano en hogar, oficinas y viveros.
+                            Atomizador eléctrico compacto de 1 litro para aplicación puntual con una sola mano en hogar, oficinas y viveros.
                         </p>
-                        <a href="#" class="ProductosDivBtn">Ver detalles</a>
+                        <a href="contacto.html#FormularioContacto" class="ProductosDivBtn" title="Solicitar cotización de Hidrojet Eléctrico 1L UE-S1">Solicitar cotización</a>
                     </div>
                 </article>
             </div>
         </section>
 
-        <!-- DISTRIBUIDORES -->
-        <section class="DistribuidoresSection" id="distribuidores">
+        <!-- =================================================================
+             SECCIÓN 2: RED DE DISTRIBUIDORES AUTORIZADOS
+             ================================================================= -->
+        <section class="DistribuidoresSection" id="distribuidores" aria-label="Red de distribuidores autorizados">
             <div class="DistribuidoresContenedor">
-        
-                <!-- Cabecera distribuidores-->
+
+                <!-- Cabecera de distribuidores -->
                 <header class="DistribuidoresHeader">
                     <span class="DistribuidoresSpan">Red comercial / Distribuidores</span>
                     <h2 class="DistribuidoresH2">Puntos de venta y distribuidores autorizados</h2>
@@ -192,138 +244,138 @@
                         Trabajamos junto a ferreterías, agrotiendas y mayoristas especializados.
                     </p>
                 </header>
-        
-                <!--Sección distribuidores-->
+
+                <!-- Tarjetas de distribuidores con encabezado semántico h3 -->
                 <div class="DistribuidoresGrid">
                     <article class="DistribuidoresCard">
-                        <span class="DistribuidoresLogo">Logo distribuidor 01</span>
+                        <h3 class="DistribuidoresLogo">Logo distribuidor 01</h3>
                         <p class="DistribuidoresCiudad">Barranquilla</p>
                     </article>
-        
+
                     <article class="DistribuidoresCard">
-                        <span class="DistribuidoresLogo">Logo distribuidor 02</span>
+                        <h3 class="DistribuidoresLogo">Logo distribuidor 02</h3>
                         <p class="DistribuidoresCiudad">Medellín</p>
                     </article>
-        
+
                     <article class="DistribuidoresCard">
-                        <span class="DistribuidoresLogo">Logo distribuidor 03</span>
+                        <h3 class="DistribuidoresLogo">Logo distribuidor 03</h3>
                         <p class="DistribuidoresCiudad">Bogotá</p>
                     </article>
-        
+
                     <article class="DistribuidoresCard">
-                        <span class="DistribuidoresLogo">Logo distribuidor 04</span>
+                        <h3 class="DistribuidoresLogo">Logo distribuidor 04</h3>
                         <p class="DistribuidoresCiudad">Cali</p>
                     </article>
-        
+
                     <article class="DistribuidoresCard">
-                        <span class="DistribuidoresLogo">Logo distribuidor 05</span>
+                        <h3 class="DistribuidoresLogo">Logo distribuidor 05</h3>
                         <p class="DistribuidoresCiudad">Cartagena</p>
                     </article>
-        
+
                     <article class="DistribuidoresCard">
-                        <span class="DistribuidoresLogo">Logo distribuidor 06</span>
+                        <h3 class="DistribuidoresLogo">Logo distribuidor 06</h3>
                         <p class="DistribuidoresCiudad">Bucaramanga</p>
                     </article>
-        
+
                     <article class="DistribuidoresCard">
-                        <span class="DistribuidoresLogo">Logo distribuidor 07</span>
+                        <h3 class="DistribuidoresLogo">Logo distribuidor 07</h3>
                         <p class="DistribuidoresCiudad">Pereira</p>
                     </article>
-        
+
                     <article class="DistribuidoresCard">
-                        <span class="DistribuidoresLogo">Logo distribuidor 08</span>
+                        <h3 class="DistribuidoresLogo">Logo distribuidor 08</h3>
                         <p class="DistribuidoresCiudad">Santa Marta</p>
                     </article>
                 </div>
-        
+
+                <!-- Cierre para nuevos distribuidores -->
                 <div class="DistribuidoresCierre">
                     <p class="DistribuidoresCierreP">¿Te interesa distribuir equipos HIDROJET?</p>
-                    <a href="./contacto.html#FormularioContacto" class="DistribuidoresBoton">
+                    <a href="./contacto.html#FormularioContacto" class="DistribuidoresBoton" title="Solicitar información para ser distribuidor autorizado">
                         Solicitar información
                     </a>
                 </div>
-        
+
             </div>
         </section>
     </main>
 
-    <!-- FOOTER -->
+    <!-- =================================================================
+         FOOTER GLOBAL: Marca, navegación, contacto y descarga de catálogo
+         ================================================================= -->
     <footer class="Footer">
-            <div class="FooterContainer">
-                <div class="FooterGrid">
+        <div class="FooterContainer">
+            <div class="FooterGrid">
 
-                    <!-- Logo y redes footer -->
-                    <div class="LogoFooterDiv">
-                        <a href="index.html" class="LogoFooterA" aria-label="Volver al inicio de HIDROJET">
-                            <img src="./assets/hidrojet_logo.webp" alt="HIDROJET" class="LogoFooterDivImg" loading="lazy" decoding="async">
-                        </a>
-                        <p class="LogoFooterP">
-                            Equipos de fumigación a presión para el mercado de exportación.
-                        </p>
-                        <ul class="SocialFooterUl" aria-label="Redes sociales">
-                            <li class="SocialFooterLi">
-                                <a href="#" target="_blank" rel="noopener noreferrer" class="SocialFooterA">LinkedIn</a>
-                            </li>
-                            <li class="SocialFooterLi">
-                                <a href="#" target="_blank" rel="noopener noreferrer"
-                                    class="SocialFooterA">Instagram</a>
-                            </li>
-                            <li class="SocialFooterLi">
-                                <a href="#" target="_blank" rel="noopener noreferrer" class="SocialFooterA">Facebook</a>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <!-- Navegación footer -->
-                    <nav class="FooterNav" aria-label="Navegación en pie de página">
-                        <h3 class="FooterNavH4">Navegación</h3>
-                        <ul class="FooterNavUl">
-                            <li class="FooterNavLi"><a href="productos.html" class="FooterNavA">Productos</a></li>
-                            <li class="FooterNavLi"><a href="soporte.html" class="FooterNavA">Soporte técnico</a>
-                            </li>
-                            <li class="FooterNavLi"><a href="nosotros.html" class="FooterNavA">Quiénes somos</a></li>
-                            <li class="FooterNavLi"><a href="contacto.html" class="FooterNavA">Contáctenos</a></li>
-                        </ul>
-                    </nav>
-
-                    <!-- Contacto footer -->
-                    <div class="FooterContact">
-                        <h3 class="FooterContactH4">Datos de contacto</h3>
-                        <address class="FooterContactAddress">
-                            <p class="FooterContactP">
-                                Carrera 38 No. 69D - 111<br>
-                                Barranquilla, Colombia
-                            </p>
-                            <p class="FooterContactP">
-                                <a href="mailto:hidrojet@gmail.com" class="FooterContactA">hidrojet@gmail.com</a>
-                            </p>
-                            <p class="FooterContactP">
-                                <a href="tel:+573004830794" class="FooterContactA">+57 300 483 0794</a>
-                            </p>
-                            <p class="FooterContactP">
-                                <a href="https://wa.me/573004830794" target="_blank" rel="noopener noreferrer"
-                                    class="FooterContactA">WhatsApp: +57 300 483 0794</a>
-                            </p>
-                        </address>
-                    </div>
-
-                    <!-- Catálogo footer -->
-                    <div class="FooterCatalogDiv">
-                        <h3 class="FooterCatalogH4">Catálogo de exportación</h3>
-                        <p class="FooterCatalogP">
-                            Toda la gama en un solo documento de consulta.
-                        </p>
-                        <a href="./assets/catalogo_hidrojet.pdf" download class="FooterCatalogA">
-                            <span class="FooterCatalogSpan">Descargar catálogo &darr;</span>
-                        </a>
-                    </div>
-
+                <!-- Columna 1: Logo y redes sociales -->
+                <div class="LogoFooterDiv">
+                    <a href="index.html" class="LogoFooterA" aria-label="Volver al inicio de HIDROJET" title="Ir al inicio de HIDROJET">
+                        <img src="./assets/hidrojet_logo.webp" alt="HIDROJET" class="LogoFooterDivImg" loading="lazy" decoding="async">
+                    </a>
+                    <p class="LogoFooterP">
+                        Equipos de fumigación a presión para el mercado de exportación.
+                    </p>
+                    <ul class="SocialFooterUl" aria-label="Redes sociales">
+                        <li class="SocialFooterLi">
+                            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="SocialFooterA" title="Visitar perfil de HIDROJET en LinkedIn">LinkedIn</a>
+                        </li>
+                        <li class="SocialFooterLi">
+                            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="SocialFooterA" title="Visitar perfil de HIDROJET en Instagram">Instagram</a>
+                        </li>
+                        <li class="SocialFooterLi">
+                            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="SocialFooterA" title="Visitar página de HIDROJET en Facebook">Facebook</a>
+                        </li>
+                    </ul>
                 </div>
-            </div>
 
-            <div class="FooterBottom">
-                <p class="FooterBottomP">© 2026 HIDROJET. Todos los derechos reservados.</p>
+                <!-- Columna 2: Navegación secundaria -->
+                <nav class="FooterNav" aria-label="Navegación en pie de página">
+                    <h3 class="FooterNavH4">Navegación</h3>
+                    <ul class="FooterNavUl">
+                        <li class="FooterNavLi"><a href="productos.html" class="FooterNavA" title="Ir a la página de Productos">Productos</a></li>
+                        <li class="FooterNavLi"><a href="soporte.html" class="FooterNavA" title="Ir a la página de Soporte técnico">Soporte técnico</a></li>
+                        <li class="FooterNavLi"><a href="nosotros.html" class="FooterNavA" title="Ir a la página de Quiénes somos">Quiénes somos</a></li>
+                        <li class="FooterNavLi"><a href="contacto.html" class="FooterNavA" title="Ir a la página de Contacto">Contáctenos</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Columna 3: Datos de contacto -->
+                <div class="FooterContact">
+                    <h3 class="FooterContactH4">Datos de contacto</h3>
+                    <address class="FooterContactAddress">
+                        <p class="FooterContactP">
+                            Carrera 38 No. 69D - 111<br>
+                            Barranquilla, Colombia
+                        </p>
+                        <p class="FooterContactP">
+                            <a href="mailto:hidrojet@gmail.com" class="FooterContactA" title="Enviar correo electrónico a HIDROJET">hidrojet@gmail.com</a>
+                        </p>
+                        <p class="FooterContactP">
+                            <a href="tel:+573004830794" class="FooterContactA" title="Llamar por teléfono a HIDROJET">+57 300 483 0794</a>
+                        </p>
+                        <p class="FooterContactP">
+                            <a href="https://wa.me/573004830794" target="_blank" rel="noopener noreferrer" class="FooterContactA" title="Escribir a HIDROJET por WhatsApp">WhatsApp: +57 300 483 0794</a>
+                        </p>
+                    </address>
+                </div>
+
+                <!-- Columna 4: Catálogo PDF -->
+                <div class="FooterCatalogDiv">
+                    <h3 class="FooterCatalogH4">Catálogo de exportación</h3>
+                    <p class="FooterCatalogP">
+                        Toda la gama en un solo documento de consulta.
+                    </p>
+                    <a href="./assets/catalogo_hidrojet.pdf" download class="FooterCatalogA" title="Descargar el catálogo completo de exportación en PDF">
+                        <span class="FooterCatalogSpan">Descargar catálogo &darr;</span>
+                    </a>
+                </div>
+
             </div>
+        </div>
+
+        <div class="FooterBottom">
+            <p class="FooterBottomP">© 2026 HIDROJET. Todos los derechos reservados.</p>
+        </div>
     </footer>
 </body>
 </html>

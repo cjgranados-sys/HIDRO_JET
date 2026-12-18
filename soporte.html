@@ -4,49 +4,67 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Soporte Técnico y Repuestos | HIDROJET</title>
-    <link rel="stylesheet" href="./css/index.css">
-    <script src="js/index.js" defer></script>
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Meta tags SEO y redes sociales (Open Graph + Twitter Card) -->
     <meta name="description" content="Soporte técnico HIDROJET: manuales PDF, planos de despiece, repuestos estandarizados, diagnóstico rápido y garantía directa en Colombia.">
     <link rel="icon" type="image/webp" href="./assets/hidrojet_logo.webp">
     <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tu-usuario.github.io/hidrojet/soporte.html">
     <meta property="og:title" content="Soporte Técnico y Repuestos | HIDROJET">
     <meta property="og:description" content="Manuales PDF, diagnóstico rápido, garantía directa y asesoría técnica para equipos HIDROJET.">
-    <meta property="og:image" content="./assets/home_video_hidrojet_poster.webp">
+    <meta property="og:image" content="https://tu-usuario.github.io/hidrojet/assets/home_video_hidrojet_poster.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://tu-usuario.github.io/hidrojet/soporte.html">
+    <meta name="twitter:title" content="Soporte Técnico y Repuestos | HIDROJET">
+    <meta name="twitter:description" content="Manuales PDF, diagnóstico rápido, garantía directa y asesoría técnica para equipos HIDROJET.">
+    <meta name="twitter:image" content="https://tu-usuario.github.io/hidrojet/assets/home_video_hidrojet_poster.webp">
+
+    <!-- Preconexión a Google Fonts (colocada ANTES de la carga de fuentes) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Fuentes externas optimizadas y hoja de estilos principal -->
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/index.css">
+
+    <!-- Script principal con defer -->
+    <script src="js/index.js" defer></script>
 </head>
 <body>
-    
-    <!-- HEADER -->
+
+    <!-- =================================================================
+         HEADER GLOBAL: Logotipo, botón móvil y menú de navegación
+         ================================================================= -->
     <header class="Header" id="Inicio">
-            <h1 class="HeaderH1">
-                <a href="index.html" class="HeaderA">
-                    <img src="./assets/hidrojet_logo.webp" alt="Hidrojet" class="HeaderImg">
-                </a>
-            </h1>
-        
-            <button type="button" class="HeaderBoton" aria-label="Abrir menú" aria-expanded="false"
-                aria-controls="MenuPrincipal">
-                <span class="HeaderBotonLinea HeaderBotonLineaArriba" aria-hidden="true"></span>
-                <span class="HeaderBotonLinea HeaderBotonLineaCentro" aria-hidden="true"></span>
-                <span class="HeaderBotonLinea HeaderBotonLineaAbajo" aria-hidden="true"></span>
-            </button>
-        
-            <nav class="Menu" id="MenuPrincipal" aria-label="Navegación principal">
-                <ul class="MenuUl">
-                    <li class="MenuLi"><a href="productos.html" class="MenuA">Productos</a></li>
-                    <li class="MenuLi"><a href="soporte.html" class="MenuA">Soporte Técnico</a></li>
-                    <li class="MenuLi"><a href="productos.html#distribuidores" class="MenuA">Distribuidores</a></li>
-                    <li class="MenuLi"><a href="nosotros.html" class="MenuA">Nosotros</a></li>
-                    <li class="MenuLi"><a href="contacto.html" class="MenuA">Contacto</a></li>
-                </ul>
-            </nav>
-        </header>
+        <h1 class="HeaderH1">
+            <a href="index.html" class="HeaderA" title="Volver al inicio de HIDROJET">
+                <img src="./assets/hidrojet_logo.webp" alt="HIDROJET - Fumigadoras a presión" class="HeaderImg" decoding="async">
+            </a>
+        </h1>
+
+        <button type="button" class="HeaderBoton" aria-label="Abrir menú" aria-expanded="false"
+            aria-controls="MenuPrincipal" title="Abrir o cerrar el menú de navegación">
+            <span class="HeaderBotonLinea HeaderBotonLineaArriba" aria-hidden="true"></span>
+            <span class="HeaderBotonLinea HeaderBotonLineaCentro" aria-hidden="true"></span>
+            <span class="HeaderBotonLinea HeaderBotonLineaAbajo" aria-hidden="true"></span>
+        </button>
+
+        <nav class="Menu" id="MenuPrincipal" aria-label="Navegación principal">
+            <ul class="MenuUl">
+                <li class="MenuLi"><a href="productos.html" class="MenuA" title="Explorar catálogo de productos HIDROJET">Productos</a></li>
+                <li class="MenuLi"><a href="soporte.html" class="MenuA" title="Consultar manuales y soporte técnico">Soporte Técnico</a></li>
+                <li class="MenuLi"><a href="productos.html#distribuidores" class="MenuA" title="Ver puntos de venta y distribuidores autorizados">Distribuidores</a></li>
+                <li class="MenuLi"><a href="nosotros.html" class="MenuA" title="Conocer quiénes somos y nuestra historia">Nosotros</a></li>
+                <li class="MenuLi"><a href="contacto.html" class="MenuA" title="Ir al formulario de contacto y cotización">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
 
     <main>
-        <!-- SOPORTE  -->
-        <section class="SoporteSection">
+        <!-- =================================================================
+             SECCIÓN 1: PILARES DE SOPORTE Y SERVICIO TÉCNICO
+             ================================================================= -->
+        <section class="SoporteSection" aria-label="Soporte y servicio técnico">
             <div class="SoporteContenedor">
                 <header class="SoporteHeader">
                     <span class="SoporteSpan">Soporte y servicio Técnico</span>
@@ -56,22 +74,23 @@
                     <p class="SoporteP">Encuentra documentación, orientación y recursos para tu equipo.<br>Todo lo necesario
                         para acompañar su uso y mantenimiento.</p>
                 </header>
-        
+
+                <!-- Tarjetas de servicios de respaldo técnico -->
                 <div class="SoporteDiv">
                     <article class="SoporteDivArticle">
-                        <img src="./assets/widgets_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" class="SoporteDivImg">
+                        <img src="./assets/widgets_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" class="SoporteDivImg" loading="lazy" decoding="async">
                         <h3 class="SoporteDivH3">Repuestos estandarizados</h3>
                         <p class="SoporteDivP">Identifica la pieza compatible con la familia de tu equipo.</p>
                     </article>
 
-                     <article class="SoporteDivArticle">
-                        <img src="./assets/verified_user_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" class="SoporteDivImg">
+                    <article class="SoporteDivArticle">
+                        <img src="./assets/verified_user_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" class="SoporteDivImg" loading="lazy" decoding="async">
                         <h3 class="SoporteDivH3">Garantía directa</h3>
                         <p class="SoporteDivP">Consulta las condiciones y los pasos para gestionar tu garantía.</p>
                     </article>
-                
+
                     <article class="SoporteDivArticle">
-                        <img src="./assets/support_agent_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" class="SoporteDivImg">
+                        <img src="./assets/support_agent_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" class="SoporteDivImg" loading="lazy" decoding="async">
                         <h3 class="SoporteDivH3">Asesoría técnica remota</h3>
                         <p class="SoporteDivP">Prepara los datos de tu equipo y recibe orientación técnica.</p>
                     </article>
@@ -79,55 +98,62 @@
             </div>
         </section>
 
-        <!-- MANUALES -->
-        <section class="ManualesSection">
+        <!-- =================================================================
+             SECCIÓN 2: MANUALES Y PLANOS DE DESPIECE (PDF)
+             ================================================================= -->
+        <section class="ManualesSection" aria-label="Manuales y planos de despiece">
             <div class="ContenedorManualesDiv">
-                <article class="ManualesArticle">
+                <div class="ManualesArticle">
                     <h2 class="ManualesJH2">Manuales y planos de despiece</h2>
                     <p class="ManualesP">Identifica la familia de tu equipo y consulta su documentación técnica.</p>
-                </article>
+                </div>
 
+                <!-- Grid de documentación por familia de producto -->
                 <div class="ManualesDiv">
                     <article class="ManualesDivArticle">
-                        <img src="./assets/picture_as_pdf_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" class="ManualesImg">
-                        <h3 class="ManualesDivH3">Familia de equipo 01</h3>
-                        <p class="ManualesDivP">Modelos incluidos: [Modelos por completar]</p>
-                        <a href="#" class="ManualesDivA">Descargar manual PDF</a>
+                        <img src="./assets/picture_as_pdf_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" class="ManualesImg" loading="lazy" decoding="async">
+                        <h3 class="ManualesDivH3">Pulverizadores Manuales</h3>
+                        <p class="ManualesDivP">Modelos incluidos: UM-M2 (2L), UM-M5 (5L) y UM-M8 (8L).</p>
+                        <a href="./assets/catalogo_hidrojet.pdf" download class="ManualesDivA" title="Descargar documentación técnica en PDF de Pulverizadores Manuales">Descargar manual PDF</a>
                     </article>
 
                     <article class="ManualesDivArticle">
-                        <img src="./assets/picture_as_pdf_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" class="ManualesImg">
-                        <h3 class="ManualesDivH3">Familia de equipo 02</h3>
-                        <p class="ManualesDivP">Modelos incluidos: [Modelos por completar]</p>
-                        <a href="#" class="ManualesDivA">Descargar manual PDF</a>
+                        <img src="./assets/picture_as_pdf_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" class="ManualesImg" loading="lazy" decoding="async">
+                        <h3 class="ManualesDivH3">Eléctricos Compactos</h3>
+                        <p class="ManualesDivP">Modelos incluidos: UE-S1 (1L) y UE-M2 (2L).</p>
+                        <a href="./assets/catalogo_hidrojet.pdf" download class="ManualesDivA" title="Descargar documentación técnica en PDF de Eléctricos Compactos">Descargar manual PDF</a>
                     </article>
 
                     <article class="ManualesDivArticle">
-                        <img src="./assets/picture_as_pdf_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" class="ManualesImg">
-                        <h3 class="ManualesDivH3">Familia de equipo 03</h3>
-                        <p class="ManualesDivP">Modelos incluidos: [Modelos por completar]</p>
-                        <a href="#" class="ManualesDivA">Descargar manual PDF</a>
+                        <img src="./assets/picture_as_pdf_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" class="ManualesImg" loading="lazy" decoding="async">
+                        <h3 class="ManualesDivH3">Eléctricas de Mochila</h3>
+                        <p class="ManualesDivP">Modelos incluidos: UE-M5 (5L) y UE-M10 (10L).</p>
+                        <a href="./assets/catalogo_hidrojet.pdf" download class="ManualesDivA" title="Descargar documentación técnica en PDF de Eléctricas de Mochila">Descargar manual PDF</a>
                     </article>
 
                     <article class="ManualesDivArticle">
-                        <img src="./assets/picture_as_pdf_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" class="ManualesImg">
-                        <h3 class="ManualesDivH3">Familia de equipo 04</h3>
-                        <p class="ManualesDivP">Modelos incluidos: [Modelos por completar]</p>
-                        <a href="#" class="ManualesDivA">Descargar manual PDF</a>
+                        <img src="./assets/picture_as_pdf_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" class="ManualesImg" loading="lazy" decoding="async">
+                        <h3 class="ManualesDivH3">Gran Capacidad 12L</h3>
+                        <p class="ManualesDivP">Modelos incluidos: UE-P12 (12L) y accesorios estandarizados.</p>
+                        <a href="./assets/catalogo_hidrojet.pdf" download class="ManualesDivA" title="Descargar documentación técnica en PDF de Gran Capacidad 12L">Descargar manual PDF</a>
                     </article>
                 </div>
             </div>
         </section>
-    
-     <!-- DIAGNOSTICO Y MANTENIMIENTO-->
-        <section class="Diagnostico">
+
+        <!-- =================================================================
+             SECCIÓN 3: DIAGNÓSTICO RÁPIDO (ACORDEÓN JS) Y ASISTENCIA DIRECTA
+             ================================================================= -->
+        <section class="Diagnostico" aria-label="Diagnóstico rápido y mantenimiento">
             <div class="DiagnosticoContenedor">
                 <div class="DiagnosticoColIzq">
                     <h2 class="DiagnosticoH2">Diagnóstico rápido y mantenimiento</h2>
-        
+
+                    <!-- Acordeón interactivo gestionado en js/index.js -->
                     <div class="Acordeon">
                         <div class="AcordeonItem">
-                            <button type="button" class="AcordeonBtn" aria-expanded="false">
+                            <button type="button" class="AcordeonBtn" aria-expanded="false"
+                                title="Mostrar u ocultar respuesta sobre pérdida de presión">
                                 <span>¿Qué hago si el equipo pierde presión?</span>
                                 <span class="AcordeonIcono" aria-hidden="true">▾</span>
                             </button>
@@ -138,9 +164,10 @@
                                 </p>
                             </div>
                         </div>
-        
+
                         <div class="AcordeonItem">
-                            <button type="button" class="AcordeonBtn" aria-expanded="false">
+                            <button type="button" class="AcordeonBtn" aria-expanded="false"
+                                title="Mostrar u ocultar respuesta sobre repuestos compatibles">
                                 <span>¿Cómo identifico el repuesto compatible?</span>
                                 <span class="AcordeonIcono" aria-hidden="true">▾</span>
                             </button>
@@ -151,9 +178,10 @@
                                 </p>
                             </div>
                         </div>
-        
+
                         <div class="AcordeonItem">
-                            <button type="button" class="AcordeonBtn" aria-expanded="false">
+                            <button type="button" class="AcordeonBtn" aria-expanded="false"
+                                title="Mostrar u ocultar respuesta sobre mantenimiento del equipo">
                                 <span>¿Qué mantenimiento requiere mi equipo?</span>
                                 <span class="AcordeonIcono" aria-hidden="true">▾</span>
                             </button>
@@ -164,9 +192,10 @@
                                 </p>
                             </div>
                         </div>
-        
+
                         <div class="AcordeonItem">
-                            <button type="button" class="AcordeonBtn" aria-expanded="false">
+                            <button type="button" class="AcordeonBtn" aria-expanded="false"
+                                title="Mostrar u ocultar respuesta sobre revisión de garantía">
                                 <span>¿Cómo solicito una revisión de garantía?</span>
                                 <span class="AcordeonIcono" aria-hidden="true">▾</span>
                             </button>
@@ -179,12 +208,12 @@
                         </div>
                     </div>
                 </div>
-        
-                <!-- ASISTENCIA DIRECTA -->
-                <aside class="Asistencia">
+
+                <!-- Tarjeta lateral de asistencia directa -->
+                <aside class="Asistencia" aria-label="Asistencia técnica directa">
                     <h3 class="AsistenciaH3">¿Necesitas asistencia directa?</h3>
                     <p class="AsistenciaP">Ten estos datos a mano para orientar tu consulta técnica.</p>
-        
+
                     <ol class="AsistenciaOl">
                         <li class="AsistenciaLi">
                             <span class="AsistenciaNum" aria-hidden="true">01</span>
@@ -199,13 +228,15 @@
                             <span>Número de lote o serie</span>
                         </li>
                     </ol>
-        
+
                     <div class="AsistenciaAcciones">
                         <a href="https://wa.me/573004830794?text=Hola%2C%20necesito%20soporte%20t%C3%A9cnico%20para%20mi%20equipo%20HIDROJET."
-                            target="_blank" rel="noopener noreferrer" class="AsistenciaA AsistenciaAPrimario">
+                            target="_blank" rel="noopener noreferrer" class="AsistenciaA AsistenciaAPrimario"
+                            title="Abrir conversación de soporte técnico por WhatsApp">
                             WhatsApp Técnico
                         </a>
-                        <a href="mailto:hidrojet@gmail.com" class="AsistenciaA AsistenciaASecundario">
+                        <a href="mailto:hidrojet@gmail.com" class="AsistenciaA AsistenciaASecundario"
+                            title="Enviar un correo electrónico al área de soporte técnico">
                             Correo de soporte
                         </a>
                     </div>
@@ -214,83 +245,85 @@
         </section>
     </main>
 
-    <!-- FOOTER -->
+    <!-- =================================================================
+         FOOTER GLOBAL: Marca, navegación, contacto y descarga de catálogo
+         ================================================================= -->
     <footer class="Footer">
-            <div class="FooterContainer">
-                <div class="FooterGrid">
+        <div class="FooterContainer">
+            <div class="FooterGrid">
 
-                    <!-- Logo y redes footer -->
-                    <div class="LogoFooterDiv">
-                        <a href="index.html" class="LogoFooterA" aria-label="Volver al inicio de HIDROJET">
+                <!-- Columna 1: Logo y redes sociales -->
+                <div class="LogoFooterDiv">
+                    <a href="index.html" class="LogoFooterA" aria-label="Volver al inicio de HIDROJET" title="Ir al inicio de HIDROJET">
+                        <picture>
+                            <source srcset="./assets/hidrojet_logo.webp" type="image/webp">
                             <img src="./assets/hidrojet_logo.webp" alt="HIDROJET" class="LogoFooterDivImg" loading="lazy" decoding="async">
-                        </a>
-                        <p class="LogoFooterP">
-                            Equipos de fumigación a presión para el mercado de exportación.
-                        </p>
-                        <ul class="SocialFooterUl" aria-label="Redes sociales">
-                            <li class="SocialFooterLi">
-                                <a href="#" target="_blank" rel="noopener noreferrer" class="SocialFooterA">LinkedIn</a>
-                            </li>
-                            <li class="SocialFooterLi">
-                                <a href="#" target="_blank" rel="noopener noreferrer"
-                                    class="SocialFooterA">Instagram</a>
-                            </li>
-                            <li class="SocialFooterLi">
-                                <a href="#" target="_blank" rel="noopener noreferrer" class="SocialFooterA">Facebook</a>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <!-- Navegación footer -->
-                    <nav class="FooterNav" aria-label="Navegación en pie de página">
-                        <h3 class="FooterNavH4">Navegación</h3>
-                        <ul class="FooterNavUl">
-                            <li class="FooterNavLi"><a href="productos.html" class="FooterNavA">Productos</a></li>
-                            <li class="FooterNavLi"><a href="soporte.html" class="FooterNavA">Soporte técnico</a>
-                            </li>
-                            <li class="FooterNavLi"><a href="nosotros.html" class="FooterNavA">Quiénes somos</a></li>
-                            <li class="FooterNavLi"><a href="contacto.html" class="FooterNavA">Contáctenos</a></li>
-                        </ul>
-                    </nav>
-
-                    <!-- Contacto footer -->
-                    <div class="FooterContact">
-                        <h3 class="FooterContactH4">Datos de contacto</h3>
-                        <address class="FooterContactAddress">
-                            <p class="FooterContactP">
-                                Carrera 38 No. 69D - 111<br>
-                                Barranquilla, Colombia
-                            </p>
-                            <p class="FooterContactP">
-                                <a href="mailto:hidrojet@gmail.com" class="FooterContactA">hidrojet@gmail.com</a>
-                            </p>
-                            <p class="FooterContactP">
-                                <a href="tel:+573004830794" class="FooterContactA">+57 300 483 0794</a>
-                            </p>
-                            <p class="FooterContactP">
-                                <a href="https://wa.me/573004830794" target="_blank" rel="noopener noreferrer"
-                                    class="FooterContactA">WhatsApp: +57 300 483 0794</a>
-                            </p>
-                        </address>
-                    </div>
-
-                    <!-- Catálogo footer -->
-                    <div class="FooterCatalogDiv">
-                        <h3 class="FooterCatalogH4">Catálogo de exportación</h3>
-                        <p class="FooterCatalogP">
-                            Toda la gama en un solo documento de consulta.
-                        </p>
-                        <a href="./assets/catalogo_hidrojet.pdf" download class="FooterCatalogA">
-                            <span class="FooterCatalogSpan">Descargar catálogo &darr;</span>
-                        </a>
-                    </div>
-
+                        </picture>
+                    </a>
+                    <p class="LogoFooterP">
+                        Equipos de fumigación a presión para el mercado de exportación.
+                    </p>
+                    <ul class="SocialFooterUl" aria-label="Redes sociales">
+                        <li class="SocialFooterLi">
+                            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="SocialFooterA" title="Visitar perfil de HIDROJET en LinkedIn">LinkedIn</a>
+                        </li>
+                        <li class="SocialFooterLi">
+                            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="SocialFooterA" title="Visitar perfil de HIDROJET en Instagram">Instagram</a>
+                        </li>
+                        <li class="SocialFooterLi">
+                            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="SocialFooterA" title="Visitar página de HIDROJET en Facebook">Facebook</a>
+                        </li>
+                    </ul>
                 </div>
-            </div>
 
-            <div class="FooterBottom">
-                <p class="FooterBottomP">© 2026 HIDROJET. Todos los derechos reservados.</p>
+                <!-- Columna 2: Navegación secundaria -->
+                <nav class="FooterNav" aria-label="Navegación en pie de página">
+                    <h3 class="FooterNavH4">Navegación</h3>
+                    <ul class="FooterNavUl">
+                        <li class="FooterNavLi"><a href="productos.html" class="FooterNavA" title="Ir a la página de Productos">Productos</a></li>
+                        <li class="FooterNavLi"><a href="soporte.html" class="FooterNavA" title="Ir a la página de Soporte técnico">Soporte técnico</a></li>
+                        <li class="FooterNavLi"><a href="nosotros.html" class="FooterNavA" title="Ir a la página de Quiénes somos">Quiénes somos</a></li>
+                        <li class="FooterNavLi"><a href="contacto.html" class="FooterNavA" title="Ir a la página de Contacto">Contáctenos</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Columna 3: Datos de contacto -->
+                <div class="FooterContact">
+                    <h3 class="FooterContactH4">Datos de contacto</h3>
+                    <address class="FooterContactAddress">
+                        <p class="FooterContactP">
+                            Carrera 38 No. 69D - 111<br>
+                            Barranquilla, Colombia
+                        </p>
+                        <p class="FooterContactP">
+                            <a href="mailto:hidrojet@gmail.com" class="FooterContactA" title="Enviar correo electrónico a HIDROJET">hidrojet@gmail.com</a>
+                        </p>
+                        <p class="FooterContactP">
+                            <a href="tel:+573004830794" class="FooterContactA" title="Llamar por teléfono a HIDROJET">+57 300 483 0794</a>
+                        </p>
+                        <p class="FooterContactP">
+                            <a href="https://wa.me/573004830794" target="_blank" rel="noopener noreferrer" class="FooterContactA" title="Escribir a HIDROJET por WhatsApp">WhatsApp: +57 300 483 0794</a>
+                        </p>
+                    </address>
+                </div>
+
+                <!-- Columna 4: Catálogo PDF -->
+                <div class="FooterCatalogDiv">
+                    <h3 class="FooterCatalogH4">Catálogo de exportación</h3>
+                    <p class="FooterCatalogP">
+                        Toda la gama en un solo documento de consulta.
+                    </p>
+                    <a href="./assets/catalogo_hidrojet.pdf" download class="FooterCatalogA" title="Descargar el catálogo completo de exportación en PDF">
+                        <span class="FooterCatalogSpan">Descargar catálogo &darr;</span>
+                    </a>
+                </div>
+
             </div>
+        </div>
+
+        <div class="FooterBottom">
+            <p class="FooterBottomP">© 2026 HIDROJET. Todos los derechos reservados.</p>
+        </div>
     </footer>
 </body>
 </html>

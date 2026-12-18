@@ -4,74 +4,110 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HIDROJET | Fumigadoras a Presión para Exportación</title>
-    <script src="js/index.js" defer></script>
+
+    <!-- Meta tags SEO y redes sociales (Open Graph + Twitter Card) -->
+    <meta name="description" content="Equipos de fumigación a presión HIDROJET diseñados para exportación, agricultura, jardinería y operaciones profesionales con respaldo técnico real.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tu-usuario.github.io/hidrojet/index.html">
+    <meta property="og:title" content="HIDROJET | Fumigadoras a Presión para Exportación">
+    <meta property="og:description" content="Equipos de fumigación a presión para operaciones que miran más lejos. Catálogo mayorista y soporte técnico directo.">
+    <meta property="og:image" content="https://tu-usuario.github.io/hidrojet/assets/home_video_hidrojet_poster.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://tu-usuario.github.io/hidrojet/index.html">
+    <meta name="twitter:title" content="HIDROJET | Fumigadoras a Presión para Exportación">
+    <meta name="twitter:description" content="Equipos de fumigación a presión para operaciones que miran más lejos. Catálogo mayorista y soporte técnico directo.">
+    <meta name="twitter:image" content="https://tu-usuario.github.io/hidrojet/assets/home_video_hidrojet_poster.webp">
+
+    <!-- Preconexión a Google Fonts (debe ir ANTES de cargar las fuentes) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Hojas de estilo y fuentes externas optimizadas solo con los pesos usados -->
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Script principal cargado con defer para no bloquear el renderizado -->
+    <script src="js/index.js" defer></script>
 </head>
-    <body>
-        <!-- HEADER -->
-        <header class="Header" id="Inicio">
-            <h1 class="HeaderH1">
-                <a href="index.html" class="HeaderA">
-                    <img src="./assets/hidrojet_logo.webp" alt="Hidrojet" class="HeaderImg">
-                </a>
-            </h1>
-        
-            <button type="button" class="HeaderBoton" aria-label="Abrir menú" aria-expanded="false"
-                aria-controls="MenuPrincipal">
-                <span class="HeaderBotonLinea HeaderBotonLineaArriba" aria-hidden="true"></span>
-                <span class="HeaderBotonLinea HeaderBotonLineaCentro" aria-hidden="true"></span>
-                <span class="HeaderBotonLinea HeaderBotonLineaAbajo" aria-hidden="true"></span>
-            </button>
-        
-            <nav class="Menu" id="MenuPrincipal" aria-label="Navegación principal">
-                <ul class="MenuUl">
-                    <li class="MenuLi"><a href="productos.html" class="MenuA">Productos</a></li>
-                    <li class="MenuLi"><a href="soporte.html" class="MenuA">Soporte Técnico</a></li>
-                    <li class="MenuLi"><a href="productos.html#distribuidores" class="MenuA">Distribuidores</a></li>
-                    <li class="MenuLi"><a href="nosotros.html" class="MenuA">Nosotros</a></li>
-                    <li class="MenuLi"><a href="contacto.html" class="MenuA">Contacto</a></li>
-                </ul>
-            </nav>
-        </header>
+<body>
+    <!-- =================================================================
+         HEADER GLOBAL: Logotipo, botón hamburguesa móvil y navegación
+         ================================================================= -->
+    <header class="Header" id="Inicio">
+        <h1 class="HeaderH1">
+            <a href="index.html" class="HeaderA" title="Volver a la página principal de HIDROJET">
+                <img src="./assets/hidrojet_logo.webp" alt="HIDROJET - Fumigadoras a presión" class="HeaderImg" decoding="async">
+            </a>
+        </h1>
 
-        <main>
-            <!-- HERO -->
-            <div class="HeroPista">
-                <section class="Hero" aria-label="Portada Familia Hidrojet">
-            
-                    <video src="./assets/home_video_hidrojet_scroll.mp4" poster="./assets/home_video_hidrojet_poster.webp"
-                        class="HeroVideo Desktop" muted playsinline preload="none">
-                        Tu navegador no soporta la reproducción de video.
-                    </video>
-            
-                    <video src="./assets/home_video_hidrojet_scroll_390px.mp4" poster="./assets/home_video_hidrojet_390px_poster.webp"
-                        class="HeroVideo Mobile" muted playsinline preload="none">
-                        Tu navegador no soporta la reproducción de video.
-                    </video>
-            
-                    <div class="HeroContenedor">
-                        <div class="HeroTexto">
-                            <span class="HeroEtiqueta">Familia Hidrojet</span>
-                            <h2 class="HeroH2">
-                                Una nueva era en fumigación a presión comienza aquí.
-                            </h2>
-                            <p class="HeroP">Equipos de fumigación a presión para operaciones que miran más lejos.</p>
-            
-                            <ul class="HeroUl">
-                                <li class="HeroLi">
-                                    <a href="productos.html" class="HeroA HeroAPrimario">Explorar equipos</a>
-                                </li>
-                                <li class="HeroLi">
-                                    <a href="contacto.html" class="HeroA HeroASecundario">Cotizar exportación</a>
-                                </li>
-                            </ul>
-                        </div>
+        <button type="button" class="HeaderBoton" aria-label="Abrir menú" aria-expanded="false"
+            aria-controls="MenuPrincipal" title="Abrir o cerrar el menú de navegación">
+            <span class="HeaderBotonLinea HeaderBotonLineaArriba" aria-hidden="true"></span>
+            <span class="HeaderBotonLinea HeaderBotonLineaCentro" aria-hidden="true"></span>
+            <span class="HeaderBotonLinea HeaderBotonLineaAbajo" aria-hidden="true"></span>
+        </button>
+
+        <nav class="Menu" id="MenuPrincipal" aria-label="Navegación principal">
+            <ul class="MenuUl">
+                <li class="MenuLi"><a href="productos.html" class="MenuA" title="Explorar catálogo de productos HIDROJET">Productos</a></li>
+                <li class="MenuLi"><a href="soporte.html" class="MenuA" title="Consultar manuales y soporte técnico">Soporte Técnico</a></li>
+                <li class="MenuLi"><a href="productos.html#distribuidores" class="MenuA" title="Ver red de distribuidores autorizados">Distribuidores</a></li>
+                <li class="MenuLi"><a href="nosotros.html" class="MenuA" title="Conocer la historia y pilares de HIDROJET">Nosotros</a></li>
+                <li class="MenuLi"><a href="contacto.html" class="MenuA" title="Solicitar cotización o contactar con el equipo">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- =================================================================
+             SECCIÓN 1: HERO CON VÍDEO CONTROLADO POR SCROLL (300vh)
+             Incluye versión escritorio y versión móvil (390px) en WebM y MP4
+             ================================================================= -->
+        <div class="HeroPista">
+            <section class="Hero" aria-label="Portada Familia Hidrojet">
+                <!-- Vídeo de portada para escritorio -->
+                <video poster="./assets/home_video_hidrojet_poster.webp"
+                    class="HeroVideo Desktop" muted playsinline preload="none">
+                    <source src="./assets/home_video_hidrojet_scroll.webm" type="video/webm">
+                    <source src="./assets/home_video_hidrojet_scroll.mp4" type="video/mp4">
+                    Tu navegador no soporta la reproducción de video.
+                </video>
+
+                <!-- Vídeo de portada optimizado para móvil (390px) -->
+                <video poster="./assets/home_video_hidrojet_390px_poster.webp"
+                    class="HeroVideo Mobile" muted playsinline preload="none">
+                    <source src="./assets/home_video_hidrojet_scroll_390px.webm" type="video/webm">
+                    <source src="./assets/home_video_hidrojet_scroll_390px.mp4" type="video/mp4">
+                    Tu navegador no soporta la reproducción de video.
+                </video>
+
+                <!-- Contenido textual principal y accesos directos -->
+                <div class="HeroContenedor">
+                    <div class="HeroTexto">
+                        <span class="HeroEtiqueta">Familia Hidrojet</span>
+                        <h2 class="HeroH2">
+                            Una nueva era en fumigación a presión comienza aquí.
+                        </h2>
+                        <p class="HeroP">Equipos de fumigación a presión para operaciones que miran más lejos.</p>
+
+                        <ul class="HeroUl">
+                            <li class="HeroLi">
+                                <a href="productos.html" class="HeroA HeroAPrimario" title="Ver los 8 equipos del catálogo HIDROJET">Explorar equipos</a>
+                            </li>
+                            <li class="HeroLi">
+                                <a href="contacto.html" class="HeroA HeroASecundario" title="Ir al formulario para cotizar exportación">Cotizar exportación</a>
+                            </li>
+                        </ul>
                     </div>
-                </section>
-            </div>
+                </div>
+            </section>
+        </div>
 
-            <!-- SIETE PILARES -->
+        <!-- =================================================================
+             SECCIÓN 2: SIETE PILARES TÉCNICOS
+             Sincronización entre lista de texto e imágenes mediante JS
+             ================================================================= -->
+        <!-- SIETE PILARES -->
             <section class="PillarContenedor" id="Pilares" aria-label="Ventajas técnicas Hidrojet">
                 <div class="Pillar">
                     <ul class="PillarUl">
@@ -97,7 +133,7 @@
                             <p class="PillarP">Resistencia por diseño</p>
                         </li>
                     </ul>
-                    <a href="productos.html" class="PillarA">Explorar los 8 equipos</a>
+                    <a href="productos.html" class="PillarA" title="Explorar los 8 equipos HIDROJET">Explorar los 8 equipos</a>
                 </div>
 
                 <div class="PillarImgDiv">
@@ -120,145 +156,159 @@
                 </div>
             </section>
 
-            <!-- MANIFIESTO -->
-            <section class="Manifesto" aria-label="Manifiesto Hidrojet">
-                <video src="./assets/hidrojet_manifesto.mp4" poster="./assets/hidrojet_manifesto_poster.webp" class="ManifestoVideo" autoplay muted loop playsinline preload="metadata"></video>
+        <!-- =================================================================
+             SECCIÓN 3: MANIFIESTO DE MARCA
+             Vídeo ambiental integrado con mix-blend-mode sobre fondo blanco
+             ================================================================= -->
+        <section class="Manifesto" aria-label="Manifiesto Hidrojet">
+            <video poster="./assets/hidrojet_manifesto_poster.webp" class="ManifestoVideo" autoplay muted loop playsinline preload="metadata">
+                <source src="./assets/hidrojet_manifesto.webm" type="video/webm">
+                <source src="./assets/hidrojet_manifesto.mp4" type="video/mp4">
+                Tu navegador no soporta la reproducción de video.
+            </video>
 
-                <div class="ManifestoTexto">
-                    <article class="ManifestoArticle">
-                        <h2 class="ManifestoH2">Algunos aceptan equipos desechables. Nosotros decidimos rediseñarlos.
-                        </h2>
-                        <p class="ManifestoP">
-                            Impulsados por ingeniería práctica, materiales resistentes a químicos y respaldo técnico
-                            real
-                            para distribuidores y operadores.
-                        </p>
-                        <a href="nosotros.html" class="ManifestoA">Nuestra historia</a>
-                    </article>
+            <div class="ManifestoTexto">
+                <div class="ManifestoArticle">
+                    <h2 class="ManifestoH2">Algunos aceptan equipos desechables. Nosotros decidimos rediseñarlos.</h2>
+                    <p class="ManifestoP">
+                        Impulsados por ingeniería práctica, materiales resistentes a químicos y respaldo técnico real
+                        para distribuidores y operadores.
+                    </p>
+                    <a href="nosotros.html" class="ManifestoA" title="Leer la historia y filosofía de HIDROJET">Nuestra historia</a>
                 </div>
-            </section>
+            </div>
+        </section>
 
-            <!-- ESCENARIOS -->
-            <section class="Scenario" aria-label="Aplicaciones en terreno">
-                <article class="ScenarioArticle">
-                    <video src="./assets/hidrojet_usos.mp4" poster="./assets/hidrojet_usos_poster.webp" class="ScenarioVideo" autoplay muted loop playsinline preload="metadata"></video>
+        <!-- =================================================================
+             SECCIÓN 4: ESCENARIOS DE USO Y EXPORTACIÓN
+             ================================================================= -->
+        <section class="Scenario" aria-label="Aplicaciones en terreno">
+            <div class="ScenarioArticle">
+                <video poster="./assets/hidrojet_usos_poster.webp" class="ScenarioVideo" autoplay muted loop playsinline preload="metadata">
+                    <source src="./assets/hidrojet_usos.webm" type="video/webm">
+                    <source src="./assets/hidrojet_usos.mp4" type="video/mp4">
+                    Tu navegador no soporta la reproducción de video.
+                </video>
 
-                    <div class="ScenarioText">
-                        <h2 class="ScenarioH3">Hechos para cada terreno.</h2>
-                        <p class="ScenarioP">
-                            Desde fincas extensas y árboles frutales hasta jardinería ornamental y desinfección
-                            doméstica, la familia HIDROJET cubre todo el espectro de aplicación a presión.
-                        </p>
-                        <a href="productos.html" class="ScenarioA">Conoce las aplicaciones</a>
-                    </div>
-                </article>
-            </section>
+                <div class="ScenarioText">
+                    <h2 class="ScenarioH3">Hechos para cada terreno.</h2>
+                    <p class="ScenarioP">
+                        Desde fincas extensas y árboles frutales hasta jardinería ornamental y desinfección
+                        doméstica, la familia HIDROJET cubre todo el espectro de aplicación a presión.
+                    </p>
+                    <a href="productos.html" class="ScenarioA" title="Ver productos según aplicación en campo y jardín">Conoce las aplicaciones</a>
+                </div>
+            </div>
+        </section>
 
-            <section class="Scenario ScenarioReverse" aria-label="Exportación y distribución">
-                <article class="ScenarioArticle">
+        <section class="Scenario ScenarioReverse" aria-label="Exportación y distribución">
+            <div class="ScenarioArticle">
+                <picture class="ScenarioPicture">
+                    <source srcset="./assets/bodega_hidrojet_2.webp" type="image/webp">
                     <img src="./assets/bodega_hidrojet_2.webp" alt="Bodega y logística de equipos HIDROJET" class="ScenarioImg" loading="lazy" decoding="async">
+                </picture>
 
-                    <div class="ScenarioText">
-                        <h2 class="ScenarioH3">Listos para exportación intensiva.</h2>
-                        <p class="ScenarioP">
-                            Repuestos estandarizados, empaque optimizado para carga internacional y soporte directo
-                            para que cada distribuidor opere con total confianza.
-                        </p>
-                        <a href="contacto.html" class="ScenarioA">Hablemos de tu operación</a>
-                    </div>
-                </article>
-            </section>
-
-            <!-- CIERRE -->
-            <section class="CierreArticle" aria-label="Llamada a la acción">
-                <h2 class="CierreH2">Equipa tu operación sin concesiones.</h2>
-                <p class="CierreP">Disponibles para pedidos mayoristas y exportación desde 10 hasta más de 1.000
-                    unidades.</p>
-
-                <div class="CierreDiv">
-                    <a href="productos.html" class="CierreA">Ver los 8 productos</a>
-                    <a href="contacto.html" class="CierreASecundario">Solicitar cotización</a>
-                </div>
-            </section>
-        </main>
-
-        <!-- FOOTER -->
-        <footer class="Footer">
-            <div class="FooterContainer">
-                <div class="FooterGrid">
-
-                    <!-- Logo y redes footer -->
-                    <div class="LogoFooterDiv">
-                        <a href="index.html" class="LogoFooterA" aria-label="Volver al inicio de HIDROJET">
-                            <img src="./assets/hidrojet_logo.webp" alt="HIDROJET" class="LogoFooterDivImg" loading="lazy" decoding="async">
-                        </a>
-                        <p class="LogoFooterP">
-                            Equipos de fumigación a presión para el mercado de exportación.
-                        </p>
-                        <ul class="SocialFooterUl" aria-label="Redes sociales">
-                            <li class="SocialFooterLi">
-                                <a href="#" target="_blank" rel="noopener noreferrer" class="SocialFooterA">LinkedIn</a>
-                            </li>
-                            <li class="SocialFooterLi">
-                                <a href="#" target="_blank" rel="noopener noreferrer"
-                                    class="SocialFooterA">Instagram</a>
-                            </li>
-                            <li class="SocialFooterLi">
-                                <a href="#" target="_blank" rel="noopener noreferrer" class="SocialFooterA">Facebook</a>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <!-- Navegación footer -->
-                    <nav class="FooterNav" aria-label="Navegación en pie de página">
-                        <h3 class="FooterNavH4">Navegación</h3>
-                        <ul class="FooterNavUl">
-                            <li class="FooterNavLi"><a href="productos.html" class="FooterNavA">Productos</a></li>
-                            <li class="FooterNavLi"><a href="soporte.html" class="FooterNavA">Soporte técnico</a>
-                            </li>
-                            <li class="FooterNavLi"><a href="nosotros.html" class="FooterNavA">Quiénes somos</a></li>
-                            <li class="FooterNavLi"><a href="contacto.html" class="FooterNavA">Contáctenos</a></li>
-                        </ul>
-                    </nav>
-
-                    <!-- Contacto footer -->
-                    <div class="FooterContact">
-                        <h3 class="FooterContactH4">Datos de contacto</h3>
-                        <address class="FooterContactAddress">
-                            <p class="FooterContactP">
-                                Carrera 38 No. 69D - 111<br>
-                                Barranquilla, Colombia
-                            </p>
-                            <p class="FooterContactP">
-                                <a href="mailto:hidrojet@gmail.com" class="FooterContactA">hidrojet@gmail.com</a>
-                            </p>
-                            <p class="FooterContactP">
-                                <a href="tel:+573004830794" class="FooterContactA">+57 300 483 0794</a>
-                            </p>
-                            <p class="FooterContactP">
-                                <a href="https://wa.me/573004830794" target="_blank" rel="noopener noreferrer"
-                                    class="FooterContactA">WhatsApp: +57 300 483 0794</a>
-                            </p>
-                        </address>
-                    </div>
-
-                    <!-- Catálogo footer -->
-                    <div class="FooterCatalogDiv">
-                        <h3 class="FooterCatalogH4">Catálogo de exportación</h3>
-                        <p class="FooterCatalogP">
-                            Toda la gama en un solo documento de consulta.
-                        </p>
-                        <a href="./assets/catalogo_hidrojet.pdf" download class="FooterCatalogA">
-                            <span class="FooterCatalogSpan">Descargar catálogo &darr;</span>
-                        </a>
-                    </div>
-
+                <div class="ScenarioText">
+                    <h2 class="ScenarioH3">Listos para exportación intensiva.</h2>
+                    <p class="ScenarioP">
+                        Repuestos estandarizados, empaque optimizado para carga internacional y soporte directo
+                        para que cada distribuidor opere con total confianza.
+                    </p>
+                    <a href="contacto.html" class="ScenarioA" title="Contactar con el departamento de exportación">Hablemos de tu operación</a>
                 </div>
             </div>
+        </section>
 
-            <div class="FooterBottom">
-                <p class="FooterBottomP">© 2026 HIDROJET. Todos los derechos reservados.</p>
+        <!-- =================================================================
+             SECCIÓN 5: LLAMADA A LA ACCIÓN FINAL
+             ================================================================= -->
+        <section class="CierreArticle" aria-label="Llamada a la acción">
+            <h2 class="CierreH2">Equipa tu operación sin concesiones.</h2>
+            <p class="CierreP">Disponibles para pedidos mayoristas y exportación desde 10 hasta más de 1.000 unidades.</p>
+
+            <div class="CierreDiv">
+                <a href="productos.html" class="CierreA" title="Explorar los 8 productos del catálogo HIDROJET">Ver los 8 productos</a>
+                <a href="contacto.html" class="CierreASecundario" title="Abrir formulario para solicitar cotización">Solicitar cotización</a>
             </div>
-        </footer>
-    </body>
+        </section>
+    </main>
+
+    <!-- =================================================================
+         FOOTER GLOBAL: Marca, navegación, contacto y descarga de catálogo
+         ================================================================= -->
+    <footer class="Footer">
+        <div class="FooterContainer">
+            <div class="FooterGrid">
+
+                <!-- Columna 1: Logotipo y redes sociales -->
+                <div class="LogoFooterDiv">
+                    <a href="index.html" class="LogoFooterA" aria-label="Volver al inicio de HIDROJET" title="Ir al inicio de HIDROJET">
+                        <img src="./assets/hidrojet_logo.webp" alt="HIDROJET" class="LogoFooterDivImg" loading="lazy" decoding="async">
+                    </a>
+                    <p class="LogoFooterP">
+                        Equipos de fumigación a presión para el mercado de exportación.
+                    </p>
+                    <ul class="SocialFooterUl" aria-label="Redes sociales">
+                        <li class="SocialFooterLi">
+                            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="SocialFooterA" title="Visitar perfil de HIDROJET en LinkedIn">LinkedIn</a>
+                        </li>
+                        <li class="SocialFooterLi">
+                            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="SocialFooterA" title="Visitar perfil de HIDROJET en Instagram">Instagram</a>
+                        </li>
+                        <li class="SocialFooterLi">
+                            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="SocialFooterA" title="Visitar página de HIDROJET en Facebook">Facebook</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Columna 2: Navegación secundaria -->
+                <nav class="FooterNav" aria-label="Navegación en pie de página">
+                    <h3 class="FooterNavH4">Navegación</h3>
+                    <ul class="FooterNavUl">
+                        <li class="FooterNavLi"><a href="productos.html" class="FooterNavA" title="Ir a la página de Productos">Productos</a></li>
+                        <li class="FooterNavLi"><a href="soporte.html" class="FooterNavA" title="Ir a la página de Soporte técnico">Soporte técnico</a></li>
+                        <li class="FooterNavLi"><a href="nosotros.html" class="FooterNavA" title="Ir a la página de Quiénes somos">Quiénes somos</a></li>
+                        <li class="FooterNavLi"><a href="contacto.html" class="FooterNavA" title="Ir a la página de Contacto">Contáctenos</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Columna 3: Datos de contacto directos -->
+                <div class="FooterContact">
+                    <h3 class="FooterContactH4">Datos de contacto</h3>
+                    <address class="FooterContactAddress">
+                        <p class="FooterContactP">
+                            Carrera 38 No. 69D - 111<br>
+                            Barranquilla, Colombia
+                        </p>
+                        <p class="FooterContactP">
+                            <a href="mailto:hidrojet@gmail.com" class="FooterContactA" title="Enviar correo electrónico a HIDROJET">hidrojet@gmail.com</a>
+                        </p>
+                        <p class="FooterContactP">
+                            <a href="tel:+573004830794" class="FooterContactA" title="Llamar por teléfono a HIDROJET">+57 300 483 0794</a>
+                        </p>
+                        <p class="FooterContactP">
+                            <a href="https://wa.me/573004830794" target="_blank" rel="noopener noreferrer" class="FooterContactA" title="Escribir a HIDROJET por WhatsApp">WhatsApp: +57 300 483 0794</a>
+                        </p>
+                    </address>
+                </div>
+
+                <!-- Columna 4: Descarga de catálogo PDF -->
+                <div class="FooterCatalogDiv">
+                    <h3 class="FooterCatalogH4">Catálogo de exportación</h3>
+                    <p class="FooterCatalogP">
+                        Toda la gama en un solo documento de consulta.
+                    </p>
+                    <a href="./assets/catalogo_hidrojet.pdf" download class="FooterCatalogA" title="Descargar el catálogo completo de exportación en formato PDF">
+                        <span class="FooterCatalogSpan">Descargar catálogo &darr;</span>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="FooterBottom">
+            <p class="FooterBottomP">© 2026 HIDROJET. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
 </html>

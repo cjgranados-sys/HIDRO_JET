@@ -4,48 +4,67 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Quiénes Somos | HIDROJET</title>
-    <link rel="stylesheet" href="./css/index.css">
-    <script src="js/index.js" defer></script>
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Meta tags SEO y redes sociales (Open Graph + Twitter Card) -->
     <meta name="description" content="Conoce HIDROJET: nuestra historia, pilares de calidad y equipos de fumigación a presión diseñados para agricultura, jardinería y hogar en Colombia.">
     <link rel="icon" type="image/webp" href="./assets/hidrojet_logo.webp">
     <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tu-usuario.github.io/hidrojet/nosotros.html">
     <meta property="og:title" content="Quiénes Somos | HIDROJET">
     <meta property="og:description" content="Tecnología que acompaña tu trabajo: precisión, versatilidad y respaldo técnico en equipos de fumigación.">
-    <meta property="og:image" content="./assets/home_video_hidrojet_poster.webp">
+    <meta property="og:image" content="https://tu-usuario.github.io/hidrojet/assets/Equipo_de_trabajo_hidrojet.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://tu-usuario.github.io/hidrojet/nosotros.html">
+    <meta name="twitter:title" content="Quiénes Somos | HIDROJET">
+    <meta name="twitter:description" content="Tecnología que acompaña tu trabajo: precisión, versatilidad y respaldo técnico en equipos de fumigación.">
+    <meta name="twitter:image" content="https://tu-usuario.github.io/hidrojet/assets/Equipo_de_trabajo_hidrojet.webp">
+
+    <!-- Preconexión a Google Fonts (colocada ANTES de la carga de fuentes) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Fuentes externas optimizadas y hoja de estilos principal -->
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/index.css">
+
+    <!-- Script principal con defer -->
+    <script src="js/index.js" defer></script>
 </head>
 <body>
-    <!-- HEADER -->
+
+    <!-- =================================================================
+         HEADER GLOBAL: Logotipo, botón móvil y menú de navegación
+         ================================================================= -->
     <header class="Header" id="Inicio">
-            <h1 class="HeaderH1">
-                <a href="index.html" class="HeaderA">
-                    <img src="./assets/hidrojet_logo.webp" alt="Hidrojet" class="HeaderImg">
-                </a>
-            </h1>
-        
-            <button type="button" class="HeaderBoton" aria-label="Abrir menú" aria-expanded="false"
-                aria-controls="MenuPrincipal">
-                <span class="HeaderBotonLinea HeaderBotonLineaArriba" aria-hidden="true"></span>
-                <span class="HeaderBotonLinea HeaderBotonLineaCentro" aria-hidden="true"></span>
-                <span class="HeaderBotonLinea HeaderBotonLineaAbajo" aria-hidden="true"></span>
-            </button>
-        
-            <nav class="Menu" id="MenuPrincipal" aria-label="Navegación principal">
-                <ul class="MenuUl">
-                    <li class="MenuLi"><a href="productos.html" class="MenuA">Productos</a></li>
-                    <li class="MenuLi"><a href="soporte.html" class="MenuA">Soporte Técnico</a></li>
-                    <li class="MenuLi"><a href="productos.html#distribuidores" class="MenuA">Distribuidores</a></li>
-                    <li class="MenuLi"><a href="nosotros.html" class="MenuA">Nosotros</a></li>
-                    <li class="MenuLi"><a href="contacto.html" class="MenuA">Contacto</a></li>
-                </ul>
-            </nav>
-        </header>
-    
+        <h1 class="HeaderH1">
+            <a href="index.html" class="HeaderA" title="Volver al inicio de HIDROJET">
+                <img src="./assets/hidrojet_logo.webp" alt="HIDROJET - Fumigadoras a presión" class="HeaderImg" decoding="async">
+            </a>
+        </h1>
+
+        <button type="button" class="HeaderBoton" aria-label="Abrir menú" aria-expanded="false"
+            aria-controls="MenuPrincipal" title="Abrir o cerrar el menú de navegación">
+            <span class="HeaderBotonLinea HeaderBotonLineaArriba" aria-hidden="true"></span>
+            <span class="HeaderBotonLinea HeaderBotonLineaCentro" aria-hidden="true"></span>
+            <span class="HeaderBotonLinea HeaderBotonLineaAbajo" aria-hidden="true"></span>
+        </button>
+
+        <nav class="Menu" id="MenuPrincipal" aria-label="Navegación principal">
+            <ul class="MenuUl">
+                <li class="MenuLi"><a href="productos.html" class="MenuA" title="Explorar catálogo de productos HIDROJET">Productos</a></li>
+                <li class="MenuLi"><a href="soporte.html" class="MenuA" title="Consultar manuales y soporte técnico">Soporte Técnico</a></li>
+                <li class="MenuLi"><a href="productos.html#distribuidores" class="MenuA" title="Ver puntos de venta y distribuidores autorizados">Distribuidores</a></li>
+                <li class="MenuLi"><a href="nosotros.html" class="MenuA" title="Conocer quiénes somos y nuestra historia">Nosotros</a></li>
+                <li class="MenuLi"><a href="contacto.html" class="MenuA" title="Ir al formulario de contacto y cotización">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
     <main>
-        <!-- QUIÉNES SOMOS -->
-        <section class="SomosSection" id="QuienesSomos">
+        <!-- =================================================================
+             SECCIÓN 1: QUIÉNES SOMOS (Presentación e imagen del equipo)
+             ================================================================= -->
+        <section class="SomosSection" id="QuienesSomos" aria-label="Quiénes somos">
             <div class="SomosContenedorDiv">
                 <header class="SomosHeader">
                     <span class="SomosSpan">Quiénes somos</span>
@@ -55,12 +74,14 @@
                         Soluciones pensadas para cada tarea.
                     </p>
                 </header>
-                <img src="#" alt="Equipo de trabajo de HIDROJET" class="SomosImg">
+                <img src="./assets/Equipo_de_trabajo_hidrojet.webp" alt="Equipo de trabajo de HIDROJET" class="SomosImg" decoding="async">
             </div>
         </section>
 
-    <!-- NUESTRA HISTORIA -->
-        <section class="HistoriaSection" id="Historia">
+        <!-- =================================================================
+             SECCIÓN 2: NUESTRA HISTORIA
+             ================================================================= -->
+        <section class="HistoriaSection" id="Historia" aria-label="Nuestra historia">
             <div class="HistoriaContenedorDiv">
                 <div class="HistoriaDiv">
                     <span class="HistoriaSpan">Nuestra Historia</span>
@@ -80,70 +101,82 @@
             </div>
         </section>
 
-        <!-- NUESTROS PILARES -->
-        <section class="NuestrosPilaresSection" id="Pilares">
+        <!-- =================================================================
+             SECCIÓN 3: NUESTROS PILARES (4 valores corporativos)
+             ================================================================= -->
+        <section class="NuestrosPilaresSection" id="Pilares" aria-label="Nuestros pilares de calidad">
             <div class="ContenedorNuestrosPilares">
                 <div class="CabeceraPilaresDiv">
                     <span class="NuestrosPilaresSpan">Nuestros Pilares</span>
                     <h2 class="NuestrosPilaresH2">Lo que guía cada solución</h2>
                 </div>
-                
+
                 <div class="NuestrosPilaresDiv">
                     <article class="NuestrosPilaresArticle">
-                        <img src="./assets/my_location_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" aria-hidden="true" class="NuestrosPilaresImg">
+                        <img src="./assets/my_location_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" aria-hidden="true" class="NuestrosPilaresImg" loading="lazy" decoding="async">
                         <h3 class="NuestrosPilaresH3">Precisión</h3>
                         <p class="NuestrosPilaresP">Control pensado para cada aplicación.</p>
                     </article>
-        
+
                     <article class="NuestrosPilaresArticle">
-                        <img src="./assets/verified_user_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" aria-hidden="true" class="NuestrosPilaresImg">
+                        <img src="./assets/verified_user_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" aria-hidden="true" class="NuestrosPilaresImg" loading="lazy" decoding="async">
                         <h3 class="NuestrosPilaresH3">Confianza</h3>
                         <p class="NuestrosPilaresP">Claridad en el equipo y en cada elección.</p>
                     </article>
-        
+
                     <article class="NuestrosPilaresArticle">
-                        <img src="./assets/instant_mix_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" aria-hidden="true" class="NuestrosPilaresImg">
+                        <img src="./assets/instant_mix_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" aria-hidden="true" class="NuestrosPilaresImg" loading="lazy" decoding="async">
                         <h3 class="NuestrosPilaresH3">Versatilidad</h3>
                         <p class="NuestrosPilaresP">Soluciones para distintas tareas y entornos.</p>
                     </article>
-        
+
                     <article class="NuestrosPilaresArticle">
-                        <img src="./assets/headset_mic_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" aria-hidden="true" class="NuestrosPilaresImg">
+                        <img src="./assets/headset_mic_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" aria-hidden="true" class="NuestrosPilaresImg" loading="lazy" decoding="async">
                         <h3 class="NuestrosPilaresH3">Cercanía</h3>
                         <p class="NuestrosPilaresP">Orientación para elegir y seguir trabajando.</p>
                     </article>
                 </div>
             </div>
         </section>
-        
-        <!-- ESCENARIO DE USO -->
-        <section class="UsoSection" id="EscenariosUso">
+
+        <!-- =================================================================
+             SECCIÓN 4: ESCENARIOS DE USO (Galería adaptada con <picture>)
+             ================================================================= -->
+        <section class="UsoSection" id="EscenariosUso" aria-label="Escenarios de uso">
             <div class="UsoContenedorDiv">
                 <header class="UsoHeader">
                     <span class="UsoSpan">Escenario de Uso</span>
                     <h2 class="UsoH2">Un equipo para cada entorno</h2>
                 </header>
-        
+
                 <div class="GaleriaUsoDiv">
                     <article class="GaleriaUsoArticle">
-                        <img src="./assets/uso_agricultura_1.webp" alt="Fumigación en cultivos agrícolas" class="GaleriaUsoImg" loading="lazy" decoding="async">
+                        <picture>
+                            <source srcset="./assets/uso_agricultura_1.webp" type="image/webp">
+                            <img src="./assets/uso_agricultura_1.webp" alt="Fumigación en cultivos agrícolas" class="GaleriaUsoImg" loading="lazy" decoding="async">
+                        </picture>
                         <div class="GaleriaUsoTexto">
                             <h3 class="GaleriaUsoH3">Agricultura</h3>
                             <p class="GaleriaUsoP">Cuidado y aplicación en cultivos.</p>
                         </div>
                     </article>
-        
+
                     <article class="GaleriaUsoArticle">
-                        <img src="./assets/uso_jardineria_1.webp" alt="Mantenimiento de jardines y áreas verdes"
-                            class="GaleriaUsoImg" loading="lazy" decoding="async">
+                        <picture>
+                            <source srcset="./assets/uso_jardineria_1.webp" type="image/webp">
+                            <img src="./assets/uso_jardineria_1.webp" alt="Mantenimiento de jardines y áreas verdes" class="GaleriaUsoImg" loading="lazy" decoding="async">
+                        </picture>
                         <div class="GaleriaUsoTexto">
                             <h3 class="GaleriaUsoH3">Jardinería</h3>
                             <p class="GaleriaUsoP">Mantenimiento de áreas verdes.</p>
                         </div>
                     </article>
-        
+
                     <article class="GaleriaUsoArticle">
-                        <img src="./assets/uso_hogar_1.webp" alt="Pulverización para cuidado del hogar" class="GaleriaUsoImg" loading="lazy" decoding="async">
+                        <picture>
+                            <source srcset="./assets/uso_hogar_1.webp" type="image/webp">
+                            <img src="./assets/uso_hogar_1.webp" alt="Pulverización para cuidado del hogar" class="GaleriaUsoImg" loading="lazy" decoding="async">
+                        </picture>
                         <div class="GaleriaUsoTexto">
                             <h3 class="GaleriaUsoH3">Hogar</h3>
                             <p class="GaleriaUsoP">Cuidado de los espacios cotidianos.</p>
@@ -152,9 +185,11 @@
                 </div>
             </div>
         </section>
-        
-        <!-- CIFRAS -->
-        <section class="CifrasSection">
+
+        <!-- =================================================================
+             SECCIÓN 5: CIFRAS DESTACADAS DE LA MARCA
+             ================================================================= -->
+        <section class="CifrasSection" aria-label="La confianza en cifras">
             <div class="CifrasContenedor">
                 <header class="CifrasArticle">
                     <h2 class="CifrasH2">La confianza, en cifras</h2>
@@ -184,57 +219,63 @@
             </div>
         </section>
 
-        <!-- CIERRE NOSOTROS-->
-        <section class="CierreNosotrosArticle">
+        <!-- =================================================================
+             SECCIÓN 6: LLAMADA A LA ACCIÓN FINAL
+             ================================================================= -->
+        <section class="CierreNosotrosArticle" aria-label="Explorar productos y soporte">
             <h2 class="CierreNosotrosH2">¿Qué necesitas para tu próximo trabajo?</h2>
             <p class="CierreNosotrosP">Explora nuestros equipos o encuentra orientación técnica.</p>
-        
+
             <div class="CierreNosotrosDiv">
-                <a href="productos.html" class="CierreNosotrosA">Ver productos</a>
-                <a href="soporte.html" class="CierreNosotrosASecundario">Soporte Técnico</a>
+                <a href="productos.html" class="CierreNosotrosA" title="Explorar el catálogo de productos HIDROJET">Ver productos</a>
+                <a href="soporte.html" class="CierreNosotrosASecundario" title="Ir a la sección de soporte técnico">Soporte Técnico</a>
             </div>
         </section>
     </main>
-    
-    <!-- FOOTER -->
+
+    <!-- =================================================================
+         FOOTER GLOBAL: Marca, navegación, contacto y descarga de catálogo
+         ================================================================= -->
     <footer class="Footer">
         <div class="FooterContainer">
             <div class="FooterGrid">
-    
-                <!-- Logo y redes footer -->
+
+                <!-- Columna 1: Logo y redes sociales -->
                 <div class="LogoFooterDiv">
-                    <a href="index.html" class="LogoFooterA" aria-label="Volver al inicio de HIDROJET">
-                        <img src="./assets/hidrojet_logo.webp" alt="HIDROJET" class="LogoFooterDivImg" loading="lazy" decoding="async">
+                    <a href="index.html" class="LogoFooterA" aria-label="Volver al inicio de HIDROJET" title="Ir al inicio de HIDROJET">
+                        <picture>
+                            <source srcset="./assets/hidrojet_logo.webp" type="image/webp">
+                            <img src="./assets/hidrojet_logo.webp" alt="HIDROJET" class="LogoFooterDivImg" loading="lazy" decoding="async">
+                        </picture>
                     </a>
                     <p class="LogoFooterP">
                         Equipos de fumigación a presión para el mercado de exportación.
                     </p>
                     <ul class="SocialFooterUl" aria-label="Redes sociales">
                         <li class="SocialFooterLi">
-                            <a href="#" target="_blank" rel="noopener noreferrer" class="SocialFooterA">LinkedIn</a>
+                            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="SocialFooterA" title="Visitar perfil de HIDROJET en LinkedIn">LinkedIn</a>
                         </li>
                         <li class="SocialFooterLi">
-                            <a href="#" target="_blank" rel="noopener noreferrer" class="SocialFooterA">Instagram</a>
+                            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="SocialFooterA" title="Visitar perfil de HIDROJET en Instagram">Instagram</a>
                         </li>
                         <li class="SocialFooterLi">
-                            <a href="#" target="_blank" rel="noopener noreferrer" class="SocialFooterA">Facebook</a>
+                            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="SocialFooterA" title="Visitar página de HIDROJET en Facebook">Facebook</a>
                         </li>
                     </ul>
                 </div>
-    
-                <!-- Navegación footer -->
+
+                <!-- Columna 2: Navegación secundaria -->
                 <nav class="FooterNav" aria-label="Navegación en pie de página">
                     <h3 class="FooterNavH4">Navegación</h3>
                     <ul class="FooterNavUl">
-                        <li class="FooterNavLi"><a href="productos.html" class="FooterNavA">Productos</a></li>
-                        <li class="FooterNavLi"><a href="soporte.html" class="FooterNavA">Soporte técnico</a>
-                        </li>
-                        <li class="FooterNavLi"><a href="nosotros.html" class="FooterNavA">Quiénes somos</a></li>
-                        <li class="FooterNavLi"><a href="contacto.html" class="FooterNavA">Contáctenos</a></li>
+                        <li class="FooterNavLi"><a href="productos.html" class="FooterNavA" title="Ir a la página de Productos">Productos</a></li>
+                        <li class="FooterNavLi"><a href="soporte.html" class="FooterNavA" title="Ir a la página de Soporte técnico">Soporte técnico</a></li>
+                        <li class="FooterNavLi"><a href="nosotros.html" class="FooterNavA" title="Ir a la página de Quiénes somos">Quiénes somos</a></li>
+                        <li class="FooterNavLi"><a href="contacto.html" class="FooterNavA" title="Ir a la página de Contacto">Contáctenos</a></li>
                     </ul>
                 </nav>
-    
-                <!-- Contacto footer -->
+
+                <!-- Columna 3: Datos de contacto -->
                 <div class="FooterContact">
                     <h3 class="FooterContactH4">Datos de contacto</h3>
                     <address class="FooterContactAddress">
@@ -243,35 +284,34 @@
                             Barranquilla, Colombia
                         </p>
                         <p class="FooterContactP">
-                            <a href="mailto:hidrojet@gmail.com" class="FooterContactA">hidrojet@gmail.com</a>
+                            <a href="mailto:hidrojet@gmail.com" class="FooterContactA" title="Enviar correo electrónico a HIDROJET">hidrojet@gmail.com</a>
                         </p>
                         <p class="FooterContactP">
-                            <a href="tel:+573004830794" class="FooterContactA">+57 300 483 0794</a>
+                            <a href="tel:+573004830794" class="FooterContactA" title="Llamar por teléfono a HIDROJET">+57 300 483 0794</a>
                         </p>
                         <p class="FooterContactP">
-                            <a href="https://wa.me/573004830794" target="_blank" rel="noopener noreferrer"
-                                class="FooterContactA">WhatsApp: +57 300 483 0794</a>
+                            <a href="https://wa.me/573004830794" target="_blank" rel="noopener noreferrer" class="FooterContactA" title="Escribir a HIDROJET por WhatsApp">WhatsApp: +57 300 483 0794</a>
                         </p>
                     </address>
                 </div>
-    
-                <!-- Catálogo footer -->
+
+                <!-- Columna 4: Catálogo PDF -->
                 <div class="FooterCatalogDiv">
                     <h3 class="FooterCatalogH4">Catálogo de exportación</h3>
                     <p class="FooterCatalogP">
                         Toda la gama en un solo documento de consulta.
                     </p>
-                    <a href="./assets/catalogo_hidrojet.pdf" download class="FooterCatalogA">
+                    <a href="./assets/catalogo_hidrojet.pdf" download class="FooterCatalogA" title="Descargar el catálogo completo de exportación en PDF">
                         <span class="FooterCatalogSpan">Descargar catálogo &darr;</span>
                     </a>
                 </div>
-    
+
             </div>
         </div>
-    
+
         <div class="FooterBottom">
             <p class="FooterBottomP">© 2026 HIDROJET. Todos los derechos reservados.</p>
         </div>
     </footer>
-    </body>
-    </html>
+</body>
+</html>
