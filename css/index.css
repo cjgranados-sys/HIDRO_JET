@@ -962,12 +962,20 @@ textarea:focus-visible {
   }
 
   .ScenarioVideo,
-  .ScenarioImg {
+  .ScenarioPicture {
     width: 50%;
+  }
+
+  .ScenarioVideo,
+  .ScenarioImg {
     aspect-ratio: 16 / 10;
     object-fit: cover;
     display: block;
     background-color: var(--color-secundario);
+  }
+
+  .ScenarioImg {
+    width: 100%;
   }
 
   .ScenarioText {
@@ -1065,8 +1073,13 @@ textarea:focus-visible {
     }
 
     .ScenarioVideo,
+    .ScenarioPicture,
     .ScenarioImg {
       width: 100%;
+    }
+
+    .ScenarioVideo,
+    .ScenarioImg {
       min-height: 20rem;
     }
 
@@ -1120,7 +1133,6 @@ textarea:focus-visible {
     }
   }
 }
-
 
 /* --- HOME - CIERRE (Llamada a la acción final sobre fondo negro) --- */
 .CierreArticle {
@@ -3691,6 +3703,7 @@ textarea:focus-visible {
     font-size: 1.25rem;
   }
 }
+
 
 
 
